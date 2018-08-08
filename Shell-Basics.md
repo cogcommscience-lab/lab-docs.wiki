@@ -284,7 +284,7 @@ file. You can see these by using ls -lh. For example, consider this output from 
 ```rwxr-xr-x 1 huskey_admin huskey_admin 246k Nov 13 2016 library.txt```
 
 Permissions depend on the owner (a particular user) and the group (a group of users). These are the 3rd and 4th columns in the 
-output from `ls -lh'. Here, we can see the file is owned by the user `huskey_admin` and the group `huskey_admin` (all users 
+output from `ls -lh`. Here, we can see the file is owned by the user `huskey_admin` and the group `huskey_admin` (all users 
 are part of a group named after their username which is the default group ownership for their personal files). 
 
 The first column of r's, -'s, w's and x's shows the permissions. The first character represents that this file is a not 
@@ -459,7 +459,7 @@ scom-corkin.
 
 2. Change to the directory you want data copied INTO from the remote machine
 
-	```$cd ~``
+	```$ cd ~```
 
 3. Enter this command:
 
