@@ -1,0 +1,61 @@
+# Path
+
+Path lets you call programs quickly from anywhere. You can check what programs are on path with:
+
+```$ echo $PATH```
+
+This should return something like:
+
+```/home/huskey_admin/anaconda2/bin:/home/huskey_admin/bin:/home/huskey_admin/.local/bin:/opt/OpenPrinting-Gutenprint/sbin:/opt/OpenPrinting-Gutenprint/bin:/usr/lib/fsl/5.0:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/ibm/spss/statistics/24/bin```
+
+Want to make a program executable from anywhere? Follow this [helpful 
+guide](https://unix.stackexchange.com/questions/3809/how-can-i-make-a-program-executable-from-everywhere)
+
+## FSL and PATH
+
+Having trouble with NeuroDebian where the FSLDIR environment variable is not set, or your code expects fsl and NOT fsl5.0-? 
+
+1. Check `echo $PATH`
+2. This should return:
+	```/usr/ib/fsl/5.0```
+	If not, read below:
+
+FSL makes setting the right path hard because they make a bunch of symlinks to a single dispatch script instead of 
+putting the actual binaries on your `$PATH`. There is an FSL configuration script located in `/etc/fsl/5.0/fsl.sh` Copy this 
+to `/etc/profile.d/` which should be sourced by shells (system-wide environment, not per-user config). Once copied, run 
+`source /etc/profile.d/fsl.sh`
+
+## Adding SPSS to PATH
+
+So SPSS is installed, but you don't want to follow the complicated steps to call the program every time you need it. No 
+problem, add it to PATH
+
+1. Edit the bashrc file
+
+	```sudo nano ~/.bashrc```
+
+2. Scroll to last line in file and enter
+
+	```$ export PATH=$PATH:/opt/IBM/SPSS/Statistics/24/bin```
+
+3. Restart the bashrc services
+
+	```source ~/.bashrc```
+
+4. Now you can type `stats` from any directory and open SPSS
+
+# Symbolic Links
+
+
+## You just updated to the newest Matlab. Here is how you update the symbolic link
+
+You have the latest Matlab (great! maybe...). But when you type `matlab` from a command line, the old version opens. Oops! 
+This fix will make it so that the latest version of Matlab opens.
+
+1. Change directory into your local bin (it should already have a ‘matlab’ symlink)
+
+	```$ cd usr/local/bin```
+
+2. Update the symbolic link so that it points to the newest matlab
+
+	```$ sudo ln -fs /usr/local/MATLAB/R2018a/bin/matlab matlab```
