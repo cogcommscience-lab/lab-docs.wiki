@@ -379,6 +379,25 @@ sufficient privileges and you want to run it again as a superuser:
 
 	```locate directoryorfilename```
 
+8. How to restart a system remotely. Do not do this unless absolutely necessary. We do not turn systems off. If you are going 
+to reboot a system, check with lab members first to make sure they aren't also using it.
+
+	Restart now:
+
+	```$ sudo /sbin/shutdown -r now```
+
+	Restart in 2 minutes with a warning message:
+
+	```$ sudo /sbin/shutdown -r +2 system patch and restart```
+
+	Shut a system down, NO RESTART, in 2 minutes with a warning message
+
+	```$ sudo /sbin/shutdown -h +2 system shut down for upcoming power outage```
+
+9. If a machine gets into a login loop on the lock screen, try this:
+
+```$ sudo dpkg-reconfigure gnome-shell```
+
 # Severe Threats and Paranoia
 
 "Unix shell" is an antonym for "idiot-proof" -- it is extremely unforgiving of mistakes. Please do not run any command that 
