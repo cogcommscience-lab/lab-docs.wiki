@@ -41,7 +41,7 @@ number option.
 
 You can do the same for the last n lines of a file.
 
-```# tail -20 filename```
+```$ tail -20 filename```
 
 ## How to connect to various lab machines
 
@@ -129,7 +129,16 @@ A ssh alias makes it even faster to connect to a remote machine. To set one up:
 
 2. In the file, write a new line for each alias, e.g.,
 
-	```$ alias scom-marr='ssh huskey.29@scom-marr'```
+	```alias scom-marr='ssh name.#@scom-marr'```
+	```alias scom-corkin='ssh localusernameoncorkin@scom-corkin'```
+
+3. Restart `.bash_aliases`
+
+	```$ source ~/.bash_aliases```
+
+4. You can now ssh into systems simply by entering, e.g.,
+
+	```$ scom-marr```
 
 ### How to do x-forwarding
 
@@ -147,3 +156,49 @@ quickly (but tradeoff quality - if quality and not speed matters, don't use `arc
 You can now call programs that rely on x. For example, fsl (and its various viewers):
 
 ```$ fsl```
+
+
+# A Crash Course in a Shell
+
+The text-based environment you'll use to interact with remote machines is called a shell. There are many different programs. 
+By default, Ubuntu and macOS use the `bash` shell. The next section explains some core shell concepts before providing a 
+non-exhaustive list of shell commands.
+
+## Core Concepts
+
+### Commands and their flags/arguments
+
+Your input to the shell takes the general form:
+
+```$ command -flags arguments```
+
+where command is some program installed on the system, -flags are single letters which modify command behavior, and arguments 
+are one or more objects to be accessed or modified by the command. Flags are generally needed for specialized uses of a 
+command. Arguments are not required for all commands, but when they are, they are most often the paths to files. For example:
+
+```$ ls -lh /home/username```
+
+`ls` is a command to list files in a directory (see below)
+`-lh` tells the ls command to include more detailed information and use human-readable filesizes (see below)
+`/home/username` tells ls which directory to list files for, in this case, files in the home directory for username
+
+NOTE: for certain programs, some flags are introduced with -- instead of - and are written out in words instead of individual 
+letters.
+
+### An Important Note on How Commands Work
+
+All paths are interpreted relative to the current working directory, where all directories branch from the filesystem root, 
+`/`. If you are working in `/home/username', running `command x` and `command /x` are not equivalent. In this example, 
+`command x` runs a program in your current working directory whereas `command /x` runs a prgram in the `/x` directory.
+
+As an alternate example... If you are working in `/home/username' `command x` and `command /home/username/x` are equivalent.
+
+## A smattering of useful commands
+
+0. man [command] – MANual for the given command. This is the 0th on the list because it is the most useful command out there! 
+If you're ever confused about how to use some command (lets say `chown,` which I mention briefly below) then just do something 
+like:
+
+	```$ man chown```
+
+1. `pwd` -- Print Working Directory i.e. return the path of the current directory. Doesn't take an argument.
