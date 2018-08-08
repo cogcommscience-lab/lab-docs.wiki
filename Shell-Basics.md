@@ -32,23 +32,6 @@ If you want a quick look at load averages, then run:
 
 ```$ uptime```
 
-## How to do x-forwarding
-
-Lets say you just did an analysis on Unity, and you want to have a look at the results. You could copy the data from Unity to 
-your local workstation, but that is slow and a pain. Or, you could use x-forwarding to run some simple graphics programs that 
-rely on x.
-
-The first step is to ssh into Unity with x-forwarding
-
-```$ ssh -Xc arcfour name.#@unity.asc.ohio-state.edu```
-
-NOTE: the `-Xc` flag starts x-forwarding for your ssh session, `arcfour` is a form of compression so that graphics load 
-quickly (but tradeoff quality - if quality and not speed matters, don't use `arcfour`)
-
-You can now call programs that rely on x. For example, fsl (and its various viewers):
-
-```$ fsl```
-
 ## How to quickly read parts of text files
 
 By default, you can only read the first ten lines of a file. You can change the number of lines displayed by specifying a 
@@ -130,8 +113,37 @@ makes it easier to ssh into a remote machine. This is simple:
 3. Add the IP addressess for the remote machines. You'll want to add these IPs BELOW the IP address for your local machine 
 (probably something like 127.0.0.1). You'll want to start adding IPs on line 3. IP addresses for lab systems are:
 
-	```
-128.146.45.245  scom-marr
-128.146.241.19  scom-miller
-128.146.241.17  scom-corkin
 ```
+128.146.45.245  scom-marr (Unity cluster)
+128.146.241.19  scom-miller (Lab workstation)
+128.146.241.17  scom-corkin (Lab workstation)
+```
+
+### How to add ssh aliases to make getting into remote systems even easier
+
+A ssh alias makes it even faster to connect to a remote machine. To set one up:
+
+1. Edit the hidden `.bash_aliases` file in your home directoury. This example uses the `nano` text editor.
+
+	```$ nano ~/.bash_aliases```
+
+2. In the file, write a new line for each alias, e.g.,
+
+	```$ alias scom-marr='ssh huskey.29@scom-marr'```
+
+### How to do x-forwarding
+
+Now that you have this set up, lets say you just did an analysis on Unity, and you want to have a look at the results. You could copy the data from Unity to 
+your local workstation, but that is slow and a pain. Or, you could use x-forwarding to run some simple graphics programs that 
+rely on x.
+
+The first step is to ssh into Unity with x-forwarding
+
+```$ ssh -Xc arcfour scom-marr```
+
+NOTE: the `-Xc` flag starts x-forwarding for your ssh session, `arcfour` is a form of compression so that graphics load 
+quickly (but tradeoff quality - if quality and not speed matters, don't use `arcfour`)
+
+You can now call programs that rely on x. For example, fsl (and its various viewers):
+
+```$ fsl```
