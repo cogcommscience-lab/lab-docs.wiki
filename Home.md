@@ -16,7 +16,7 @@
 * Working in the lab: Need to make this
 * Richard's expecations: Need to make this
 
-## Helpufl Tips
+## Helpful Tips
 * Create a page that links to helpful guides for trainees
 
 ## Contribute
