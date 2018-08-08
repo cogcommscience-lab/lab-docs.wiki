@@ -1,3 +1,4 @@
+# Getting Started
 Edits to the lab Wiki are restricted to lab members
 
 For brand new users, follow these steps to get started:
@@ -17,3 +18,8 @@ NOTE: This assumes:
 ```bash
 $ git clone git@github.com:https://github.com/cogcommscience-lab/lab-docs.wiki.git
 ```
+
+# Quick Tips
+GitHub uses a [special flavor of markdown](https://help.github.com/categories/writing-on-github/). It is easy to use, but 
+[here is a great guide](https://guides.github.com/features/mastering-markdown/) with examples of most everything you will 
+need.
