@@ -121,16 +121,16 @@ makes it easier to ssh into a remote machine. This is simple:
 
 1. Change to the `/etc` directory
 
-```$ cd /etc```
+	```$ cd /etc```
 
 2. Use a text editor to add IP address information. This example uses the `nano` text editor.
 
-```$ nano hosts```
+	```$ nano hosts```
 
 3. Add the IP addressess for the remote machines. You'll want to add these IPs BELOW the IP address for your local machine 
 (probably something like 127.0.0.1). You'll want to start adding IPs on line 3. IP addresses for lab systems are:
 
-```
+	```
 128.146.45.245  scom-marr
 128.146.241.19  scom-miller
 128.146.241.17  scom-corkin
