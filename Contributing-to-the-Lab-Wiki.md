@@ -24,4 +24,4 @@ GitHub uses a [special flavor of markdown](https://help.github.com/categories/wr
 [here is a great guide](https://guides.github.com/features/mastering-markdown/) with examples of most everything you will 
 need.
 
-If you want to link to a specific Wiki page, this is easy. Just type `<[[This Page Title]]>`. This will link you to a page with "This Page Title".
+If you want to link to a specific Wiki page, this is easy. Just type `[[This Page Title]]`. This will link you to a page with "This Page Title".
