@@ -188,10 +188,10 @@ letters.
 ### An Important Note on How Commands Work
 
 All paths are interpreted relative to the current working directory, where all directories branch from the filesystem root, 
-`/`. If you are working in `/home/username', running `command x` and `command /x` are not equivalent. In this example, 
+`/`. If you are working in `/home/username`, running `command x` and `command /x` are not equivalent. In this example, 
 `command x` runs a program in your current working directory whereas `command /x` runs a prgram in the `/x` directory.
 
-As an alternate example... If you are working in `/home/username' `command x` and `command /home/username/x` are equivalent.
+As an alternate example... If you are working in `/home/username command x` and `command /home/username/x` are equivalent.
 
 ## A smattering of useful commands
 
