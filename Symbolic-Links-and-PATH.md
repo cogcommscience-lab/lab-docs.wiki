@@ -1,3 +1,20 @@
+
+# Symbolic Links
+A symbolic link, also termed a soft link, is a special kind of file that points to another file, much like a shortcut in Windows or a Macintosh alias. 
+
+## You just updated to the newest Matlab. Here is how you update the symbolic link
+
+You have the latest Matlab (great! maybe...). But when you type `matlab` from a command line, the old version opens. Oops! 
+This fix will make it so that the latest version of Matlab opens.
+
+1. Change directory into your local bin (it should already have a ‘matlab’ symlink)
+
+	```$ cd usr/local/bin```
+
+2. Update the symbolic link so that it points to the newest matlab
+
+	```$ sudo ln -fs /usr/local/MATLAB/R2018a/bin/matlab matlab```
+
 # Path
 
 Path lets you call programs quickly from anywhere. You can check what programs are on path with:
@@ -43,19 +60,3 @@ problem, add it to PATH
 	```source ~/.bashrc```
 
 4. Now you can type `stats` from any directory and open SPSS
-
-# Symbolic Links
-
-
-## You just updated to the newest Matlab. Here is how you update the symbolic link
-
-You have the latest Matlab (great! maybe...). But when you type `matlab` from a command line, the old version opens. Oops! 
-This fix will make it so that the latest version of Matlab opens.
-
-1. Change directory into your local bin (it should already have a ‘matlab’ symlink)
-
-	```$ cd usr/local/bin```
-
-2. Update the symbolic link so that it points to the newest matlab
-
-	```$ sudo ln -fs /usr/local/MATLAB/R2018a/bin/matlab matlab```
