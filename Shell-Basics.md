@@ -276,7 +276,7 @@ VERY UGLY WAYS. READ THE PARANOIA SECTION BELOW BEFORE YOU USE THIS COMMAND!
 
 13. `touch <filename>` -- Use this to create a new empty file. For example:
 
-	```$ touch deletem.txt```
+	```$ touch deletme.txt```
 
 ## Understanding permissions and sudo
 
