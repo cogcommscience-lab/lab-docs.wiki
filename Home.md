@@ -1,5 +1,22 @@
-Welcome to the lab-docs wiki!
+# Welcome to the lab-docs wiki!
 
-Many thanks to [RILAB](https://github.com/RILAB/lab-docs/wiki) for their lab wiki, which we used as a template.
+## Computing
+*[[Shell Basics]]: Are you New to Linux? Shell? Both? Here is a crash course on how to use both.
+*Unity: Still need to make this page. Should link to Unity guide http://u.osu.edu/unitycompute/introduction-to-unity/
+*Git: Still need to make this page. Should link to PLOS paper http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668. Should also include https://github.com/RILAB/lab-docs/wiki/Git-Best-Practices
+*Styleguides: Still need to make, but here is some good guidance https://github.com/RILAB/lab-docs/wiki/Code-Styleguides
+*GitHub: We have a [CCS Lab GitHub](https://github.com/cogcommscience-lab)
 
-If you want to learn how to contribute to the Wiki, see [[Contributing to the Lab Wiki]].
+## Lab Resources
+*Calendar: [CCS Lab Calendar](https://calendar.google.com/calendar/embed?src=umn.edu_ttu48k449hpai0ai67025jfbc0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
+*Slack: Gotta set this up...
+
+## Expectations
+*Working in the lab: Need to make this
+*Richard's expecations: Need to make this
+
+## Helpufl Tips
+*Create a page that links to helpful guides for trainees
+
+## Contribute
+How to: See [[Contributing to the Lab Wiki]]
