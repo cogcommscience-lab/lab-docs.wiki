@@ -396,7 +396,7 @@ to reboot a system, check with lab members first to make sure they aren't also u
 
 9. If a machine gets into a login loop on the lock screen, try this:
 
-```$ sudo dpkg-reconfigure gnome-shell```
+	```$ sudo dpkg-reconfigure gnome-shell```
 
 # Severe Threats and Paranoia
 
