@@ -12,7 +12,7 @@
 
 ## Lab Resources
 * Calendar: [CCS Lab Calendar](https://calendar.google.com/calendar/embed?src=umn.edu_ttu48k449hpai0ai67025jfbc0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
-* Slack: Gotta set this up...
+* Slack: Our lab uses [Slack](https://cogcommscience.slack.com) for general communication.
 
 ## Expectations
 * Working in the lab: Need to make this
