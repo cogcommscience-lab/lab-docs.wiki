@@ -358,7 +358,7 @@ You also need this shortcut if you want to execute a file that is in the current
 application directories (defined in your users PATH environment variable, which you can check with `echo $PATH`). For 
 instance, if you're in your home folder and want to run an executable file `/home/username/script.py`, use:
 
-	```$ ./script.py```
+	``` $ ./script.py ```
 
 4. The directory 1 level higher in the filesystem hierarchy is represented as '..' If you want to change your directory to 1 
 level higher (e.g. from `/home/username/downloads` to `/home/username)`, use:
