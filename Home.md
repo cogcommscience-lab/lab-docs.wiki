@@ -6,6 +6,10 @@
 * [[Styleguide]]: How to write code in the lab.
 * [GitHub](https://github.com/cogcommscience-lab): We have a CCS Lab GitHub repo. Please use it.
 
+## Data Storage
+* [[PACS Server]]: Get access to raw fmri data from the CCBBI
+* [[Lab Servers]]: Details for our lab servers and workstations
+
 ## Helpful Tips
 * [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
 * [[Symbolic Links and PATH]]: Set your environment variables for FSL and Matlab.
