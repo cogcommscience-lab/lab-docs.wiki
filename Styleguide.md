@@ -15,6 +15,13 @@ Please do this for all projects, even small ones. For very small, one-off projec
 
 3. To the extent possible, write your code in a [Jupyter Notebook](https://jupyter.org/) 
 
+4. Do NOT use CaMeL CaPs or blank spaces when naming files. To the extent possible file names should be lower-case and use 
+underscore instead of a blank space.
+
+	```good_filename.txt```
+
+	```VeryBad no GoodFileName.txt```
+
 # Styleguides
 
 Part of the way to write easy to understand code is to make sure that it conforms to a given styleguide. Here are the 
