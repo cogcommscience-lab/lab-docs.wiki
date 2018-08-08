@@ -13,7 +13,6 @@ NOTE: This assumes:
 *You are working in the directory where you would like to clone the lab wiki (e.g., your home directory)
 *You have already set up [SSH keys for your GitHub account](https://help.github.com/articles/connecting-to-github-with-ssh/)
 
-`code`
 
 ```bash
 $ git clone git@github.com:https://github.com/cogcommscience-lab/lab-docs.wiki.git
