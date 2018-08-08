@@ -30,7 +30,7 @@ If you want very detailed information about system load, all the processes runni
 That said, the `top` command consumes system resources. So, if you are running a big analysis, this might not be a great idea. 
 If you want a quick look at load averages, then run:
 
-``$ uptime```
+```$ uptime```
 
 ## How to do x-forwarding
 
@@ -82,35 +82,35 @@ This assumes you have never generated an RSA keypair for your system. If you hav
 
 1. Create the RSA keypair
 
-```$ ssh-keygen -t rsa```
+	```$ ssh-keygen -t rsa```
 
 2. Store the Keys and Passphrase
 
-Once you have entered the Gen Key command, you will get a few more questions:
+	Once you have entered the Gen Key command, you will get a few more questions:
 
-```Enter file in which to save the key (/home/username/.ssh/id_rsa):```
+	```Enter file in which to save the key (/home/username/.ssh/id_rsa):```
 
-You can press enter here, saving the file to the user home directory
+	You can press enter here, saving the file to the user home directory
 
-```Enter passphrase (empty for no passphrase):```
+	```Enter passphrase (empty for no passphrase):```
 
-You do NOT have to enter a passprhase. This is basically an extra password on top of your key. If you do NOT want to enter a 
+	You do NOT have to enter a passprhase. This is basically an extra password on top of your key. If you do NOT want to enter a 
 passphrase, just press "enter" on your keyboard. You will be prompted to enter the passprhase again. If you did not enter a 
 passphrase, just hit "enter" again on your keyboard. You'll get an output telling you what happened.
 
-The public key is now located in `/home/username/.ssh/id_rsa.pub.` The private key (identification) is now located in 
+	The public key is now located in `/home/username/.ssh/id_rsa.pub.` The private key (identification) is now located in 
 `/home/username/.ssh/id_rsa.`
 
 3. Copy the public key
 
-Now it is time to place your public key on the remote machine. You'll want to do this by copying your public key to the remote 
+	Now it is time to place your public key on the remote machine. You'll want to do this by copying your public key to the remote 
 machine's authorized_keys file. This is simple:
 
-```$ ssh-copy-id username@machineipaddress```
+	```$ ssh-copy-id username@machineipaddress```
 
-You will get a message asking you if you want to add the key. Type `yes`
+	You will get a message asking you if you want to add the key. Type `yes`
 
-You can now ssh into a system without entering your password.
+	You can now ssh into a system without entering your password.
 
 If you get stuck, [here is a great guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
 
@@ -130,7 +130,8 @@ makes it easier to ssh into a remote machine. This is simple:
 3. Add the IP addressess for the remote machines. You'll want to add these IPs BELOW the IP address for your local machine 
 (probably something like 127.0.0.1). You'll want to start adding IPs on line 3. IP addresses for lab systems are:
 
-```128.146.45.245  scom-marr
+```
+128.146.45.245  scom-marr
 128.146.241.19  scom-miller
-128.146.241.17  scom-corkin```
-
+128.146.241.17  scom-corkin
+```
