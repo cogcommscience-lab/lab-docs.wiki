@@ -4,6 +4,10 @@ This page includes a non-exhaustive list of shell commands that you might find u
 Mangus, but has been added to over the years. If there is something you are trying to do in a terminal shell, this is a great 
 place to start looking for tips.
 
+## How to kill a process
+
+```$ ctrl+c```
+
 ## How to multiply a terminal session
 
 Tmux is a great resource. It keeps a terminal session active, even if you flip the lid closed on your laptop. This is great if 
