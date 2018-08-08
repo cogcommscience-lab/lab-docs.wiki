@@ -251,3 +251,80 @@ wanted to count the number of dicom files in the directory you are working in. Y
 
 12. `rm [file1]` -- ReMove the specified file. THERE IS NO "TRASH." IF YOU USE THIS COMMAND RECKLESSLY, THINGS WILL BREAK IN 
 VERY UGLY WAYS. READ THE PARANOIA SECTION BELOW BEFORE YOU USE THIS COMMAND!
+
+
+## Understanding permissions and sudo
+
+### Permissions
+
+All files stored on the system have access privileges (“permissions”) specifying who has access to read, write, or execute the 
+file. You can see these by using ls -lh. For example, consider this output from a file named `library.txt` that I have saved:
+
+```rwxr-xr-x 1 huskey_admin huskey_admin 246k Nov 13 2016 library.txt```
+
+Permissions depend on the owner (a particular user) and the group (a group of users). These are the 3rd and 4th columns in the 
+output from `ls -lh'. Here, we can see the file is owned by the user `huskey_admin` and the group `huskey_admin` (all users 
+are part of a group named after their username which is the default group ownership for their personal files). 
+
+The first column of r's, -'s, w's and x's shows the permissions. The first character represents that this file is a not 
+directory (d if it is, - if not). The next set of three characters shows that file is Readable, Writeable, and Executable by 
+its owner (huskey_admin). The next set of three shows that it is readable and executable, but not writeable, by other members 
+of the specified group (also huskey_admin).  The final set of three shows that it is readable and executable, but not 
+writeable, by "others" – that is, users who are neither the owner nor a member of the group.
+
+If you need to change ownership, use the command `chown [user]:[group] [file]` as in:
+
+```$ chown nobody:nogroup library.txt```
+
+To change user ownership:
+
+```$ chown nobody library.txt```
+
+If you need to change permissions, use the command `chmod [permissions] [file]` as in:
+
+```chmod u+x script.py```
+
+See 'man chmod' and 'man chown' for details on how to use these commands properly.
+
+If you need to expand premissions for directory you didn’t create:
+
+```sudo chmod a+rw somefile```
+
+NOTE: If you are trying to change permissions or ownership of a directory, you will need to use the `-R` flag.
+
+You may also find [this guide](https://www.wired.com/2010/02/modify_user_permissions/) helpful.
+
+
+### Sudo
+
+Ubuntu (and other Debian-type Linux distributions) do not have a `root` user account. Instead, root-level privileges are 
+granted by use of the `sudo` (Super-User DO) command, which takes another command as its argument, as in:
+
+```$ sudo nano /etc/some.config```
+
+A user can run `sudo` only if that user is a member of the group `sudo` (new lab members are not). When you run a command with 
+`sudo` for the first time in a session, you will be prompted for your password. There is no separate `sudo` password – just 
+the regular password for your account. **Subsequent uses of 'sudo' in the same session won't prompt again, so don't count on 
+the password prompt as a safety net against doing something bad.**
+
+# Using a Text Editor
+
+There are some beefy command-line text editors, but they have a steep learning curve. If you want to upgrade your 
+computer skills, I suggest you learn to use `emacs`. Others will virulently object that you should learn `vi` instead of 
+emacs. Honestly, though, if you just want to edit a configruation file, use `nano`, as in:
+
+```$ nano /etc/example.cfg```
+
+Nano is the most self-explanatory and user-friendly editor available. The relevant commands are listed at the bottom of the 
+screen. Read ^ as the control key. Note that “Write Out” = save. 
+
+# Other Tips
+
+1. If you want to run two commands serially, use `&&`, as in:
+
+	```$ cd /home/ysername && ls -lh```
+
+2. If you need to embed a command as an argument to a second command, enclose the embedded command inside a pair of grave 
+accent marks (also known as backticks), as in:
+
+	```$ ls -lh `locate authorized_keys` ```
