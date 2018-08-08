@@ -2,7 +2,7 @@
 
 ## Computing
 * [[Unity]]: A basic introduction (with relevant links) for how to run jobs on the Unity cluster.
-* [[Git]]: A quick introduction on how to use Git and GitHub for version control
+* [[Git]]: A quick introduction on how to use Git and GitHub for version control.
 * [[Styleguide]]: How to write code in the lab.
 * [GitHub](https://github.com/cogcommscience-lab): We have a CCS Lab GitHub repo. Please use it.
 
@@ -21,4 +21,6 @@
 ## Helpful Tips for Trainees
 
 ## Contribute
-* [[Contributing to the Lab Wiki]]: How you can add to the Wiki
+* [[Contributing to the Lab Wiki]]: How you can add to the Wiki.
+
+Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo, on which this wiki was modeled.
