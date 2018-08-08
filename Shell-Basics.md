@@ -157,7 +157,6 @@ You can now call programs that rely on x. For example, fsl (and its various view
 
 ```$ fsl```
 
-
 # A Crash Course in a Shell
 
 The text-based environment you'll use to interact with remote machines is called a shell. There are many different programs. 
@@ -165,6 +164,25 @@ By default, Ubuntu and macOS use the `bash` shell. The next section explains som
 non-exhaustive list of shell commands.
 
 ## Core Concepts
+
+### Wildcards
+
+You can use wildcards to make the same command happen to multiple files (for example). There are all sorts of ways to use 
+wildcards, and there are several different types of wildcards. These can be very powerful, but also very dangerous. The most 
+common wildcard you will use is probably `*`.
+
+`*` can represent any character, or even no character. This can be helpful if you, say, want to list all dicom files in a 
+directory, but not other non-dicom files in that directory. An exampele would be:
+
+```$ ls -lh *dcm```
+
+See [here](ylorfrancis.com/books/e/9781136695605/chapters/10.4324%2F9780203812853-12) for a helpful list of ways to use 
+wildcards.
+
+### Tab Completion
+
+Lets say you are changing a directory (more on that below). You do not have to type out the whole path. Instead, you can press 
+the "tab" key on your keyboard to complete parts of the path.
 
 ### Commands and their flags/arguments
 
@@ -252,7 +270,6 @@ wanted to count the number of dicom files in the directory you are working in. Y
 12. `rm [file1]` -- ReMove the specified file. THERE IS NO "TRASH." IF YOU USE THIS COMMAND RECKLESSLY, THINGS WILL BREAK IN 
 VERY UGLY WAYS. READ THE PARANOIA SECTION BELOW BEFORE YOU USE THIS COMMAND!
 
-
 ## Understanding permissions and sudo
 
 ### Permissions
@@ -294,7 +311,6 @@ NOTE: If you are trying to change permissions or ownership of a directory, you w
 
 You may also find [this guide](https://www.wired.com/2010/02/modify_user_permissions/) helpful.
 
-
 ### Sudo
 
 Ubuntu (and other Debian-type Linux distributions) do not have a `root` user account. Instead, root-level privileges are 
@@ -328,3 +344,121 @@ screen. Read ^ as the control key. Note that “Write Out” = save.
 accent marks (also known as backticks), as in:
 
 	```$ ls -lh `locate authorized_keys` ```
+
+3. The current directory is represented as '.' This is sometimes useful for commands like cp. For instance, if you want to 
+copy a default configuration file from /etc/ to your current directory:
+
+	```$ cp /etc/default/example.cfg .```
+
+You also need this shortcut if you want to execute a file that is in the current local directory rather than one of the main 
+application directories (defined in your users PATH environment variable, which you can check with `echo $PATH`). For 
+instance, if you're in your home folder and want to run an executable file `/home/username/script.py`, use:
+
+	```$ ./script.py```
+
+4. The directory 1 level higher in the filesystem hierarchy is represented as '..' If you want to change your directory to 1 
+level higher (e.g. from `/home/username/downloads` to `/home/username)`, use:
+
+	``` cd ..```
+
+5. Your home directory is represented as '~'. You can use this to access any files/subdirectories of your home as well, e.g. 
+`~/downloads/funny.gif` If you want to reference another user's home, use `~username`.
+
+6. If you want to repeat the most recent command, use '!!'. For example, if a command failed because you didn't have 
+sufficient privileges and you want to run it again as a superuser: 
+
+	```sudo !!```
+
+7. Ways to find files. Example one is for a directory, the second is more general
+
+	```find / -type d -name directoryname```
+
+	```locate directoryorfilename```
+
+# Severe Threats and Paranoia
+
+"Unix shell" is an antonym for "idiot-proof" -- it is extremely unforgiving of mistakes. Please do not run any command that 
+you don't understand. Please notify Richard of any changes you make to system configuration files (for instance, anything in 
+/etc/).
+
+Please be very careful using `rm` especially; **there is no "trash"** to restore files from. We keep a full backup, but there 
+is a chance that you delete everything before an image the latest image has been captured, and then work is lost. Also, restoring 
+from a backup is a giant pain. **Be VERY careful when using rm.**
+
+Some simple rules for how to use rm responsibly:
+
+1. **Make sure you know which machine you're using:** The default prompt in your shell shows is of the format 
+`username@computername [active directory]`. So, if you see "usernamescom-corkin ~", you know you're in your home folder on 
+Corkin. You can also check using the `hostname` command. 
+
+2. **Make absolutely certain you have the correct path:** Paths are relative to the current directory (`pwd` to check). 
+Remember that the base of the filesystem is just the root directory, `/`. If you are in `/home/username`, running `rm -rf x` 
+and `rm -rf /x` are NOT equivalent -- the former deletes `/home/rwh/x`, the latter `/x`. 
+
+3. **Make absolutely certain you understand which user the command will be run as:** When you use `sudo`, you have read/write 
+access to every file on the system, which means (to reiterate) that you can mess everything up. Be absolutely certain that you 
+know what is about to happen before running `sudo rm`! 
+
+4. **Double-check any wildcards:** Wildcards can help, but can also get you into serious trouble. Make sure you know exactly 
+what will happen before you use them, especially with `rm`
+
+# Transfering Files with scp
+
+In order to transfer a file from your personal machine to the remote machine, you need to use `scp` instead of connecting with 
+`ssh`. So, open a new terminal window on your personal machine, and run something like this (which would transfer a file from 
+your local machine to scom-corkin)
+
+```$ scp [file1] username@scom-corkin:```
+
+Note the `:` at the end of this command! If you leave it out, you'll find you have a new local copy of file1, named 
+`username@scom-corkin` :). The file will be transferred to your home folder. If you want to copy `[file1]` from your local 
+machine to a subdirectory of your home folder on the remote machine, use a command like:
+
+```$ scp [file1] username@scom-corkin:subdirectory```
+
+Or, if you want to copy something from a remote machine to your local machine, just flip the arguments:
+
+```$ scp username@scom-corkin:subdirectory/file1 [file1]```
+
+NOTE: Just like `cp`, `scp` needs the `-r` flag to copy a directory.
+
+# Transfering with rsync
+
+If you want to transfer directories from one remote machine to another remote machine, or you want to syncronize files on two 
+machines, you are best off using `rsync`.
+
+In this case, the example below assumes you want a subdirectory on scom-miller copied to your home directory on 
+scom-corkin.
+
+1. `ssh` into one of the remote machines (in this case, scom-corkin)
+
+	```$ scom-corkin```
+
+2. Change to the directory you want data copied INTO from the remote machine
+
+	```$cd ~``
+
+3. Enter this command:
+
+	```$ rsync -rhvzlP username@scom-miller:home/username/subdirectory_i_want_copied/ .```
+
+	Note the final period. The above command transfers the CONTENTS OF THE `subdirectory_i_want_copied` directory on 
+scom-miller to whatever directory you are working in on scom-corkin (in this instance, `~`).
+
+The flags are:
+
+`-r` recurse through directories
+`-h` make sizes more easily readable
+`-v` be verbose
+`-z` compress the transfer
+`-l` transfers symlinks (this is a lowercase l)
+`-P` use partial+progress options (lets you easily watch progress and resume if the connection is interrupted)
+
+You can interrupt with `ctl+c` and restart it with the `l` option included without losing any progress.
+
+# How to Use Regular Expressions to Rename Many Files at Once
+
+Have fun with this one. Here is a helpful [guide](https://www.tecmint.com/rename-multiple-files-in-linux/).
+
+See [also](https://xkcd.com/1171/)
+
