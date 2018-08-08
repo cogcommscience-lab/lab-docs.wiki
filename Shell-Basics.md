@@ -202,3 +202,52 @@ like:
 	```$ man chown```
 
 1. `pwd` -- Print Working Directory i.e. return the path of the current directory. Doesn't take an argument.
+
+2. `ls (-lh) [directory]` -- LiSt contents i.e. return a list of all files and directories inside the specified directory. If 
+no directory is specified, it uses the current directory (equivalent to running `ls .`, see below). `-l` (Long) gives info on 
+ownership, permissions, file size, and modification time. `-h` (Human-readable) prints filesizes with MB/GB/TB as appropriate 
+for that file (default behavior doesn't vary the unit of measurement).
+
+3. `cd [directory]` -- Change Directory to the one specified. Recalling that paths are interpreted based on the working 
+directory, note that `cd /etc` and `cd etc` are different (unless you are currently working in `/`, which you generally 
+shouldn't). 
+
+4. `cp (-r) [file1] [file2]` --CoPy file1 to file2. If file1 is a directory, you must specify `-r` (recursive) to copy all of 
+its contents. 
+
+5. `mv [file1] [file2]` --MoVe file1 to file2. If you need to rename a file, use mv, as in:
+
+	```$ mv old_name new_name```
+
+6. `df (-h) and du (-h)` – No idea what these are supposed to stand for, but you can list the filesystem usage (% of space 
+used, etc) for all mounted filesystems using `df -h`. You can also calculate the size of a directory particular and all its 
+children using `du -h [directory]`. 
+
+7. `top` – Shows stats about memory and CPU usage, and the programs which are consuming the most resources. Doesn't take an 
+argument.
+
+8. `locate [keyword]` – Used to locate a file within the filesystem whose location is unknown. If you have just installed 
+something, it will not be indexed for searching yet; run 'sudo updatedb' to index it. 
+
+9. `ps (-ef)` -- ProceSes i.e. returns the processes currently running on the system which are owned by your user. `-e` 
+returns processes owned by all users, while `-f` returns more detailed information. I suggest using `-ef` to get the most 
+relevant information. Doesn't take an argument. Most useful in conjunction with grep, explained next.
+
+10. `grep [keyword] [file1]` – search file1 for keyword and return any matching lines. Specifying a file is optional; more 
+often, grep's input is a pipe from another command (see details on how to use pipes below), as in:
+
+	```$ ps -ef | grep python```
+
+	This line will (a) run `ps -ef` and (b) use the output of `ps -ef` as input to grep, searching the list of all active 
+processes for one with 'apache' as part of the name. 
+
+11. `|` - The above is just one exampe of using a pipe `|` command. You can make complex arguments. For example, lets say you 
+wanted to count the number of dicom files in the directory you are working in. You could do this with:
+
+	```$ ls -l | grep "dcm" | wc -l```
+
+	Here, `ls -l` lists all files in the working directory, `grep "dcm" searches that output for any that include dcm, and 
+`wc -l` counts the number of lines. Together, this would tell you how many dicoms are in a working directory.
+
+12. `rm [file1]` -- ReMove the specified file. THERE IS NO "TRASH." IF YOU USE THIS COMMAND RECKLESSLY, THINGS WILL BREAK IN 
+VERY UGLY WAYS. READ THE PARANOIA SECTION BELOW BEFORE YOU USE THIS COMMAND!
