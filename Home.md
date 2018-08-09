@@ -19,7 +19,7 @@
 * Slack: Our lab uses [Slack](https://cogcommscience.slack.com) for general communication.
 
 ## Expectations
-* Working in the lab: Need to make this
+* [[Lab Manual]]: Everything you need to know about working in the lab.
 * Richard's expecations: Need to make this
 
 ## Helpful Tips for Trainees
