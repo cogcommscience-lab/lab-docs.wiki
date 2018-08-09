@@ -40,7 +40,7 @@ enter the following command, which will submit ALL `.pbs` scripts in that direct
 5. For a quick list of commands on running your job, see 
 [here](http://www.physics.ohio-state.edu/TWiki/bin/view/PhysicsComputingHelp/ClusterComputing)
 
-6. w to delete all jobs for a user:
+6. How to delete all jobs for a user:
 
 	```$ qselect -u <username> | xargs qdel```
 
