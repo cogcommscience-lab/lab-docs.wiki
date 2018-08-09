@@ -29,7 +29,7 @@ can do to achieve these goals:
 different ages, genders, gender or sexual identities or expressions, ethnicities, races, religions, marital or family status, 
 veteran status, socioeconomic status, national origin, political affiliation, ability or disability to consider working in our 
 lab or participating in one of our research studies. We actively support diversity initiatives within the [School of 
-Communication] (https://comm.osu.edu/diversity) and the broader [Ohio State University](https://www.osu.edu/initiatives/diversity.html). Respect for persons and equal opportunities regardless of background are 
+Communication](https://comm.osu.edu/diversity) and the broader [Ohio State University](https://www.osu.edu/initiatives/diversity.html). Respect for persons and equal opportunities regardless of background are 
 foundational principles of our lab.
 
 * Support Lab Members: The people you are working with now will likely be your colleagues (and hopefully friends) for the rest 
