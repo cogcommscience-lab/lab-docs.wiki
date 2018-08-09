@@ -25,3 +25,5 @@ GitHub uses a [special flavor of markdown](https://help.github.com/categories/wr
 need.
 
 If you want to link to a specific Wiki page, this is easy. Just type `[[This Page Title]]`. This will link you to a page with "This Page Title".
+
+If you figure out how to do something cool, please add it (and the relevant GitHub repo and notebooks) to the Wiki!
