@@ -1,6 +1,3 @@
-# Table of Contents
-
-
 # Welcome!
 
 Welcome to the Cognitive Communication Science Lab in the School of Communication at The Ohio State University. We are really 
