@@ -109,7 +109,7 @@ code, and develop your project with sharing and reproducibility in mind. See our
 
 We follow APA guidelines:
 
-	"Authorship credit should reflect the individual's contribution to the study. An author is considered anyone involved 
+> Authorship credit should reflect the individual's contribution to the study. An author is considered anyone involved 
 with initial research design, data collection and analysis, manuscript drafting, and final approval. However, the following do 
 not necessarily qualify for authorship: providing funding or resources, mentorship, or contributing research but not helping 
 with the publication itself. The primary author assumes responsibility for the publication, making sure that the data are 
@@ -143,7 +143,7 @@ lab. If you figure out how to do something cool, or have some tips for pulling s
 
 ## Lab Communication
 
-Lab communication will primarially happen via email (members@cogcommscience.com) and Slack (cogcommscience.slack.com). Email 
+Lab communication will primarially happen via email (members@cogcommscience.com) and Slack (https://cogcommscience.slack.com). Email 
 Richard to get added to the lab email list and Slack.
 
 For Slack, please try to keep each chanel focused and on-topic. For messages to just one person, use direct messages. Slack 
