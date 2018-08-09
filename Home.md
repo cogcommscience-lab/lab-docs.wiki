@@ -20,7 +20,7 @@
 
 ## Expectations
 * [[Lab Manual]]: Everything you need to know about working in the lab.
-* Richard's expecations: Need to make this
+* [[Expectations]]: What is expected of you, and what you can expect of me.
 
 ## Helpful Tips for Trainees
 
