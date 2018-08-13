@@ -19,7 +19,7 @@ time. Want to add something, or see an idea better articulated? Then talk with R
 
 Science is hard. Full stop. Doing good science is hard, slow, and sometimes painful. But it can also be thrilling! Making a 
 discovery, finding support for your hypothesis, getting code to run, these can be powerful moments of triumph. Our goal in the 
-lab is to support eachother in the hard parts and celebrate moments of success. With this in mind, there are a few things we 
+lab is to support each other in the hard parts and celebrate moments of success. With this in mind, there are a few things we 
 can do to achieve these goals:
 
 * Support Diversity: Diversity and diverse viewpoints make our science better! We embrace and actively encourage members of 
@@ -32,7 +32,7 @@ foundational principles of our lab.
 * Support Lab Members: The people you are working with now will likely be your colleagues (and hopefully friends) for the rest 
 of your (academic or non-academic careers). Show them respect, help them, and look for help from them.
 
-* Do Work You Care About: If you don't care about what you are doing, then why are ou doing it? The big perk of science is 
+* Do Work You Care About: If you don't care about what you are doing, then why are you doing it? The big perk of science is 
 that we have a lot of control over what we do. Sometimes we have to work on things we don't like. That is true of any job. But 
 if you don't like everything you are doing, then something needs to change.
 
@@ -42,15 +42,15 @@ calculations to make sure things are working the way they are supposed to. Don't
 integrity are of the highest importance.
 
 * Be Honest: Do not plagiarize. Do not fabricate data. Do not fudge results. Do not engage in questionable research practices. 
-Don't p-hack. Don't know what these things are or why they matter? Academic miscounduct is **not** tolerated and is grounds 
+Don't p-hack. Don't know what these things are or why they matter? Academic misconduct is **not** tolerated and is grounds 
 for expulsion from the lab. Instances of academic misconduct will be reported to OSU.
 
-* Find A Balance: Sicence is hard (see a theme here?). And sometimes science is isolating. If you are struggling, talk with 
+* Find A Balance: Science is hard (see a theme here?). And sometimes science is isolating. If you are struggling, talk with 
 Richard. If you are uncomfortable talking with Richard, seek [resources on 
 campus](https://ccs.osu.edu/about-us-and-our-services/on-campus-resources/) or talk with another faculty member. Don't 
 say silent. If there is an issue, bring it up.
 
-* Stay State-of-the-Art: Follow leading scientists on Twitter. Set up an RSS feed for important Jounrals. Use Research Gate 
+* Stay State-of-the-Art: Follow leading scientists on Twitter. Set up an RSS feed for important Journals. Use Research Gate 
 and Google Scholar.
 
 * Have a Life: Work-life balance is critical. This balance looks a little different for everyone. But have a life outside of 
@@ -58,7 +58,7 @@ the lab. Don't abandon your hobbies. If you are feeling overwhelmed, talk with R
 
 ### Small Picture
 
-* Sick? Stay home. Take care of yourself first! If you have meetings, try to reschedule them. If you are running particpants, 
+* Sick? Stay home. Take care of yourself first! If you have meetings, try to reschedule them. If you are running participants, 
 see if someone else can run them.
 
 * There is no time clock: You aren't expected in the lab on weekends or holidays. No one expects you to stay late at night. 
@@ -73,10 +73,10 @@ the lab doors open if no one is inside.
 * Keep it clean: We have a nice coffee maker, fridge, and microwave. Please keep them clean. This is a shared space for all of 
 us. Lets keep it nice and tidy. There is a vacuum cleaner and wipes if you spill.
 
-* Put things where they belong: Did you check out some lab equpment? Borrow a book? Bring it back, and put it back where you 
+* Put things where they belong: Did you check out some lab equipment? Borrow a book? Bring it back, and put it back where you 
 found it.
 
-* Dress code: We are a casual lab. But do dress nicely when working with particpants.
+* Dress code: We are a casual lab. But do dress nicely when working with participants.
 
 * Be on time or early: Show up for your meetings or participant session on time or a little early. Don't keep people waiting. 
 It is rude.
@@ -102,7 +102,7 @@ code, and develop your project with sharing and reproducibility in mind. See our
 [details](https://github.com/cogcommscience-lab/lab-docs/wiki/Git) and 
 [styleguides](https://github.com/cogcommscience-lab/lab-docs/wiki/Styleguide).
 
-## Authoship
+## Authorship
 
 We follow APA guidelines:
 
@@ -122,7 +122,7 @@ expect first-author. Authorship order may change depending on contribution and e
 
 Compliance with all [OSU Human Subjects policies and procedures](http://orrp.osu.edu/irb/osuirbpolicies/) is critical. All lab 
 members must complete [OSU's IRB training](http://orrp.osu.edu/irb/training-requirements/). Failure to comply with these 
-policies can cause serious harm to our participants. Compliance failures might also result in our research privliges being 
+policies can cause serious harm to our participants. Compliance failures might also result in our research privileges being 
 revoked. Studies cannot begin without IRB approval, and study protocols must strictly follow what was approved by IRB.
 
 If a participant becomes sick, uncomfortable, or there is some other issue during a research session, notify Richard right 
@@ -140,10 +140,10 @@ lab. If you figure out how to do something cool, or have some tips for pulling s
 
 ## Lab Communication
 
-Lab communication will primarially happen via email (members@cogcommscience.com) and Slack (https://cogcommscience.slack.com). Email 
+Lab communication will primarily happen via email (members@cogcommscience.com) and Slack (https://cogcommscience.slack.com). Email 
 Richard to get added to the lab email list and Slack.
 
-For Slack, please try to keep each chanel focused and on-topic. For messages to just one person, use direct messages. Slack 
+For Slack, please try to keep each channel focused and on-topic. For messages to just one person, use direct messages. Slack 
 will be a major form of communication for our lab. So please install it on your phone and computer. You are not expected to 
 check Slack or email nights, weekends, or holidays.
 
