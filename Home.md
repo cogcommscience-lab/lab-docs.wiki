@@ -40,6 +40,7 @@
 * Kelsky, 2015: [The professor is in: The essential guide to turing your PhD into a job](https://www.amazon.com/dp/0553419420)
 * Van Bavel: [Tips for writing an outstanding research statement](https://static1.squarespace.com/static/574317af1d07c02a84a63da6/t/5827c2fde3df28280c968f7c/1479000830109/NYU_research_statement_tips.pdf)
 * Fyshe, 2018: [How to start a research lab](http://science.sciencemag.org/content/361/6402/618)
+* Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
 
 ### Tips for Writing
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
