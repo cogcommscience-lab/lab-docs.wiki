@@ -400,6 +400,10 @@ to reboot a system, check with lab members first to make sure they aren't also u
 
 	```$ sudo dpkg-reconfigure gnome-shell```
 
+10. If you get stuck on an Authentication Error loop on the lock screen, move to a TTY with 'ctrl+alt+f2' or 'ctrl+alt+f3' on the lock screen. Login and:
+
+	```$ sudo apt install --reinstall gdm3 gnome-settings-daemon gnome-shell ubuntu-desktop```
+
 # Severe Threats and Paranoia
 
 "Unix shell" is an antonym for "idiot-proof" -- it is extremely unforgiving of mistakes. Please do not run any command that 
