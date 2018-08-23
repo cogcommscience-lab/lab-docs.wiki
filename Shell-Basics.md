@@ -404,6 +404,8 @@ to reboot a system, check with lab members first to make sure they aren't also u
 
 	```$ sudo apt install --reinstall gdm3 gnome-settings-daemon gnome-shell ubuntu-desktop```
 
+Then get back into the GUI session with `ctrl+alt+f1`
+
 # Severe Threats and Paranoia
 
 "Unix shell" is an antonym for "idiot-proof" -- it is extremely unforgiving of mistakes. Please do not run any command that 
