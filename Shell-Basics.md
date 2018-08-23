@@ -50,7 +50,7 @@ You can do the same for the last n lines of a file.
 ## How to connect to various lab machines
 
 You will connect using the secure shell protocol, SSH. SSH encrypts all traffic and requires authentication. We are not 
-running an FTP server; if you need to transfer files, use the secure copy command, 'scp' (see explanation below). To ssh into 
+running an FTP server; if you need to transfer files, use the secure copy command, `scp` (see explanation below). To ssh into 
 a system, just open a terminal and execute:
 
 ```$ ssh username@machineipaddress```
@@ -400,7 +400,7 @@ to reboot a system, check with lab members first to make sure they aren't also u
 
 	```$ sudo dpkg-reconfigure gnome-shell```
 
-10. If you get stuck on an Authentication Error loop on the lock screen, move to a TTY with 'ctrl+alt+f2' or 'ctrl+alt+f3' on the lock screen. Login and:
+10. If you get stuck on an Authentication Error loop on the lock screen, move to a TTY with `ctrl+alt+f2` or `ctrl+alt+f3` on the lock screen. Login and:
 
 	```$ sudo apt install --reinstall gdm3 gnome-settings-daemon gnome-shell ubuntu-desktop```
 
