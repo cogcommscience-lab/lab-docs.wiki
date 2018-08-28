@@ -21,3 +21,7 @@ Be SURE to add large data e.g., `.dcm` and `.nii.gz` files to `.gitignore`.
 
 Commits are the backbone of our lab's software versioning. Your messages must be helpful, and explain what the change did. Do 
 not revise the commit history, and do not submit commits without a message.
+
+## Other Helpful Tips
+
+Check out this [great guide](https://ohshitgit.com/) one of the 2018 Neurohackacademy members made.
