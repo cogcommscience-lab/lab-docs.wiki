@@ -5,6 +5,7 @@
 * [[Git]]: A quick introduction on how to use Git and GitHub for version control.
 * [[Styleguide]]: How to write code in the lab.
 * [GitHub](https://github.com/cogcommscience-lab): We have a CCS Lab GitHub repo. Please use it.
+* [Introduction to Unix](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/): Learn how to use the Unix Shell
 
 ## Data Storage
 * [[PACS Server]]: Get access to raw fmri data from the CCBBI
