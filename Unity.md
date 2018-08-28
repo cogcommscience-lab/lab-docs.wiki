@@ -46,3 +46,8 @@ enter the following command, which will submit ALL `.pbs` scripts in that direct
 
 7. Having trouble with Unity? Need software installed? Submit an email ticket to asctech@osu.edu being sure to include 
 "Unity Cluster" in the email subject line.
+
+
+8. Where are my output files (e.g., std out/in)?
+
+	```~/$QSUBSUMITDIR/myjobname.oJOBID/```
