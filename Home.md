@@ -25,6 +25,9 @@
 ## Contribute
 * [[Contributing to the Lab Wiki]]: How you can add to the Wiki.
 
+## IRB
+* [[IRB]]: How to complete IRB training at OSU.
+
 ## Helpful Tips for Trainees
 
 ### Inclusion and Diversity
