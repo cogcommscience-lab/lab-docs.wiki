@@ -21,20 +21,20 @@ Steps:
 
 2. Double check that server is not already mounted on root
 
-	'$ cd /asc'
+	`$ cd /asc`
 
 	If the above fails, server is not mounted. You will want to mount it by entering:
 
-	'$ sudo mount -vv -o sec=krb5p,vers=4 com-fs01.asc.ohio-state.edu:/com01 /asc'
+	`$ sudo mount -vv -o sec=krb5p,vers=4 com-fs01.asc.ohio-state.edu:/com01 /asc`
 
 	If you can change into the server directory on root, then you will need to unmount it
 
-	'$ sudo umount -f -l /asc'
+	`$ sudo umount -f -l /asc`
 
 	Then remount the server by following the commands above.
 
 3. You can now access the lab server
 
-	'$ cd /asc/huskey_group'
+	`$ cd /asc/huskey_group`
 
 
