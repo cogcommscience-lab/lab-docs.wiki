@@ -26,3 +26,4 @@ not revise the commit history, and do not submit commits without a message.
 
 Check out this [great guide](https://ohshitgit.com/) one of the 2018 Neurohackacademy members made.
 You'll want to set up [ssh for GitHub](https://help.github.com/articles/connecting-to-github-with-ssh/), which will make your life MUCH easier.
+After you set up SSH, be sure to [switch any remote repos FROM https TO ssh](https://help.github.com/articles/changing-a-remote-s-url/#switching-remote-urls-from-https-to-ssh).
