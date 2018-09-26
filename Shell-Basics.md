@@ -485,7 +485,9 @@ The flags are:
 `-l` transfers symlinks (this is a lowercase l)
 `-P` use partial+progress options (lets you easily watch progress and resume if the connection is interrupted)
 
-You can interrupt with `ctl+c` and restart it with the `l` option included without losing any progress.
+You can interrupt with `ctl+c` and restart it with the `--append-verify` option included without losing any progress.
+
+More details on how to [restart rsync](https://superuser.com/questions/254530/rsync-only-changed-files).
 
 # How to Use Regular Expressions to Rename Many Files at Once
 
