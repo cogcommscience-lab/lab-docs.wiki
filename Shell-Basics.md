@@ -487,7 +487,7 @@ The flags are:
 
 You can interrupt with `ctl+c` and restart it with the `--append-verify` option included without losing any progress.
 
-More details on how to [restart rsync](https://superuser.com/questions/254530/rsync-only-changed-files).
+More details on how to [restart rsync](https://unix.stackexchange.com/questions/48298/can-rsync-resume-after-being-interrupted).
 
 # How to Use Regular Expressions to Rename Many Files at Once
 
