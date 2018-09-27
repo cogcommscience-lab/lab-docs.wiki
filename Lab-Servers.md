@@ -39,3 +39,13 @@ Steps:
 	`$ cd /asc/huskey_group`
 
 
+# Connect from Wifi, or from off Campus
+
+You will need two-factor authentication [using Duo](https://buckeyepass.osu.edu/)to access the lab servers from wifi or from an off campus location. There are two access options:
+
+1. Install and connect using a [VPN](https://osuasc.teamdynamix.com/TDClient/KB/Search?SearchText=%23vpn)
+
+2. Connect via SSH using [Jump Host](https://osuasc.teamdynamix.com/TDClient/KB/ArticleDet?ID=29849)
+
+Option #1 is easiest to configure. But it comes with some drawbacks in that it can have slower connection speed and the connection times out. Option #2 is a little more invoved to configure, but resolves the limitations of VPN access.
+
