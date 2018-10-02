@@ -38,6 +38,8 @@ Steps:
 
 	`$ cd /asc/huskey_group`
 
+NB: If you ssh into scom-hopper, the mountable directories are at `/srv/com01`
+
 
 # Connect from Wifi, or from off Campus
 
