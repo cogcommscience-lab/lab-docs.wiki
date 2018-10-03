@@ -48,9 +48,9 @@ scom-hopper is secured using the Kerberos network authentication protocol. This 
 
 	```
 	$ ktutil
-	$ ktutil:   addent -password -p name.# -k 1 -e rc4-hmac
+	$ ktutil: addent -password -p name.# -k 1 -e rc4-hmac
 	$ Password for name.#@ASC.OHIO-STATE.EDU:
-	$ ktutil:  wkt name.#.keytab
+	$ ktutil: wkt name.#.keytab
 	$ ktutil: q
 	```
 
