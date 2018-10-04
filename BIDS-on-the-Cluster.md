@@ -5,7 +5,7 @@ BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/a
 ## How to run FMRIPREP
 
 * For testing, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1). You may want to increase the default memory settings. NB: This may already be installed on your workstation. Check.
-* Pull the latest version of fmriprep `docker pull poldracklab/fmriprep:latest'
+* Pull the latest version of fmriprep `docker pull poldracklab/fmriprep:latest`
 * Our cluster cannot directly run Docker. It uses Singularity. You will need to create a singularity image and upload it to scom-marr. Follow the directions for [Singularity < 2.5](https://fmriprep.readthedocs.io/en/latest/installation.html#singularity-container). Our cluster has a more modern Singularity install, but the directions for versions > 2.5 don't work. We'll solve this problem later.
 * You'll need a FreeSurfer [license file](https://surfer.nmr.mgh.harvard.edu/fswiki/License). We already have one at `/fs/project/huskey.29/freesurfer`. NB: you only need this license if you want to include FreeSurfer processing in your fmriprep pipeline (takes a long time to process, may not need it always).
 * Your dataset must be BIDS compliant. We use [heudiconv](https://github.com/nipy/heudiconv) for this.
