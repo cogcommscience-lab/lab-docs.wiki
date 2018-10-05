@@ -20,7 +20,7 @@ BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/a
 	#PBS -m abe -M myemail@osu.edu
 
 	#COMMANDS TO RUN
-	module load singularity/2.4
+	module load singularity
 	singularity run --cleanenv /fs/project/huskey.29/flow_dynamic/singularity_images/poldracklab_fmriprep_1.1.6-2018-09-10-bbfd4f056a5b.img /fs/project/huskey.29/flow_dynamic/bids_nii/ /fs/project/huskey.29/flow_dynamic/fmriprep_output/ participant --participant-label 005 006 007 008 009 011 012 013 014 015 016 017 018 019 020 021 022 023 024 025 026 028 029 030 031 032 033 034 035 036 037 039 040 041 042  -w /fs/project/huskey.29/flow_dynamic/fmriprep_work --nthreads 48 --fs-license-file /fs/project/huskey.29/freesurfer/license.txt --t2s-coreg --use-aroma --output-space {T1w,template}
 	```
 
