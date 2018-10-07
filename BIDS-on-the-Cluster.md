@@ -61,7 +61,7 @@ This will take a while to run. Once it is done, check your work!
 
 	#COMMANDS TO RUN
 	module load singularity
-	singularity run --cleanenv /fs/project/huskey.29/flow_dynamic/singularity_images/poldracklab_mriqc_0.14.2-2018-08-21-0f8229583796.img /fs/project/huskey.29/flow_dynamic/bids_nii/ /fs/project/huskey.29/flow_dynamic/mriqc_output/ participant --participant-label 005 006 007 008 009 011 012 013 014 015 016 017 018 019 020 021 022 023 024 025 026 028 029 030 031 032 033 034 035 036 037 039 040 041 042 w /fs/project/huskey.29/flow_dynamic/mriqc_work/ --n_procs 
+	singularity run --cleanenv /fs/project/huskey.29/flow_dynamic/singularity_images/poldracklab_mriqc_0.14.2-2018-08-21-0f8229583796.img /fs/project/huskey.29/flow_dynamic/bids_nii/ /fs/project/huskey.29/flow_dynamic/mriqc_output/ participant --participant-label 005 006 007 008 009 011 012 013 014 015 016 017 018 019 020 021 022 023 024 025 026 028 029 030 031 032 033 034 035 036 037 039 040 041 042 -w /fs/project/huskey.29/flow_dynamic/mriqc_work/ --n_procs 
 	```
 * submit your job with: `$ qsub new_pbs_file_i_just_made.pbs`
 
@@ -77,7 +77,7 @@ When this is finished, you can run a group-level report (helpful, and quick to r
 
 	#COMMANDS TO RUN
 	module load singularity
-	singularity run --cleanenv /fs/project/huskey.29/flow_dynamic/singularity_images/poldracklab_mriqc_0.14.2-2018-08-21-0f8229583796.img /fs/project/huskey.29/flow_dynamic/bids_nii/ /fs/project/huskey.29/flow_dynamic/mriqc_output/ group /fs/project/huskey.29/flow_dynamic/mriqc_work/ --n_procs 48
+	singularity run --cleanenv /fs/project/huskey.29/flow_dynamic/singularity_images/poldracklab_mriqc_0.14.2-2018-08-21-0f8229583796.img /fs/project/huskey.29/flow_dynamic/bids_nii/ /fs/project/huskey.29/flow_dynamic/mriqc_output/ group -w /fs/project/huskey.29/flow_dynamic/mriqc_work/ --n_procs 48
 	```
 
 * NB: You can specify the individual and group analysis into one pbs file if you would like. Follow [these directions](https://mriqc.readthedocs.io/en/stable/running.html).
