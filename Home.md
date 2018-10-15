@@ -38,6 +38,9 @@
 ### Research Ethics and Misconduct
 * Gunsalus & Robinson, 2018: [Nine pitfalls of research misconduct](https://www.nature.com/articles/d41586-018-05145-6)
 
+### How to Peer-Review
+* Stiller-Reeve, 2018: [How to write a thorough peer review](https://www.nature.com/articles/d41586-018-06991-0)
+
 ### Grad School and Job Market Advice
 * Barres, 2013: [How to pick a graduate advisor](https://www.sciencedirect.com/science/article/pii/S0896627313009070)
 * Ruben, 2015: [How not to apply to grad school](https://www.sciencemag.org/careers/2015/04/how-not-apply-grad-school)
