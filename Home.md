@@ -50,6 +50,7 @@
 * Fyshe, 2018: [How to start a research lab](http://science.sciencemag.org/content/361/6402/618)
 * Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
 * Science Magazine: [Letters to young scientists column](https://www.sciencemag.org/tags/letters-young-scientists)
+* Van Bavel et al., 2018: [Applying for a Ph.D.? These 10 tips can help you succeed](https://www.sciencemag.org/careers/2018/09/applying-phd-these-10-tips-can-help-you-succeed)
 
 ### Tips for Writing
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
