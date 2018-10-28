@@ -4,6 +4,8 @@
 
 ### Research Ethics and Misconduct
 * Gunsalus & Robinson, 2018: [Nine pitfalls of research misconduct](https://www.nature.com/articles/d41586-018-05145-6)
+* FiveThirtyEight Demonstration on How p-hacking works: [Hack Your Way To Scientific Glory](https://projects.fivethirtyeight.com/p-hacking/)
+* OSU Policies on Research Misconduct: [Office of Research Compliance: Research Misconduct](http://orc.osu.edu/regulations-policies/misconduct/)
 
 ### How to Peer-Review
 * Stiller-Reeve, 2018: [How to write a thorough peer review](https://www.nature.com/articles/d41586-018-06991-0)
@@ -11,7 +13,7 @@
 ### Grad School and Job Market Advice
 * Barres, 2013: [How to pick a graduate advisor](https://www.sciencedirect.com/science/article/pii/S0896627313009070)
 * Ruben, 2015: [How not to apply to grad school](https://www.sciencemag.org/careers/2015/04/how-not-apply-grad-school)
-* Kelsky, 2015: [The professor is in: The essential guide to turing your PhD into a job](https://www.amazon.com/dp/0553419420)
+* Kelsky, 2015: [The professor is in: The essential guide to turning your PhD into a job](https://www.amazon.com/dp/0553419420)
 * Van Bavel: [Tips for writing an outstanding research statement](https://static1.squarespace.com/static/574317af1d07c02a84a63da6/t/5827c2fde3df28280c968f7c/1479000830109/NYU$
 * Fyshe, 2018: [How to start a research lab](http://science.sciencemag.org/content/361/6402/618)
 * Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
@@ -27,6 +29,12 @@
 ### Philosophy of Science
 * Schwartz, 2008: [The importance of stupidity in scientific research](http://jcs.biologists.org/content/121/11/1771.long)
 * Cacioppo, 2008: [A letter to young scientists](https://www.psychologicalscience.org/observer/a-letter-to-young-scientists)
+
+### Mental Health
+* Evans et al., 2018: [Evidence for a mental health crisis in graduate education](https://www.nature.com/articles/nbt.4089)
+* Pain, 2017: [Ph.D. students face significant mental health challenges](https://www.sciencemag.org/careers/2017/04/phd-students-face-significant-mental-health-challenges)
+* Furnell, 2017: [Breaking the silence around mental health](https://www.sciencemag.org/careers/2018/09/breaking-silence-around-mental-health)
+* Services at OSU: [Office of Student Life: Student Advocacy Center](https://advocacy.osu.edu/)
 
 
 Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo, on which this wiki was modeled.
