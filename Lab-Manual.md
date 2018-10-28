@@ -2,7 +2,7 @@
 
 Welcome to the Cognitive Communication Science Lab in the School of Communication at The Ohio State University. We are really 
 glad to have you in the lab and look forward to the awesome things you will do. We hope that your time in the lab helps you 
-develop multiple skills (e.g., programming, data analysis, writing) as you learn about communication and neuroscience. We work 
+develop multiple skills (e.g., research,programming, data analysis, writing) as you learn about communication and neuroscience. We work 
 hard in the lab, and take our research seriously. But we also like to have fun, and hope that you do to!
 
 This lab manual was originally inspired by a mentoring workshop that Richard attended facilitated by [Professor Stephanie 
@@ -42,7 +42,7 @@ calculations to make sure things are working the way they are supposed to. Don't
 integrity are of the highest importance.
 
 * Be Honest: Do not plagiarize. Do not fabricate data. Do not fudge results. Do not engage in questionable research practices. 
-Don't p-hack. Don't know what these things are or why they matter? Academic misconduct is **not** tolerated and is grounds 
+Don't p-hack. Don't know what these things are or why they matter? Talk with Richard and read the [[Helpful Tips for Trainees]] on the lab wiki. Academic misconduct is **not** tolerated and is grounds 
 for expulsion from the lab. Instances of academic misconduct will be reported to OSU.
 
 * Find A Balance: Science is hard (see a theme here?). And sometimes science is isolating. If you are struggling, talk with 
@@ -70,6 +70,8 @@ is that you get your work done.
 * Lab: Lock it! If you are the last one to leave, make sure all the lab doors are locked and the lights are off. Do not leave 
 the lab doors open if no one is inside. 
 
+* Interior lab doors should remain open at all times if you or others are working in the lab. 
+
 * Keep it clean: We have a nice coffee maker, fridge, and microwave. Please keep them clean. This is a shared space for all of 
 us. Lets keep it nice and tidy. There is a vacuum cleaner and wipes if you spill.
 
@@ -85,13 +87,24 @@ It is rude.
 
 The lab follows all [OSU codes of conduct](http://studentconduct.osu.edu/) and members in the lab are expected to abide by 
 these rules. Discrimination and harassment are not tolerated. Period. If you are being harassed or discriminated against, or 
-notice this happening to someone else, tell Richard or another faculty member right away. 
+notice this happening to someone else, tell Richard or another faculty member right away.
+
+In general, lab members are expected to behave in a professional manner and treat each other with the highest-levels of respect. This is not limited to, but includes:
+
+* Keeping voices modulated: No yelling or talking over others
+* Using professional language: No swearing, no racist or sexist language
+* Treating others with respect: No defamatory language, waiting your turn to speak
+* Not threatening others: No physically or verbally threatening behavior
+* Not assaulting others: No physical or verbal attacks
+* Not engaging in sexual misconduct: [OSU Sexual Misconduct Policy](https://titleix.osu.edu/sidebar-resources/osu-policies/sexual-harassment-policy.html)
+
+Failures to comply with the code of conduct are subject to disciplinary action including expulsion from the lab. Violations of the code of conduct will be reported to OSU Student Conduct.
 
 ## Scientific Integrity
 
 The lab has a zero tolerance policy for scientific misconduct and abides by all [OSU policies on research 
 misconduct](http://orc.osu.edu/regulations-policies/misconduct/). Do not plagiarize, fabricate, or otherwise falsify your 
-data. 
+data. Academic misconduct is not tolerated and is grounds for expulsion from the lab. Instances of academic misconduct will be reported to OSU.
 
 ## Open Science
 
@@ -176,8 +189,8 @@ for the lab. Email Shelby for access. This calendar should include:
 * Travel (e.g., conferences)
 
 The CCBBI also maintains a calendar for [scheduling 
-participants](https://email.osu.edu/owa/asc-psy-ccbbiconfrm@osu.edu/?cmd=contents&module=calendar). Be sure to follow the 
-strict [scheduling policy](http://ccbbi.osu.edu/docs/appendix5-scheduling.pdf).
+participants](https://email.osu.edu/owa/auth/logon.aspx?url=https://email.osu.edu/owa/%3Fcmd=contents%26amp;module=calendar&reason=0). Be sure to follow the 
+strict [scheduling policy](https://ccbbi.osu.edu/info-researchers/scheduling).
 
 # General Policies
 
