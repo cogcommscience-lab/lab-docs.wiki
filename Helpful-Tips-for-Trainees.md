@@ -24,7 +24,7 @@
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
 
 ### Tips for Programming
-* Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.100$
+* Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
 
 ### Philosophy of Science
 * Schwartz, 2008: [The importance of stupidity in scientific research](http://jcs.biologists.org/content/121/11/1771.long)
