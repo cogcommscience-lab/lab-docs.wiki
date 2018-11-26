@@ -20,7 +20,7 @@
 * Science Magazine: [Letters to young scientists column](https://www.sciencemag.org/tags/letters-young-scientists)
 * Van Bavel et al., 2018: [Applying for a Ph.D.? These 10 tips can help you succeed](https://www.sciencemag.org/careers/2018/09/applying-phd-these-10-tips-can-help-you-succeed)
 * Taylor, 2018: [Twenty things I wish I’d known when I started my PhD](https://www.nature.com/articles/d41586-018-07332-x)
-* Maestre, 2018: Seven steps towards health and happiness in the lab](https://www.nature.com/articles/d41586-018-07514-7)
+* Maestre, 2018: [Seven steps towards health and happiness in the lab](https://www.nature.com/articles/d41586-018-07514-7)
 
 ### Tips for Writing
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
