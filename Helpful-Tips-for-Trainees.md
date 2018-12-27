@@ -40,5 +40,9 @@
 * Services at OSU: [Office of Student Life: Student Advocacy Center](https://advocacy.osu.edu/)
 
 
+### fMRI Concerns
+* Bandettini, 2018: [Twenty-Six Controversies and Challenges in fMRI](http://www.thebrainblog.org/2018/12/23/twenty-six-controversies-and-challenges-in-fmri/)
+
+
 Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo, on which this wiki was modeled.
 
