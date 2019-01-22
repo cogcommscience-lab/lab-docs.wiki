@@ -9,6 +9,7 @@
 
 ### How to Peer-Review
 * Stiller-Reeve, 2018: [How to write a thorough peer review](https://www.nature.com/articles/d41586-018-06991-0)
+* Puce, 2019: [On civility & criticism in science](https://neurowanderer.blog/2019/01/16/on-civility-criticism-in-science/)
 
 ### Grad School and Job Market Advice
 * Barres, 2013: [How to pick a graduate advisor](https://www.sciencedirect.com/science/article/pii/S0896627313009070)
@@ -38,7 +39,6 @@
 * Pain, 2017: [Ph.D. students face significant mental health challenges](https://www.sciencemag.org/careers/2017/04/phd-students-face-significant-mental-health-challenges)
 * Furnell, 2017: [Breaking the silence around mental health](https://www.sciencemag.org/careers/2018/09/breaking-silence-around-mental-health)
 * Services at OSU: [Office of Student Life: Student Advocacy Center](https://advocacy.osu.edu/)
-
 
 ### fMRI Concerns
 * Bandettini, 2018: [Twenty-Six Controversies and Challenges in fMRI](http://www.thebrainblog.org/2018/12/23/twenty-six-controversies-and-challenges-in-fmri/)
