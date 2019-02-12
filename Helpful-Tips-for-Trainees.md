@@ -22,10 +22,15 @@
 * Van Bavel et al., 2018: [Applying for a Ph.D.? These 10 tips can help you succeed](https://www.sciencemag.org/careers/2018/09/applying-phd-these-10-tips-can-help-you-succeed)
 * Taylor, 2018: [Twenty things I wish I’d known when I started my PhD](https://www.nature.com/articles/d41586-018-07332-x)
 * Maestre, 2018: [Seven steps towards health and happiness in the lab](https://www.nature.com/articles/d41586-018-07514-7)
+* Toor, 2019: [10 Tips to Help You ‘Win’ at Graduate School](https://www.chronicle.com/article/10-Tips-to-Help-You-Win-/245533?fbclid=IwAR2fu5lQJOYKmeSF-Nbv7xs5M82RgHaHotbn0Niw_TDuQob7CPfTqyW6PEY)
 
 ### Tips for Writing
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
 * Nature: [How to construct a Nature summary paragraph](https://s3-service-broker-live-19ea8b98-4d41-4cb4-be4c-d68f4963b7dd.s3.amazonaws.com/uploads/ckeditor/attachments/7808/2c_Summary_para.pdf)
+
+### Tips for Presentations and Posters
+* Smith, 2000: [How not to give a presentation](https://www.bmj.com/content/321/7276/1570.full.pdf+html)
+* Erren & Bourne, 2007: [Ten Simple Rules for a Good Poster Presentation](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030102)
 
 ### Tips for Programming
 * Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
