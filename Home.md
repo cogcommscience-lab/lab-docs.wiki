@@ -8,6 +8,7 @@
 * [GitHub](https://github.com/cogcommscience-lab): We have a CCS Lab GitHub repo. Please use it.
 * [Introduction to Unix](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/): Learn how to use the Unix Shell
 * [Introduction to Programming in Python](https://swcarpentry.github.io/python-novice-inflammation/): Learn the basis of Python Programming
+* [Plotting and Programming in Python](https://swcarpentry.github.io/python-novice-gapminder/): An alternate introduction to Python
 
 ## Data Storage
 * [[PACS Server]]: Get access to raw fmri data from the CCBBI
