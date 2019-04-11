@@ -13,6 +13,7 @@
 
 ### Grad School and Job Market Advice
 * Barres, 2013: [How to pick a graduate advisor](https://www.sciencedirect.com/science/article/pii/S0896627313009070)
+* Langin, 2019: [What matters in a Ph.D. adviser? Here’s what the research says](https://www.sciencemag.org/careers/2019/04/what-matters-phd-adviser-here-s-what-research-says)
 * Ruben, 2015: [How not to apply to grad school](https://www.sciencemag.org/careers/2015/04/how-not-apply-grad-school)
 * Kelsky, 2015: [The professor is in: The essential guide to turning your PhD into a job](https://www.amazon.com/dp/0553419420)
 * Van Bavel: [Tips for writing an outstanding research statement](https://static1.squarespace.com/static/574317af1d07c02a84a63da6/t/5827c2fde3df28280c968f7c/1479000830109/NYU$)
