@@ -17,13 +17,16 @@
 * Ruben, 2015: [How not to apply to grad school](https://www.sciencemag.org/careers/2015/04/how-not-apply-grad-school)
 * Kelsky, 2015: [The professor is in: The essential guide to turning your PhD into a job](https://www.amazon.com/dp/0553419420)
 * Van Bavel: [Tips for writing an outstanding research statement](https://static1.squarespace.com/static/574317af1d07c02a84a63da6/t/5827c2fde3df28280c968f7c/1479000830109/NYU$)
-* Fyshe, 2018: [How to start a research lab](http://science.sciencemag.org/content/361/6402/618)
-* Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
 * Science Magazine: [Letters to young scientists column](https://www.sciencemag.org/tags/letters-young-scientists)
 * Van Bavel et al., 2018: [Applying for a Ph.D.? These 10 tips can help you succeed](https://www.sciencemag.org/careers/2018/09/applying-phd-these-10-tips-can-help-you-succeed)
 * Taylor, 2018: [Twenty things I wish I’d known when I started my PhD](https://www.nature.com/articles/d41586-018-07332-x)
-* Maestre, 2018: [Seven steps towards health and happiness in the lab](https://www.nature.com/articles/d41586-018-07514-7)
 * Toor, 2019: [10 Tips to Help You ‘Win’ at Graduate School](https://www.chronicle.com/article/10-Tips-to-Help-You-Win-/245533?fbclid=IwAR2fu5lQJOYKmeSF-Nbv7xs5M82RgHaHotbn0Niw_TDuQob7CPfTqyW6PEY)
+
+### Lab Life
+* Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
+* Fyshe, 2018: [How to start a research lab](http://science.sciencemag.org/content/361/6402/618)
+* Maestre, 2018: [Seven steps towards health and happiness in the lab](https://www.nature.com/articles/d41586-018-07514-7)
+* Maestre, 2019: [Ten simple rules towards healthier research labs](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006914)
 
 ### Tips for Writing
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
