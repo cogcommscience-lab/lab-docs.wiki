@@ -35,6 +35,7 @@
 ### Tips for Presentations and Posters
 * Smith, 2000: [How not to give a presentation](https://www.bmj.com/content/321/7276/1570.full.pdf+html)
 * Erren & Bourne, 2007: [Ten Simple Rules for a Good Poster Presentation](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030102)
+* Lewis, Gruber, Van Bavel, & Somerville, 2019: [Three tips for giving a great research talk](https://www.sciencemag.org/careers/2019/04/three-tips-giving-great-research-talk)
 
 ### Tips for Programming
 * Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
