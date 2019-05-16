@@ -39,6 +39,7 @@
 
 ### Tips for Programming
 * Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
+* Gau: [Crash course on BIDS, Docker, and Git/GitHub](https://osf.io/9kre8/)
 
 ### Philosophy of Science
 * Schwartz, 2008: [The importance of stupidity in scientific research](http://jcs.biologists.org/content/121/11/1771.long)
