@@ -27,6 +27,7 @@
 * Fyshe, 2018: [How to start a research lab](http://science.sciencemag.org/content/361/6402/618)
 * Maestre, 2018: [Seven steps towards health and happiness in the lab](https://www.nature.com/articles/d41586-018-07514-7)
 * Maestre, 2019: [Ten simple rules towards healthier research labs](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006914)
+* Hund et al., 2018: [Transforming mentorship in STEM by training scientists to be better leaders](https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.4527)
 
 ### Tips for Writing
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
