@@ -404,7 +404,18 @@ to reboot a system, check with lab members first to make sure they aren't also u
 
 	```$ sudo apt install --reinstall gdm3 gnome-settings-daemon gnome-shell ubuntu-desktop```
 
-Then get back into the GUI session with `ctrl+alt+f1`
+	Then get back into the GUI session with `ctrl+alt+f1`
+
+11. If the above does not work, try this:
+
+	```$ sudo nano /etc/sysctl.d/99-sysctl.conf```
+
+	Scroll to the bottom and add:
+
+	```$ fs.inotify.max_user_watches=1048576```
+
+	Restart.
+
 
 # Severe Threats and Paranoia
 
