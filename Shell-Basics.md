@@ -495,3 +495,38 @@ Have fun with this one. Here is a helpful [guide](https://www.tecmint.com/rename
 
 See [also](https://xkcd.com/1171/)
 
+# How to keep your system virus free
+
+Linux systems are less likely to get a virus, but there still is a risk. You should probably use a virus scanner. A good lightweight and free tool is [Sophos](https://www.sophos.com/en-us/products/free-tools/sophos-antivirus-for-linux.aspx)
+
+To get started:
+
+1. Download the install package
+
+2. gunzip the package
+
+```$ gunzip sav-linux-free-9.tgz```
+
+3. Untar the package
+
+```$ tar -xvf sav-linux-free-9.tar```
+
+4. Move into the newly uncompressed directory, run the installer, and follow the prompts
+
+```$ ./install.sh```
+
+Helpful tips:
+
+1. To scan the entire system
+
+```$ sudo savscan /```
+
+2. To update the virus library
+
+```$ sudo /opt/sophos-av/bin/savupdate -v5```
+
+3. To check the version
+
+```$ sudo /opt/sophos-av/bin/savdstatus --version```
+
+For more tips, see the [user guide](https://www.sophos.com/en-us/medialibrary/PDFs/documentation/savl_9_sgeng.pdf) and [cheat sheet](https://community.sophos.com/kb/en-us/118879)
