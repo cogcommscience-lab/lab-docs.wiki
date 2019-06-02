@@ -13,16 +13,21 @@
 
 ### Grad School and Job Market Advice
 * Barres, 2013: [How to pick a graduate advisor](https://www.sciencedirect.com/science/article/pii/S0896627313009070)
+* Langin, 2019: [What matters in a Ph.D. adviser? Here’s what the research says](https://www.sciencemag.org/careers/2019/04/what-matters-phd-adviser-here-s-what-research-says)
 * Ruben, 2015: [How not to apply to grad school](https://www.sciencemag.org/careers/2015/04/how-not-apply-grad-school)
 * Kelsky, 2015: [The professor is in: The essential guide to turning your PhD into a job](https://www.amazon.com/dp/0553419420)
 * Van Bavel: [Tips for writing an outstanding research statement](https://static1.squarespace.com/static/574317af1d07c02a84a63da6/t/5827c2fde3df28280c968f7c/1479000830109/NYU$)
-* Fyshe, 2018: [How to start a research lab](http://science.sciencemag.org/content/361/6402/618)
-* Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
 * Science Magazine: [Letters to young scientists column](https://www.sciencemag.org/tags/letters-young-scientists)
 * Van Bavel et al., 2018: [Applying for a Ph.D.? These 10 tips can help you succeed](https://www.sciencemag.org/careers/2018/09/applying-phd-these-10-tips-can-help-you-succeed)
 * Taylor, 2018: [Twenty things I wish I’d known when I started my PhD](https://www.nature.com/articles/d41586-018-07332-x)
-* Maestre, 2018: [Seven steps towards health and happiness in the lab](https://www.nature.com/articles/d41586-018-07514-7)
 * Toor, 2019: [10 Tips to Help You ‘Win’ at Graduate School](https://www.chronicle.com/article/10-Tips-to-Help-You-Win-/245533?fbclid=IwAR2fu5lQJOYKmeSF-Nbv7xs5M82RgHaHotbn0Niw_TDuQob7CPfTqyW6PEY)
+
+### Lab Life
+* Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
+* Fyshe, 2018: [How to start a research lab](http://science.sciencemag.org/content/361/6402/618)
+* Maestre, 2018: [Seven steps towards health and happiness in the lab](https://www.nature.com/articles/d41586-018-07514-7)
+* Maestre, 2019: [Ten simple rules towards healthier research labs](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006914)
+* Hund et al., 2018: [Transforming mentorship in STEM by training scientists to be better leaders](https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.4527)
 
 ### Tips for Writing
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
@@ -31,9 +36,12 @@
 ### Tips for Presentations and Posters
 * Smith, 2000: [How not to give a presentation](https://www.bmj.com/content/321/7276/1570.full.pdf+html)
 * Erren & Bourne, 2007: [Ten Simple Rules for a Good Poster Presentation](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030102)
+* Lewis, Gruber, Van Bavel, & Somerville, 2019: [Three tips for giving a great research talk](https://www.sciencemag.org/careers/2019/04/three-tips-giving-great-research-talk)
 
 ### Tips for Programming
 * Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
+* Gau: [Crash course on BIDS, Docker, and Git/GitHub](https://osf.io/9kre8/)
+* Chang: [Introduction to fMRI data analysis - includes notebooks](https://dartbrains.org/intro)
 
 ### Philosophy of Science
 * Schwartz, 2008: [The importance of stupidity in scientific research](http://jcs.biologists.org/content/121/11/1771.long)
@@ -44,6 +52,7 @@
 * Pain, 2017: [Ph.D. students face significant mental health challenges](https://www.sciencemag.org/careers/2017/04/phd-students-face-significant-mental-health-challenges)
 * Furnell, 2017: [Breaking the silence around mental health](https://www.sciencemag.org/careers/2018/09/breaking-silence-around-mental-health)
 * Services at OSU: [Office of Student Life: Student Advocacy Center](https://advocacy.osu.edu/)
+* Björnmalm, 2019: [In academia, hard work is expected—but taking a break is effort well spent, too](https://www.sciencemag.org/careers/2019/04/academia-hard-work-expected-taking-break-effort-well-spent-too)
 
 ### fMRI Concerns
 * Bandettini, 2018: [Twenty-Six Controversies and Challenges in fMRI](http://www.thebrainblog.org/2018/12/23/twenty-six-controversies-and-challenges-in-fmri/)
