@@ -31,6 +31,8 @@ The above should run all subjects from 005-042. Note, you can make some fancier 
 
 This will take a while to run. Once it is done, check your work!
 
+How much RAM do you need? Short answer is, we don't know just yet. But this [helpful guide](https://neurostars.org/t/how-much-ram-cpus-is-reasonable-to-run-pipelines-like-fmriprep/1086) points out how we might test this.
+
 # How to run MRIQC
 
 * As with fmriprep, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1).
