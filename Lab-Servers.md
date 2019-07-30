@@ -108,4 +108,4 @@ If you need to install dependencies, enter this command:
 
 You can run the VPN from a terminal, but this is not mandatory:
 
-	`$ /usr/local/pulse/PulseClient.sh -h vpn.library.ucdavis.edu -u <your kerberos id> -r Library`
+	`$ /usr/local/pulse/PulseClient_x86_64.sh -h vpn.library.ucdavis.edu -u <your kerberos id> -r Library`
