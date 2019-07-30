@@ -97,4 +97,15 @@ You will need a VPN to access the lab servers from wifi or from an off campus lo
 
 1. Install and connect using a [VPN](https://www.library.ucdavis.edu/service/connect-from-off-campus/#desktops-notebooks-1)
 
-The VPN does not support Linux, but there are [some clients](https://www.library.ucdavis.edu/service/connect-from-off-campus/vpn-questions-known-issues/) that seem to work.
+The VPN does not support Linux, but there are [some clients](https://www.library.ucdavis.edu/service/connect-from-off-campus/vpn-questions-known-issues/) that seem to work. If you install the package, it is best to do it from the command line as you may need to install some extra packages. To do this, change into the directory where you downloaded the .deb file and run the following commands:
+
+	`$ sudo dpkg -i pulse-9.1R1.x86_64.deb`
+
+If you need to install dependencies, enter this command:
+
+
+	`/usr/local/pulse/PulseClient_x86_64.sh install_dependency_packages`
+
+You can run the VPN from a terminal, but this is not mandatory:
+
+	`$ /usr/local/pulse/PulseClient.sh -h vpn.library.ucdavis.edu -u <your kerberos id> -r Library`
