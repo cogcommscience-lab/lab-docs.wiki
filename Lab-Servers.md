@@ -119,7 +119,7 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 
 3. Enter in your KeberosID and KerberosPassphrase.
 
-4.In the dropdown, select "Login" then press "Go".
+4. In the dropdown, select "Login" then press "Go".
 
 5. Download your profile under connection profiles (user-locked profile). Save it to a known location.
 
@@ -137,9 +137,9 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 
 	3. Enter:
 
-	sudo apt-get install openvpn network-manager-openvpn network-manager-openvpn-gnome
+	`$ sudo apt-get install openvpn network-manager-openvpn network-manager-openvpn-gnome`
 
-	sudo service network-manager restart
+	`$ sudo service network-manager restart`
 
 	4. Refer to: https://help.ubuntu.com/community/NetworkManager if you need more help.
 
