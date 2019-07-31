@@ -214,3 +214,5 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 15. Click save on all windows and close all windows.
 
 16. Connect to the VPN by enabling it Network Manager.
+
+17. You can now access lab servers or edit the department website (https://communicationedit.dss.ucdavis.edu/) from off campus.
