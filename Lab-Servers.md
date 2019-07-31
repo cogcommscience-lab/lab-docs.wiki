@@ -169,6 +169,7 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 
 	2. Just before the ## —–BEGIN RSA SIGNATURE—– line add the lines:
 
+	```
 	ca ca.crt
 	
 	cert client.crt
@@ -176,6 +177,7 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 	key client.key
 	
 	tls-auth ta.key
+	```
 
 	3. Save the file and exit the editor.
 
