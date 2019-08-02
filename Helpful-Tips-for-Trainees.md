@@ -6,6 +6,7 @@
 * Gunsalus & Robinson, 2018: [Nine pitfalls of research misconduct](https://www.nature.com/articles/d41586-018-05145-6)
 * FiveThirtyEight Demonstration on How p-hacking works: [Hack Your Way To Scientific Glory](https://projects.fivethirtyeight.com/p-hacking/)
 * OSU Policies on Research Misconduct: [Office of Research Compliance: Research Misconduct](http://orc.osu.edu/regulations-policies/misconduct/)
+* Chivers, 2019: [Does psychology have a conflict-of-interest problem?](https://www.nature.com/articles/d41586-019-02041-5)
 
 ### How to Peer-Review
 * Stiller-Reeve, 2018: [How to write a thorough peer review](https://www.nature.com/articles/d41586-018-06991-0)
@@ -19,6 +20,7 @@
 * Van Bavel: [Tips for writing an outstanding research statement](https://static1.squarespace.com/static/574317af1d07c02a84a63da6/t/5827c2fde3df28280c968f7c/1479000830109/NYU$)
 * Science Magazine: [Letters to young scientists column](https://www.sciencemag.org/tags/letters-young-scientists)
 * Van Bavel et al., 2018: [Applying for a Ph.D.? These 10 tips can help you succeed](https://www.sciencemag.org/careers/2018/09/applying-phd-these-10-tips-can-help-you-succeed)
+* Van Bavel et al., 2019: [In the tough academic job market, two principles can help you maximize your chances](https://www.sciencemag.org/careers/2019/07/tough-academic-job-market-two-principles-can-help-you-maximize-your-chances)
 * Taylor, 2018: [Twenty things I wish I’d known when I started my PhD](https://www.nature.com/articles/d41586-018-07332-x)
 * Toor, 2019: [10 Tips to Help You ‘Win’ at Graduate School](https://www.chronicle.com/article/10-Tips-to-Help-You-Win-/245533?fbclid=IwAR2fu5lQJOYKmeSF-Nbv7xs5M82RgHaHotbn0Niw_TDuQob7CPfTqyW6PEY)
 
@@ -32,6 +34,7 @@
 ### Tips for Writing
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
 * Nature: [How to construct a Nature summary paragraph](https://s3-service-broker-live-19ea8b98-4d41-4cb4-be4c-d68f4963b7dd.s3.amazonaws.com/uploads/ckeditor/attachments/7808/2c_Summary_para.pdf)
+* Robb, 2018: [How to Get Fresh Perspective on a Project You’re Sick Of](https://www.thecut.com/2017/07/how-to-get-fresh-perspective-on-a-project-youre-sick-of.html)
 
 ### Tips for Presentations and Posters
 * Smith, 2000: [How not to give a presentation](https://www.bmj.com/content/321/7276/1570.full.pdf+html)
