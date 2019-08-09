@@ -60,6 +60,15 @@
 ### fMRI Concerns
 * Bandettini, 2018: [Twenty-Six Controversies and Challenges in fMRI](http://www.thebrainblog.org/2018/12/23/twenty-six-controversies-and-challenges-in-fmri/)
 
+### Computational Concerns
+* Riley, 2019: [Three pitfalls to avoid in machine learning](https://www.nature.com/articles/d41586-019-02307-y)
+* Whitaker, nd: [Code review](https://the-turing-way.netlify.com/reviewing/reviewing.html)
+	* Jane, nd: [Code Review GitHub](https://github.com/alan-turing-institute/the-turing-way/issues/656)
+
+### Crash Course on Different Methods
+* Fried & Robinaugh, 2019: [Improving psychological science by formalizing psychological theories: The value of computational modeling](https://osf.io/wk4f9/)
+* Markiewicz, 2019: [Contemporary Python Packaging](https://gist.github.com/effigies/c9f4194034ee218bab1668bfd7851cfc)
+
 
 Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo, on which this wiki was modeled.
 
