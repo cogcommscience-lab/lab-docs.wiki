@@ -36,6 +36,9 @@
 * Nature: [How to construct a Nature summary paragraph](https://s3-service-broker-live-19ea8b98-4d41-4cb4-be4c-d68f4963b7dd.s3.amazonaws.com/uploads/ckeditor/attachments/7808/2c_Summary_para.pdf)
 * Robb, 2018: [How to Get Fresh Perspective on a Project You’re Sick Of](https://www.thecut.com/2017/07/how-to-get-fresh-perspective-on-a-project-youre-sick-of.html)
 
+### Tips for Writing Grants
+* Lewis et al., 2019: [Help funders help you: Five tips for writing effective funding applications](https://www.sciencemag.org/careers/2019/09/help-funders-help-you-five-tips-writing-effective-funding-applications)
+
 ### Tips for Presentations and Posters
 * Smith, 2000: [How not to give a presentation](https://www.bmj.com/content/321/7276/1570.full.pdf+html)
 * Erren & Bourne, 2007: [Ten Simple Rules for a Good Poster Presentation](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030102)
@@ -68,6 +71,7 @@
 ### Crash Course on Different Methods
 * Fried & Robinaugh, 2019: [Improving psychological science by formalizing psychological theories: The value of computational modeling](https://osf.io/wk4f9/)
 * Markiewicz, 2019: [Contemporary Python Packaging](https://gist.github.com/effigies/c9f4194034ee218bab1668bfd7851cfc)
+* Bajada & Lipp, 2019: [OHBM ONDEMAND HOW-TO: DIFFUSION MRI](https://www.ohbmbrainmappingblog.com/blog/ohbm-ondemand-how-to-diffusion-mri)
 
 
 Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo, on which this wiki was modeled.
