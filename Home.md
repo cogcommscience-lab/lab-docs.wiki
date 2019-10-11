@@ -20,7 +20,7 @@
 * [[Helpful Tips for Trainees]]: Helpful tips every trainee should be aware of
 
 ## Lab Resources
-* Calendar: [CCS Lab Calendar](https://calendar.google.com/calendar/embed?src=umn.edu_ttu48k449hpai0ai67025jfbc0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
+* Calendar: [CCS Lab Calendar](https://calendar.google.com/calendar/embed?src=l09ip928rcooa5pbb43tkr4b08%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 * Slack: Our lab uses [Slack](https://cogcommscience.slack.com) for general communication.
 
 ## Expectations
