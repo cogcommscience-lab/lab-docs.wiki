@@ -3,14 +3,15 @@
 The lab has several servers and workstations. Their names and IP addresses are shown, below:
 
 ```
-128.146.45.245			scom-marr (Unity cluster)
-128.146.241.19			scom-miller (Lab workstation)
-128.146.241.17			scom-corkin (Lab workstation)
-128.146.105.111			scom-dennett (Derby Workstation)
-com-fs01.asc.ohio-state.edu	scom-hopper (Lab Production Server)
+xxx.xxx.xxx.xx			marr (Peloton head node)
+xxx.xxx.xxx.xx			miller (Lab workstation)
+xxx.xxx.xxx.xx			corkin (Lab workstation)
+xxx.xxx.xxx.xx			dennett (Derby workstation)
+xxx.xxx.xxx.xx			hopper (Lab production server)
+xxx.xxx.xxx.xx			TBD (Lab storage server)
 ```
 
-# How to Mount the Remote Lab Data Storage Servers
+<!--(# How to Mount the Remote Lab Data Storage Servers
 
 Steps:
 
@@ -89,7 +90,7 @@ scom-hopper is secured using the Kerberos network authentication protocol. This 
 
 	Should return a ticket that expires in 10 hours. Run `klist` one hour later, to check that the expiration time updated.
 
-NOTE: If you change your OSU password, you will need to update your password in step #1, above.	
+NOTE: If you change your OSU password, you will need to update your password in step #1, above.	)-->
 
 # Connect to UCD Library from off Campus
 
