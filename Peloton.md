@@ -1,4 +1,4 @@
-# Working with Unity
+# Working with Peloton
 
 Our lab uses the [Peloton2 cluster](https://mps-cluster.ucdavis.edu/) for jobs with big computational demands. We have two nodes on Peloton (head node scom-marr). Each node has 48 cores/96 threads and 256GB of RAM. This node is dedicated for lab use and we have first priority when submitting jobs to this node.
 
