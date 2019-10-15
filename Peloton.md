@@ -16,7 +16,17 @@ But, before you begin, you will need to make an account on Peloton. To do that, 
 
 4. Save the confirmation page.
 
-## Some Important Notes about Working on Peloton
+## How to Submit a Job to the High2 Partition
+
+	```$ sbatch -p high2 script.sh```
+
+## Helpful Peloton Links
+
+1. [How to use SLURM](https://wiki.cse.ucdavis.edu/support:hpc:software:slurm)
+2. [Intro to HPC](http://kona.cse.ucdavis.edu/intro-to-hpc/intro-to-hpc.slide#1)
+
+
+-->(## Some Important Notes about Working on Peloton (this is out of date and is for OSU Unity)
 
 1. It is best to submit your jobs from the head node, and not by qsub -I into the scom-marr node.
 
@@ -42,3 +52,4 @@ But, before you begin, you will need to make an account on Peloton. To do that, 
 8. Where are my output files (e.g., std out/in)?
 
 	```~/$QSUBSUMITDIR/myjobname.oJOBID/```
+)<--
