@@ -18,7 +18,7 @@ But, before you begin, you will need to make an account on Peloton. To do that, 
 
 ## How to Submit a Job to the High2 Partition
 
-	`$ sbatch -p high2 script.sh`
+	$ sbatch -p high2 script.sh
 
 ## Helpful Peloton Links
 
