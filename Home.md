@@ -1,7 +1,7 @@
 # Welcome to the lab-docs wiki!
 
 ## Computing
-* [[Unity]]: A basic introduction (with relevant links) for how to run jobs on the Unity cluster.
+* [[Peloton]]: A basic introduction (with relevant links) for how to run jobs on the Unity cluster.
 * [[BIDS-on-the-Cluster]]: How to run BIDS Apps on the Unity Cluster
 * [[Git]]: A quick introduction on how to use Git and GitHub for version control.
 * [[Styleguide]]: How to write code in the lab.
