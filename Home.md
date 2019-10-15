@@ -11,7 +11,6 @@
 * [Plotting and Programming in Python](https://swcarpentry.github.io/python-novice-gapminder/): An alternate introduction to Python
 
 ## Data Storage
-* [[PACS Server]]: Get access to raw fmri data from the CCBBI
 * [[Lab Servers]]: Details for our lab servers and workstations
 
 ## Helpful Tips
