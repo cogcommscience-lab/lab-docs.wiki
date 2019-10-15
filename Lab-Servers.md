@@ -3,12 +3,12 @@
 The lab has several servers and workstations. Their names and IP addresses are shown, below:
 
 ```
-xxx.xxx.xxx.xx			marr (Peloton head node)
-xxx.xxx.xxx.xx			miller (Lab workstation)
-xxx.xxx.xxx.xx			corkin (Lab workstation)
-xxx.xxx.xxx.xx			dennett (Derby workstation)
-xxx.xxx.xxx.xx			hopper (Lab production server)
-xxx.xxx.xxx.xx			TBD (Lab storage server)
+username@peloton.cse.ucdavis.edu	marr (Peloton head node)
+xxx.xxx.xxx.xx				miller (Lab workstation)
+xxx.xxx.xxx.xx				corkin (Lab workstation)
+xxx.xxx.xxx.xx				dennett (Derby workstation)
+xxx.xxx.xxx.xx				hopper (Lab production server)
+xxx.xxx.xxx.xx				TBD (Lab storage server)
 ```
 
 <!--(# How to Mount the Remote Lab Data Storage Servers
