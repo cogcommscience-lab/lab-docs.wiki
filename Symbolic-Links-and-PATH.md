@@ -69,7 +69,7 @@ Lab systems at UCD are installed and configured using a purpose-built ISO. If yo
 
 	`$ echo $PATH`
 
-2. If the above command returns something that includes ```/usr/local/games:/opt/anaconda3/bin``` stop, you are good. If not, continue.
+2. If the above command returns something that includes `:/opt/anaconda3/bin` stop, you are good. If not, continue.
 
 3. You need to add Anaconda the environment file so that all users have access:
 
