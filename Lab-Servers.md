@@ -154,13 +154,13 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 
 	4. Open the client.ovpn file in a text editor.
 
-	5. Create a file called ca.crt – copy the text between <ca> and </ca> from client.ovpn into this file.
+	5. Create a file called ca.crt – copy the text between `<ca>` and `</ca>` from client.ovpn into this file.
 
-	6. Create a file called client.crt – copy the text between <cert> and </cert> from client.ovpn into this file.
+	6. Create a file called client.crt – copy the text between `<cert>` and `</cert>` from client.ovpn into this file.
 
-	7. Create a file called client.key – copy the text between <key> and </key> from client.ovpn into this file.
+	7. Create a file called client.key – copy the text between `<key>` and `</key>` from client.ovpn into this file.
 
-	8. Create a file called ta.key – copy the text between <tls-auth> and </tls-auth> from client.ovpn into this file.
+	8. Create a file called ta.key – copy the text between `<tls-auth>` and `</tls-auth>` from client.ovpn into this file.
 
 	9. At this point, you should have at least 5 files in your openvpn directory: client.ovpn, ca.crt, client.crt, client.key, ta.key.
 
