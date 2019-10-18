@@ -60,3 +60,25 @@ problem, add it to PATH
 	```source ~/.bashrc```
 
 4. Now you can type `stats` from any directory and open SPSS
+
+## Adding Conda to PATH
+
+Lab systems at UCD are installed and configured using a purpose-built ISO. If you need to add Anaconda to PATH, follow these steps.
+
+1. First, make sure that Anaconda isn't already on your path
+
+	`$ echo $PATH`
+
+2. If the above command returns something that includes ```/usr/local/games:/opt/anaconda3/bin``` stop, you are good. If not, continue.
+
+3. You need to add Anaconda the environment file so that all users have access:
+
+	`$ sudo nano /etc/environment`
+
+	add `/opt/anaconda3/bin` to the file
+
+4. Completely log out of the system. When you log back in, check `$ echo $PATH`. You should see anaconda. If not, contunue.
+
+5. If there is no `/etc/environment` file, you make it by entering the following command:
+
+	`export PATH="/opt/anaconda3/bin:$PATH"`
