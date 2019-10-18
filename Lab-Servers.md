@@ -8,7 +8,7 @@ xxx.xxx.xxx.xx				miller (Lab workstation)
 xxx.xxx.xxx.xx				corkin (Lab workstation)
 xxx.xxx.xxx.xx				dennett (Derby workstation)
 xxx.xxx.xxx.xx				hopper (Lab production server)
-xxx.xxx.xxx.xx				TBD (Lab storage server)
+xxx.xxx.xxx.xx				TBD (Lab backup server)
 ```
 
 <!--(# How to Mount the Remote Lab Data Storage Servers
