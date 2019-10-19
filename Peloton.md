@@ -16,6 +16,24 @@ But, before you begin, you will need to make an account on Peloton. To do that, 
 
 4. Save the confirmation page.
 
+## Peloton and SSH Keys
+
+Peloton only supports one SSH Key. If you want to ssh into Peloton from multiple systems, you need to use the same keypair. To do this, follow these steps:
+
+1. Copy `id_rsa` from your old machine onto a thumb drive or something like that (don't send over the internet)
+
+2. On your new machine, paste `id_rsa` into `~/.ssh/`
+
+3. Change the permissions
+
+	`$ chmod 600 ~/.ssh/id_rsa`
+
+4. Add the private key to the list maintained by ssh-agent:
+
+	`$ ssh-add`
+
+5. That should do the trick!
+
 ## How to Submit a Job to the High2 Partition
 
 	$ sbatch -p high2 script.sh
