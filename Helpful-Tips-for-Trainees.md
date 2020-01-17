@@ -11,6 +11,7 @@
 ### How to Peer-Review
 * Stiller-Reeve, 2018: [How to write a thorough peer review](https://www.nature.com/articles/d41586-018-06991-0)
 * Puce, 2019: [On civility & criticism in science](https://neurowanderer.blog/2019/01/16/on-civility-criticism-in-science/)
+* Wilcox, 2019: [Rude paper reviews are pervasive and sometimes harmful, study finds](https://www.sciencemag.org/news/2019/12/rude-paper-reviews-are-pervasive-and-sometimes-harmful-study-finds)
 
 ### Grad School and Job Market Advice
 * Barres, 2013: [How to pick a graduate advisor](https://www.sciencedirect.com/science/article/pii/S0896627313009070)
@@ -49,6 +50,9 @@
 * Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
 * Gau: [Crash course on BIDS, Docker, and Git/GitHub](https://osf.io/9kre8/)
 * Chang: [Introduction to fMRI data analysis - includes notebooks](https://dartbrains.org/intro)
+
+### Tips for Data
+* Nowogrodzki, 2020: [Eleven tips for working with large data sets](https://www.nature.com/articles/d41586-020-00062-z)
 
 ### Philosophy of Science
 * Schwartz, 2008: [The importance of stupidity in scientific research](http://jcs.biologists.org/content/121/11/1771.long)
