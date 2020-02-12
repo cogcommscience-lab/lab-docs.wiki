@@ -13,7 +13,7 @@ http://huskey-nas.dss.ucdavis.edu/Huskey-Scratch	gazzaniga (Lab backup server)
 
 # How to Mount the lab storage server (hopper)
 
-For Ubuntu:
+For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
 
 1. Open a terminal
 
