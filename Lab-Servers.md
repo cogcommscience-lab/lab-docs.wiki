@@ -11,7 +11,7 @@ xxx.xxx.xxx.xx						dennett (Derby workstation)
 http://huskey-nas.dss.ucdavis.edu/Huskey-Scratch	gazzaniga (Lab backup server)
 ```
 
-<!--(# How to Mount the lab storage server (hopper)
+# How to Mount the lab storage server (hopper)
 
 For Ubuntu:
 
