@@ -28,6 +28,7 @@ For Ubuntu:
 	`$ nano nano ~/.smbcredentials`
 
 	`username=YOURKERBEROSID`
+
 	`password=YOURKERBEROSPASSWORD`
 
 4. Make it so that no one but you has access to that file
