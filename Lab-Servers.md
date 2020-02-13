@@ -19,25 +19,24 @@ For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
 
 2. Add the following line to `/etc/fstab`
 
-	`$ sudo nano /etc/fstab`
+	$ sudo nano /etc/fstab
 
-	`//frey-nas.dss.ucdavis.edu/Huskey_Lab /mnt/ccsl_nas cifs credentials=/home/REPLACEWITHYOURUSERNAME/.smbcredentials,domain=ad3,vers=1.0,iocharset=utf8,sec=ntlm 0 0`
+	//frey-nas.dss.ucdavis.edu/Huskey_Lab /mnt/ccsl_nas cifs credentials=/home/REPLACEWITHYOURUSERNAME/.smbcredentials,domain=ad3,vers=1.0,iocharset=utf8,sec=ntlm 0 0
 
 3. In your `home` directory make a smbcredentials file that includes:
 
-	`$ nano nano ~/.smbcredentials`
+	$ nano nano ~/.smbcredentials
 
-	`username=YOURKERBEROSID`
-
-	`password=YOURKERBEROSPASSWORD`
+	username=YOURKERBEROSID
+	password=YOURKERBEROSPASSWORD
 
 4. Make it so that no one but you has access to that file
 
-	`$ chmod 600 ~/.smbcredentials`
+	$ chmod 600 ~/.smbcredentials
 
 5. Mount the share. It should now mount on startup
 
-	`$ sudo mount -a`
+	$ sudo mount -a
 
 
 # How to access the lab backup server
@@ -49,12 +48,20 @@ Navigate to http://huskey-nas.dss.ucdavis.edu/Huskey-Scratch
 Username: AD3\rwhuskey
 Password: Kerberos Password
 
+# For [Synology Drive](https://www.synology.com/en-global/knowledgebase/DSM/help/SynologyDriveClient/synologydriveclient) Backups
+
+NB: Only Richad has access to this
+
+	Fully Qualified Domain Name (FQDN): ls-190473-com-s.ou.ad3.ucdavis.edu
+	
+	Username: AD3\rwhuskey
+	Password: Kerberos Password
 
 # Connect to UCD Library from off Campus
 
 You will need a VPN to access the UCD Library from an off campus location:
 
-1. Install and connect using a [VPN](https://www.library.ucdavis.edu/service/connect-from-off-campus/#desktops-notebooks-1)
+)1. Install and connect using a [VPN](https://www.library.ucdavis.edu/service/connect-from-off-campus/#desktops-notebooks-1)
 
 The VPN does not support Linux, but there are [some clients](https://www.library.ucdavis.edu/service/connect-from-off-campus/vpn-questions-known-issues/) that seem to work. If you install the package, it is best to do it from the command line as you may need to install some extra packages. To do this, change into the directory where you downloaded the .deb file and run the following commands:
 
