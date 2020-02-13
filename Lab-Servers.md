@@ -20,13 +20,11 @@ For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
 2. Add the following line to `/etc/fstab`
 
 	$ sudo nano /etc/fstab
-
 	//frey-nas.dss.ucdavis.edu/Huskey_Lab /mnt/ccsl_nas cifs credentials=/home/REPLACEWITHYOURUSERNAME/.smbcredentials,domain=ad3,vers=1.0,iocharset=utf8,sec=ntlm 0 0
 
 3. In your `home` directory make a smbcredentials file that includes:
 
 	$ nano nano ~/.smbcredentials
-
 	username=YOURKERBEROSID
 	password=YOURKERBEROSPASSWORD
 
