@@ -24,12 +24,12 @@ For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
 	//frey-nas.dss.ucdavis.edu/Huskey_Lab /mnt/ccsl_nas cifs credentials=/home/REPLACEWITHYOURUSERNAME/.smbcredentials,domain=ad3,vers=1.0,iocharset=utf8,sec=ntlm 0 0
 	```
 
-3. In your `home` directory make a smbcredentials file that includes:
+3. In your `home` directory make a smbcredentials file. It should only include your username. Do NOT add password as this is insecure on a system with multiple sudoers. You will be prompted for your Kerberos password when trying to mount the server.
 
 	```
-	$ nano nano ~/.smbcredentials
+	$ nano ~/.smbcredentials
+	
 	username=YOURKERBEROSID
-	password=YOURKERBEROSPASSWORD
 	```
 
 4. Make it so that no one but you has access to that file
