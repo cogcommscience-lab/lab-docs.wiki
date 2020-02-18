@@ -6,7 +6,7 @@ The lab has several servers and workstations. Their names and IP addresses are s
 username@peloton.cse.ucdavis.edu			marr (Peloton head node)
 xxx.xxx.xxx.xx						miller (Lab workstation)
 xxx.xxx.xxx.xx						corkin (Lab workstation)
-xxx.xxx.xxx.xx						dennett (Derby workstation)
+169.237.107.48						dennett (Richard's workstation)
 //frey-nas.dss.ucdavis.edu/Huskey_Lab			hopper (Lab production server)
 http://huskey-nas.dss.ucdavis.edu/Huskey-Scratch	gazzaniga (Lab backup server)
 ```
