@@ -118,9 +118,9 @@ makes it easier to ssh into a remote machine. This is simple:
 (probably something like 127.0.0.1). You'll want to start adding IPs on line 3. IP addresses for lab systems are:
 
 ```
-128.146.45.245  scom-marr (Unity cluster)
-128.146.241.19  scom-miller (Lab workstation)
-128.146.241.17  scom-corkin (Lab workstation)
+username@peloton.cse.ucdavis.edu	scom-marr (Peloton cluster)
+169.237.107.232				miller (Lab workstation)
+169.237.107.153				scom-corkin (Lab workstation)
 ```
 
 ### How to add ssh aliases to make getting into remote systems even easier
