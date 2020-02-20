@@ -120,7 +120,7 @@ makes it easier to ssh into a remote machine. This is simple:
 ```
 username@peloton.cse.ucdavis.edu	scom-marr (Peloton cluster)
 169.237.107.232				miller (Lab workstation)
-169.237.107.153				scom-corkin (Lab workstation)
+169.237.107.153				corkin (Lab workstation)
 ```
 
 ### How to add ssh aliases to make getting into remote systems even easier
@@ -133,8 +133,7 @@ A ssh alias makes it even faster to connect to a remote machine. To set one up:
 
 2. In the file, write a new line for each alias, e.g.,
 
-	```alias scom-marr='ssh name.#@scom-marr'```
-	```alias scom-corkin='ssh localusernameoncorkin@scom-corkin'```
+	```alias corkin='ssh localusernameoncorkin@corkin'```
 
 3. Restart `.bash_aliases`
 
