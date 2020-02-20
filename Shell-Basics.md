@@ -119,8 +119,8 @@ makes it easier to ssh into a remote machine. This is simple:
 
 ```
 username@peloton.cse.ucdavis.edu	scom-marr (Peloton cluster)
-169.237.107.232				miller (Lab workstation)
-169.237.107.153				corkin (Lab workstation)
+169.237.107.49				miller (Lab workstation)
+169.237.107.47				corkin (Lab workstation)
 ```
 
 ### How to add ssh aliases to make getting into remote systems even easier
