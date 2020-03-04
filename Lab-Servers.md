@@ -58,6 +58,7 @@ Password: Kerberos Password
 NB: Only Richad has access to this
 
 	Fully Qualified Domain Name (FQDN): ls-190473-com-s.ou.ad3.ucdavis.edu
+	IP Address: 169.237.107.18
 	
 	Username: AD3\rwhuskey
 	Password: Kerberos Password
