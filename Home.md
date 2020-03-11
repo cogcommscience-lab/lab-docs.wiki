@@ -31,3 +31,6 @@
 
 ## IRB
 * [[IRB]]: How to complete IRB training at OSU.
+
+## Remote Work
+* [[Remote-Work]]: How to access remote work services like Zoom.
