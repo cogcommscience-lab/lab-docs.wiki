@@ -11,6 +11,33 @@ username@peloton.cse.ucdavis.edu			marr (Peloton head node)
 http://huskey-nas.dss.ucdavis.edu/Huskey-Scratch	gazzaniga (Lab backup server)
 ```
 
+# Modifying Prompt
+It can be hard to recognize what server you are connected to since each computer has an alphanumeric hostname. You can change that by modifying your bashrc file. This [how-to](https://vitux.com/how-to-customize-ubuntu-bash-prompt/) is particularly useful and shows all the different ways you can customize your profile to suit your individual needs. As just one example, here is what Richard uses.
+
+1. Temporarily back up your PS1 settings in .bashrc. This helps you restore things should you make an error. The "DEFAULT" variable has all the information we need to recover our default prompt settings.
+
+	```
+	$ DEFAULT=$PS1
+	```
+
+2. Set the a new profile that makes it easier to understand what system you are working on:
+
+	```
+	$ PS1="\u@servername:\$ "
+
+3. You'll see that the profile in your terminal has now changed. In this example, we've updated the .bashrc file on dennett.
+
+	```
+	rwhuskey@dennett:$
+	```
+
+NB: If you make an error, just run:
+
+	```
+	PS1=$DEFAULT
+	```
+
+
 # How to Mount the lab storage server (hopper)
 
 For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
