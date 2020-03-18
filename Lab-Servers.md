@@ -27,7 +27,7 @@ It can be hard to recognize what server you are connected to since each computer
 	```
 	$ PS1="\u@servername:\$ "
 
-3. You'll see that the profile in your terminal has now changed. In this example, we've updated the .bashrc file on dennett.
+3. You'll see that the profile in your terminal has now changed. In this example, we've updated the `.bashrc` file on dennett.
 
 	```
 	rwhuskey@dennett:$
