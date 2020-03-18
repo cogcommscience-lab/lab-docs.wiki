@@ -18,6 +18,8 @@ It can be hard to recognize what server you are connected to since each computer
 
 	```
 	$ DEFAULT=$PS1
+
+	$ cp ~/.bashrc ~/.bashrc.back
 	```
 
 2. Set the a new profile that makes it easier to understand what system you are working on:
@@ -31,12 +33,29 @@ It can be hard to recognize what server you are connected to since each computer
 	rwhuskey@dennett:$
 	```
 
-NB: If you make an error, just run:
+4. Now you'll need to make this change permanent. To do that
+
+	```
+	$ nano ~/.bashrc
+	```
+
+5. Update the FIRST PS1 setting. In this example, we're updating th e.bashrc file on dennett to match the above:
+
+	```
+	PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@dennett\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '
+	```
+
+6. Close the terminal, and re-open. Changes should be applied. If you are unhappy, or made an error, just restore from `.bashrc.back`. Otherwise
+
+	```
+	rm ~/.bashrc.back
+	``` 
+
+NB: If you make an error when testing your configuration settings, just run:
 
 	```
 	PS1=$DEFAULT
 	```
-
 
 # How to Mount the lab storage server (hopper)
 
