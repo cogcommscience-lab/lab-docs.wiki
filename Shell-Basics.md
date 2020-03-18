@@ -118,10 +118,11 @@ makes it easier to ssh into a remote machine. This is simple:
 (probably something like 127.0.0.1). You'll want to start adding IPs on line 3. IP addresses for lab systems are:
 
 ```
-username@peloton.cse.ucdavis.edu	scom-marr (Peloton cluster)
 169.237.107.49				miller (Lab workstation)
 169.237.107.47				corkin (Lab workstation)
 ```
+
+NB: NB marr is different, see below
 
 ### How to add ssh aliases to make getting into remote systems even easier
 
@@ -133,7 +134,10 @@ A ssh alias makes it even faster to connect to a remote machine. To set one up:
 
 2. In the file, write a new line for each alias, e.g.,
 
-	```alias corkin='ssh localusernameoncorkin@corkin'```
+	```
+	alias corkin='ssh localusernameoncorkin@corkin'
+	alias marr=username@peloton\.cse\.ucdavis\.edu'
+	```	
 
 3. Restart `.bash_aliases`
 
@@ -141,7 +145,7 @@ A ssh alias makes it even faster to connect to a remote machine. To set one up:
 
 4. You can now ssh into systems simply by entering, e.g.,
 
-	```$ scom-marr```
+	```$ marr```
 
 ### How to do x-forwarding
 
