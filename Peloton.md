@@ -16,6 +16,14 @@ But, before you begin, you will need to make an account on Peloton. To do that, 
 
 4. Save the confirmation page.
 
+## Lab Directory on Peloton
+
+When you connect to Peloton, you'll land in your home directory. Data for our lab live in `/group/rwhuskeygrp`. To access simply:
+
+	```
+	$ cd /group/rwhuskeygrp
+	```
+
 ## Peloton and SSH Keys
 
 Peloton only supports one SSH Key. If you want to ssh into Peloton from multiple systems, you need to use the same keypair. To do this, follow these steps:
