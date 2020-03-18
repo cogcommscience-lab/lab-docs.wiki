@@ -51,7 +51,7 @@ It can be hard to recognize what server you are connected to since each computer
 	rm ~/.bashrc.back
 	``` 
 
-7. If you want these changes to apply to tmux sessions do the first make a `.tmux.conf` file in your `home directory` and add:
+7. If you want these changes to apply to tmux sessions do the first make a `.tmux.conf` file in your `home` directory and add:
 
 	```
 	set -g default-terminal "screen-256color"
