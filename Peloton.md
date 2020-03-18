@@ -20,9 +20,7 @@ But, before you begin, you will need to make an account on Peloton. To do that, 
 
 When you connect to Peloton, you'll land in your home directory. Data for our lab live in `/group/rwhuskeygrp`. To access simply:
 
-	```
 	$ cd /group/rwhuskeygrp
-	```
 
 ## Peloton and SSH Keys
 
