@@ -101,6 +101,10 @@ Navigate to http://huskey-nas.dss.ucdavis.edu/Huskey-Scratch
 Username: AD3\rwhuskey
 Password: Kerberos Password
 
+# Roles
+
+User/group permissions are handled via [Roles](https://roles.dss.ucdavis.edu/).
+
 # For [Synology Drive](https://www.synology.com/en-global/knowledgebase/DSM/help/SynologyDriveClient/synologydriveclient) Backups
 
 NB: Only Richad has access to this
