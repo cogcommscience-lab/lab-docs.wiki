@@ -92,6 +92,48 @@ For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
 	$ sudo mount -a
 	```
 
+For MacOS:
+
+1. Connect to [OpenVPN](https://www.library.ucdavis.edu/wp-content/uploads/vpn-clients/UCD-VPN-Instructions-Mac.pdf)
+
+![Image connect to OpenVPN-1]
+(pictures/Lab_servers_image1.png){:height="250px" width="300px"}
+
+![Image connect to OpenVPN-2]
+(pictures/Lab_servers_image2.png){:height="300px" width="150px"}
+
+2. Open Finder -> Connect to vpn.dss.ucdavis.edu
+
+![Image connect to Server -1]
+(pictures/Lab_servers_image3.png){:height="200px" width="300px"}
+
+3. Type in `cifs://AD3;<your Kerbose ID>@frey-nas.dss.ucdavis/Huskey_Lab`
+
+![Image connect to Server -2]
+(pictures/Lab_servers_image4.png){:height="200px" width="350px"}
+
+And then hit Connect
+
+4. Type in your KerboseID password and hit connect
+![Image connect to Server -3]
+(pictures/Lab_servers_image5.png){:height="200px" width="400px"}
+
+5. Then you can access the server through sidebar
+
+6. Go to System Preferences -> Users&Groups -> Login Items
+
+7. Hit '+' button and then navigate to 'frey-nas.dss.ucdavis.edu/Huskey_Lab'
+
+	Then hit 'Add'
+	
+![Image connect to Server -4]
+(pictures/Lab_servers_image6.png){:height="400px" width="600px"}
+
+8. Click the checkbox next to the item 'Huskey_Lab'
+
+	Your mac will connect to the server upon reboot
+
+ 
 # How to access the lab backup server
 
 NB: Only Richard has access to this
