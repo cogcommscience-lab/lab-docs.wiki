@@ -96,7 +96,8 @@ For MacOS:
 
 1. Connect to [OpenVPN](https://www.library.ucdavis.edu/wp-content/uploads/vpn-clients/UCD-VPN-Instructions-Mac.pdf)
 
-[[pictures/Lab_servers_image1.png height="250px" width="300px"]]
+[[pictures/Lab_servers_image1.png]]
+<img src="/pictures/Lab_servers_image1.png" width="300px" height="250px">
 
 [[pictures/Lab_servers_image2.png]]{:height="250px" width="300px"}
 
