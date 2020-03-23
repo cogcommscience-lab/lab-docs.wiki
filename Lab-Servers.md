@@ -98,6 +98,8 @@ For MacOS:
 
 ![Image connect to OpenVPN-1]
 (pictures/Lab_servers_image1.png){:height="250px" width="300px"}
+[[pictures/Lab_servers_image1.png]]
+
 
 ![Image connect to OpenVPN-2]
 (pictures/Lab_servers_image2.png){:height="300px" width="150px"}
