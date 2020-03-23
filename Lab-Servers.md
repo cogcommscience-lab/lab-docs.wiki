@@ -98,21 +98,21 @@ For MacOS:
 
 <img src="pictures/Lab_servers_image1.png" width="300px" height="250px">
 
-<img src="pictures/Lab_servers_image2.png" width="300px" height="250px">
+<img src="pictures/Lab_servers_image3.png" width="300px" height="250px">
 
 2. Open Finder -> Connect to vpn.dss.ucdavis.edu
 
-<img src="pictures/Lab_servers_image3.png" width="300px" height="200px">
+<img src="pictures/Lab_servers_image2.png" width="200px" height="400px">
 
 3. Type in `cifs://AD3;<your Kerbose ID>@frey-nas.dss.ucdavis/Huskey_Lab`
 
-<img src="pictures/Lab_servers_image4.png" width="300px" height="200px">
+<img src="pictures/Lab_servers_image5.png" width="300px" height="200px">
 
 And then hit Connect
 
 4. Type in your KerboseID password and hit connect
 
-<img src="pictures/Lab_servers_image5.png" width="400px" height="200px">
+<img src="pictures/Lab_servers_image4.png" width="400px" height="200px">
 
 5. Then you can access the server through sidebar
 
