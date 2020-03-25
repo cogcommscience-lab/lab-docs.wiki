@@ -503,6 +503,8 @@ You can interrupt with `ctl+c` and restart it with the `--append-verify` option 
 
 More details on how to [restart rsync](https://unix.stackexchange.com/questions/48298/can-rsync-resume-after-being-interrupted).
 
+NB: If you are sending data to/from Peloton, you'll need to add the following flag `-e "ssh -p 2022"`.
+
 # How to Use Regular Expressions to Rename Many Files at Once
 
 Have fun with this one. Here is a helpful [guide](https://www.tecmint.com/rename-multiple-files-in-linux/).
