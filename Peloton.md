@@ -16,11 +16,27 @@ But, before you begin, you will need to make an account on Peloton. To do that, 
 
 4. Save the confirmation page.
 
+## Server Details:
+
+```
+username@peloton.cse.ucdavis.edu			marr (Peloton head node)
+```
+
 ## Lab Directory on Peloton
 
 When you connect to Peloton, you'll land in your home directory. Data for our lab live in `/group/rwhuskeygrp`. To access simply:
 
 	$ cd /group/rwhuskeygrp
+
+## Rsync data to/from Peloton:
+
+If you do an rsync to/from Peloton, you need to make sure you specify the port. Your rsync command should look something like:
+
+```
+$ rsync -rhvzlP -e "ssh -p 2022" path/to/directory/i/want/copied/to/peloton username@peloton.cse.ucdavis.edu:/group/rwhuskeygrp
+```
+
+This will transfer data from your local workstation to the lab directory on Peloton.
 
 ## Peloton and SSH Keys
 
