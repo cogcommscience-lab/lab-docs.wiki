@@ -155,10 +155,9 @@ rely on x.
 
 The first step is to ssh into Unity with x-forwarding
 
-```$ ssh -Xc arcfour scom-marr```
+```$ ssh -Xc scom-marr```
 
-NOTE: the `-Xc` flag starts x-forwarding for your ssh session, `arcfour` is a form of compression so that graphics load 
-quickly (but tradeoff quality - if quality and not speed matters, don't use `arcfour`)
+NOTE: the `-X` flag starts x-forwarding for your ssh session.
 
 You can now call programs that rely on x. For example, fsl (and its various viewers):
 
