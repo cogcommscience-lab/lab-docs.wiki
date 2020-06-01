@@ -7,7 +7,7 @@ hard in the lab, and take our research seriously. But we also like to have fun, 
 
 This lab manual was originally inspired by a mentoring workshop that Richard attended facilitated by [Professor Stephanie 
 Robert from the University of Wisconsin-Madison](https://pophealth.wisc.edu/stephanie-robert). It borrows heavily from ideas 
-presented in that workshop, but also from the [Aly Lab Manual](https://github.com/alylab/labmanual). In fact, some key 
+presented in that workshop, but also from the [Aly Lab Manual](https://github.com/alylab/labmanual) and from Emily Falk's [Communication Neuroscience Lab](https://cn.asc.upenn.edu/). In fact, some key 
 sections are lightly edited from the Aly Lab manual. Like our lab, this document is a work in progress and will evolve over 
 time. Want to add something, or see an idea better articulated? Then talk with Richard.
 
