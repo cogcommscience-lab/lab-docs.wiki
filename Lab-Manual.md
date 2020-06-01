@@ -1,8 +1,8 @@
 # Welcome!
 
-Welcome to the Cognitive Communication Science Lab in the School of Communication at The Ohio State University. We are really 
+Welcome to the Cognitive Communication Science Lab in the Department of Communication at The University of California Davis. We are really 
 glad to have you in the lab and look forward to the awesome things you will do. We hope that your time in the lab helps you 
-develop multiple skills (e.g., research,programming, data analysis, writing) as you learn about communication and neuroscience. We work 
+develop multiple skills (e.g., research,programming, data analysis, writing) as you learn about communication, neuroscience, and computational social science. We work 
 hard in the lab, and take our research seriously. But we also like to have fun, and hope that you do to!
 
 This lab manual was originally inspired by a mentoring workshop that Richard attended facilitated by [Professor Stephanie 
@@ -25,8 +25,7 @@ can do to achieve these goals:
 * Support Diversity: Diversity and diverse viewpoints make our science better! We embrace and actively encourage members of 
 different ages, genders, gender or sexual identities or expressions, ethnicities, races, religions, marital or family status, 
 veteran status, socioeconomic status, national origin, political affiliation, ability or disability to consider working in our 
-lab or participating in one of our research studies. We actively support diversity initiatives within the [School of 
-Communication](https://comm.osu.edu/diversity) and the broader [Ohio State University](https://www.osu.edu/initiatives/diversity.html). Respect for persons and equal opportunities regardless of background are 
+lab or participating in one of our research studies. We actively support diversity initiatives at [UCD](https://diversity.ucdavis.edu/). Respect for persons and equal opportunities regardless of background are 
 foundational principles of our lab.
 
 * Support Lab Members: The people you are working with now will likely be your colleagues (and hopefully friends) for the rest 
@@ -43,11 +42,11 @@ integrity are of the highest importance.
 
 * Be Honest: Do not plagiarize. Do not fabricate data. Do not fudge results. Do not engage in questionable research practices. 
 Don't p-hack. Don't know what these things are or why they matter? Talk with Richard and read the [[Helpful Tips for Trainees]] on the lab wiki. Academic misconduct is **not** tolerated and is grounds 
-for expulsion from the lab. Instances of academic misconduct will be reported to OSU.
+for expulsion from the lab. Instances of academic misconduct will be reported to UCD.
 
 * Find A Balance: Science is hard (see a theme here?). And sometimes science is isolating. If you are struggling, talk with 
 Richard. If you are uncomfortable talking with Richard, seek [resources on 
-campus](https://ccs.osu.edu/about-us-and-our-services/on-campus-resources/) or talk with another faculty member. Don't 
+campus](https://shcs.ucdavis.edu/counseling-services) or talk with another faculty member. Don't 
 say silent. If there is an issue, bring it up.
 
 * Stay State-of-the-Art: Follow leading scientists on Twitter. Set up an RSS feed for important Journals. Use Research Gate 
@@ -72,8 +71,7 @@ the lab doors open if no one is inside.
 
 * Interior lab doors should remain open at all times if you or others are working in the lab. 
 
-* Keep it clean: We have a nice coffee maker, fridge, and microwave. Please keep them clean. This is a shared space for all of 
-us. Lets keep it nice and tidy. There is a vacuum cleaner and wipes if you spill.
+* Keep it clean: This is a shared space for all of us. Lets keep it nice and tidy. There is a vacuum cleaner and wipes if you spill.
 
 * Put things where they belong: Did you check out some lab equipment? Borrow a book? Bring it back, and put it back where you 
 found it.
@@ -85,7 +83,7 @@ It is rude.
 
 ## Code of Conduct
 
-The lab follows all [OSU codes of conduct](http://studentconduct.osu.edu/) and members in the lab are expected to abide by 
+The lab follows all [UCD codes of conduct](https://ossja.ucdavis.edu/code-academic-conduct) and members in the lab are expected to abide by 
 these rules. Discrimination and harassment are not tolerated. Period. If you are being harassed or discriminated against, or 
 notice this happening to someone else, tell Richard or another faculty member right away.
 
@@ -96,15 +94,15 @@ In general, lab members are expected to behave in a professional manner and trea
 * Treating others with respect: No defamatory language, waiting your turn to speak
 * Not threatening others: No physically or verbally threatening behavior
 * Not assaulting others: No physical or verbal attacks
-* Not engaging in sexual misconduct: [OSU Sexual Misconduct Policy](https://titleix.osu.edu/sidebar-resources/osu-policies/sexual-harassment-policy.html)
+* Not engaging in sexual misconduct: [UCD Sexual Misconduct Policy](https://sexualviolence.ucdavis.edu/)
 
-Failures to comply with the code of conduct are subject to disciplinary action including expulsion from the lab. Violations of the code of conduct will be reported to OSU Student Conduct.
+Failures to comply with the code of conduct are subject to disciplinary action including expulsion from the lab. Violations of the code of conduct will be reported to UCD Student Conduct.
 
 ## Scientific Integrity
 
-The lab has a zero tolerance policy for scientific misconduct and abides by all [OSU policies on research 
-misconduct](http://orc.osu.edu/regulations-policies/misconduct/). Do not plagiarize, fabricate, or otherwise falsify your 
-data. Academic misconduct is not tolerated and is grounds for expulsion from the lab. Instances of academic misconduct will be reported to OSU.
+The lab has a zero tolerance policy for scientific misconduct and abides by all [UCD policies on research 
+misconduct](https://research.ucdavis.edu/policiescompliance/research-misconduct/). Do not plagiarize, fabricate, or otherwise falsify your 
+data. Academic misconduct is not tolerated and is grounds for expulsion from the lab. Instances of academic misconduct will be reported to UCD.
 
 ## Open Science
 
@@ -133,8 +131,8 @@ expect first-author. Authorship order may change depending on contribution and e
 
 ## Human Subjects
 
-Compliance with all [OSU Human Subjects policies and procedures](http://orrp.osu.edu/irb/osuirbpolicies/) is critical. All lab 
-members must complete [OSU's IRB training](http://orrp.osu.edu/irb/training-requirements/). Failure to comply with these 
+Compliance with all [UCD Human Subjects policies and procedures](https://research.ucdavis.edu/policiescompliance/irb-admin/) is critical. All lab 
+members must complete [UCD's IRB training](https://research.ucdavis.edu/policiescompliance/irb-admin/outreach/citi/). Failure to comply with these 
 policies can cause serious harm to our participants. Compliance failures might also result in our research privileges being 
 revoked. Studies cannot begin without IRB approval, and study protocols must strictly follow what was approved by IRB.
 
@@ -181,16 +179,12 @@ belongs. Talk with Richard before posting data to OSF.
 
 We have a [Google 
 Calendar](https://calendar.google.com/calendar/embed?src=umn.edu_ttu48k449hpai0ai67025jfbc0%40group.calendar.google.com&ctz=America%2FLos_Angeles) 
-for the lab. Email Shelby for access. This calendar should include:
+for the lab. Email Richard for access. This calendar should include:
 
 * Scheduled fMRI participants
 * Scheduled behavioral data collection sessions
 * Lab Meetings
 * Travel (e.g., conferences)
-
-The CCBBI also maintains a calendar for [scheduling 
-participants](https://email.osu.edu/owa/auth/logon.aspx?url=https://email.osu.edu/owa/%3Fcmd=contents%26amp;module=calendar&reason=0). Be sure to follow the 
-strict [scheduling policy](https://ccbbi.osu.edu/info-researchers/scheduling).
 
 # General Policies
 
@@ -198,8 +192,8 @@ strict [scheduling policy](https://ccbbi.osu.edu/info-researchers/scheduling).
 
 There is no clock for you to punch. One of the perks of academia is that we get to have a lot of say over the hours we work. 
 But, there is a REAL benefit to being in the lab. It helps you learn from others, it gives you easier access to me, it builds 
-friendships, there is free coffee, and it helps you stay focused. I recommend that you treat academia like a professional job 
-(e.g., expect a minimum of 40 hours  of work a week). And, like most real jobs, part of the job is showing up. I will not be 
+friendships, and it helps you stay focused. I recommend that you treat academia like a professional job 
+(e.g., expect a minimum of 40 hours of work a week). And, like most real jobs, part of the job is showing up. I will not be 
 checking in on you to see exactly when you come and go from the lab. But I do expect to see people in the lab on a regular 
 basis.
 
@@ -207,12 +201,10 @@ I understand that sometimes you might not have classes, meetings, or participant
 work from home (if you like). But if you have other obligations on campus, I would encourage you to  work from the lab that 
 day.
 
-To help make this happen, I encourage you to be in the lab most days between 11am and 4pm (class permitting).
-
 ## PI Office Hours
 
-I am generally in my office most days from (at a minimum) 9am - 4pm. Teaching and meeting obligations mean I am not in my 
-office at all hours, but I generally work from campus Monday-Friday. If my door is open, come in! Lets talk. If my door is 
+I am generally in my office at least three days/week from (at a minimum) 9am - 4pm. Teaching and meeting obligations mean I am not in my 
+office at all hours. If my door is open, come in! Lets talk. If my door is 
 closed, then I am in a meeting, do not want to be disturbed, or am otherwise gone. If you are not sure if I'm around, send me 
 a message on Slack!
 
