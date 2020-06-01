@@ -18,11 +18,11 @@ this end, this document aims to make clear some of the expectations that I have 
 includes being frank with each other about our own strengths and weaknesses and their implications for how we can work together most productively.
 
 
-*I expect you to be the driver of your academic experience.* I expect you to understand what is expected of you from The School and The University, but 
+*I expect you to be the driver of your academic experience.* I expect you to understand what is expected of you from The Department and The University, but 
 also to determine how to best get your educational and professional needs met and to advocate for yourself.
 
-*I expect that you will read the [Lab Manual](https://github.com/cogcommscience-lab/lab-docs/wiki/Lab-Manual) and relevant guidelines from the School such 
-as the [School of Communication Graduate Student Manual](https://comm.osu.edu/graduate/current-students/resources)*, and update yourself on that 
+*I expect that you will read the [Lab Manual](https://github.com/cogcommscience-lab/lab-docs/wiki/Lab-Manual) and relevant guidelines from the Department such 
+as the [Department of Communication Graduate Student Handbook](https://communication.ucdavis.edu/graduate/handbook-and-guidance/grad-handbooks)*, and update yourself on that 
 information at each stage of your program. I can help you *interpret* the guidelines, but I expect that you take the initiative to review program 
 guidelines first before asking for my guidance.
 
@@ -55,7 +55,7 @@ and will respond in greater detail shortly. I do not expect responses on nights,
 days/times, but I do not expect you to respond.
 
 *I expect you to take advantages of opportunities other than those I present to you.* For example, attending professional development sessions offered by 
-The School, The Graduate School, centers on campus (e.g., the CCBBI trainee workshops, other student groups on campus), and programs at national and 
+The Department, The Graduate School, centers on campus (e.g., lectures at the CMB, the DSI trainee workshops, other student groups on campus), and programs at national and 
 international meetings. This is part of you taking control of your professional goals.
 
 *I expect you to work hard towards your professional goals while also working towards a sustainable work/life balance.* Both hard work and work/life 
@@ -86,7 +86,7 @@ research misconduct are not tolerated.
 achieve their goals, and my mentees are a priority for me.
 
 *I will help you navigate your way through the program.* Although you are ultimately responsible for your deadlines and progress, I am pleased to help you 
-interpret the guidelines  and plan with you about strategies to get your professional needs met.
+interpret the guidelines and plan with you about strategies to get your professional needs met.
 
 *I will make time for you.* I am very busy with a range of responsibilities, but my mentees are a priority for me. If you need to meet with me sooner 
 than planned, I expect you to contact me to do so. I also have an open door policy. If my door is open, lets talk, even if it is a brief chat to set up a 
