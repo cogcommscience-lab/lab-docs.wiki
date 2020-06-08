@@ -1,6 +1,8 @@
 ### Inclusion and Diversity
 * Freeman, 2018: [LGBTQ scientists are still left out](https://www.nature.com/articles/d41586-018-05587-y)
 * Metcalf, 2018: [Creating a stronger STEM community by addressing our bias](https://www.nature.com/articles/s41562-018-0397-1)
+* Cikara, Falk, Samanez-Larkin, Yee: [Concrete Steps for Recruiting, Supporting, and Advancing Underrepresented Minoritized Scientists](https://docs.google.com/document/d/1Ic6bil2AvrQmPFUcUyxcw_FumofKkUo3VLsU7qG0cTk/edit)
+
 
 ### Research Ethics and Misconduct
 * Gunsalus & Robinson, 2018: [Nine pitfalls of research misconduct](https://www.nature.com/articles/d41586-018-05145-6)
