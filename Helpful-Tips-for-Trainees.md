@@ -26,6 +26,7 @@
 * Van Bavel et al., 2019: [In the tough academic job market, two principles can help you maximize your chances](https://www.sciencemag.org/careers/2019/07/tough-academic-job-market-two-principles-can-help-you-maximize-your-chances)
 * Taylor, 2018: [Twenty things I wish I’d known when I started my PhD](https://www.nature.com/articles/d41586-018-07332-x)
 * Toor, 2019: [10 Tips to Help You ‘Win’ at Graduate School](https://www.chronicle.com/article/10-Tips-to-Help-You-Win-/245533?fbclid=IwAR2fu5lQJOYKmeSF-Nbv7xs5M82RgHaHotbn0Niw_TDuQob7CPfTqyW6PEY)
+* Niv: [PNI/PSY Graduate Program Application Tips](https://nivlab.princeton.edu/pnipsy-graduate-phd-program-application-tips)
 
 ### Lab Life
 * Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
