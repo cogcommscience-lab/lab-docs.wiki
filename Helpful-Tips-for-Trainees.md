@@ -3,7 +3,7 @@
 * Metcalf, 2018: [Creating a stronger STEM community by addressing our bias](https://www.nature.com/articles/s41562-018-0397-1)
 * Cikara, Falk, Samanez-Larkin, Yee: [Concrete Steps for Recruiting, Supporting, and Advancing Underrepresented Minoritized Scientists](https://docs.google.com/document/d/1Ic6bil2AvrQmPFUcUyxcw_FumofKkUo3VLsU7qG0cTk/edit)
 * UCD DEI: [Resources for Racial Trauma](https://diversity.ucdavis.edu/resources-racial-trauma)
-
+* Lewis et al., 2020: [Tips for easing the service burden on scientists from underrepresented groups](https://www.sciencemag.org/careers/2019/10/tips-easing-service-burden-scientists-underrepresented-groups)
 
 ### Research Ethics and Misconduct
 * Gunsalus & Robinson, 2018: [Nine pitfalls of research misconduct](https://www.nature.com/articles/d41586-018-05145-6)
