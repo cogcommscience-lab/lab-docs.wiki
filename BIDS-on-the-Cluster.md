@@ -92,3 +92,5 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
   srun singularity run --home $HOME --cleanenv /group/rwhuskeygrp/singularity_images/mriqc.simg --no-sub /group/rwhuskeygrp/bids_nii /group/rwhuskeygrp/mriqc_output -w /group/rwhuskeygrp/mriqc_work participant --n_procs $SLURM_CPUS_PER_TASK
 	```
 * submit your job with: `$ sbatch new_sh_file_i_just_made.sh` 
+
+* run `$ squeue -u $(whoami)` to check if your job is running appropriately
