@@ -66,3 +66,29 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 	singularity run --cleanenv /fs/project/huskey.29/flow_dynamic/singularity_images/poldracklab_mriqc_0.14.2-2018-08-21-0f8229583796.img /fs/project/huskey.29/flow_dynamic/bids_nii/ /fs/project/huskey.29/flow_dynamic/mriqc_output/ participant -w /fs/project/huskey.29/flow_dynamic/mriqc_work/ --n_procs 48
 	```
 * submit your job with: `$ qsub new_pbs_file_i_just_made.pbs`
+
+# How to run MRIQC on Peloton
+
+* Make mriqc singularity image following steps above
+
+* Copy your singularity mriqc image file to peloton server
+
+* Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
+
+	```
+  #!/bin/bash -l
+  
+  #SBATCH --job-name=mriqc
+  #SBATCH --output=/group/rwhuskeygrp/slurm_logs/mriqc/mriqc.out
+  #SBATCH --time=12:00:00
+  #SBATCH --partition=high2
+  #SBATCH --mem=200G
+  #SBATCH --cpus-per-task=32
+
+  mkdir -p /group/rwhuskeygrp/mriqc_output
+  mkdir -p /group/rwhuskeygrp/mriqc_work
+
+  module load singularity
+  srun singularity run --home $HOME --cleanenv /group/rwhuskeygrp/singularity_images/mriqc.simg --no-sub /group/rwhuskeygrp/bids_nii /group/rwhuskeygrp/mriqc_output -w /group/rwhuskeygrp/mriqc_work participant --n_procs $SLURM_CPUS_PER_TASK
+	```
+* submit your job with: `$ sbatch new_sh_file_i_just_made.sh` 
