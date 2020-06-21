@@ -180,3 +180,86 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 * submit your job with: `$ sbatch --array=1-$(( $( wc -l /group/rwhuskeygrp/bids_nii/participants.tsv | cut -f1 -d' ' ) - 1 )) fmriprep.sh` 
 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
+
+
+# How to run xcpEngine on Peloton
+
+* Make xcpEngine singularity image using `$ singularity build xcpEngine.simg docker://pennbbl/xcpengine:latest` 
+
+* Copy your singularity xcpEngine image file to peloton server
+
+* Create a csv file which contains the fmri image information (subject, run number, and file location) `touch /group/rwhuskeygrp/derivative/fmriprep-latest/fmriprep/cohort.csv`
+
+* Add the fmri image information into the csv file such as:
+```
+  id0,id1,img
+  sub-005,run-01,sub-005/func/sub-005_task-game_run-01_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz
+  sub-005,run-02,sub-005/func/sub-005_task-game_run-02_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz
+  sub-005,run-03,sub-005/func/sub-005_task-game_run-03_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz 
+```
+
+* Create a [pipeline design file](https://xcpengine.readthedocs.io/config/design.html#preparing-the-design-file) in the data dir. We can simply download the [design file](https://github.com/PennBBL/xcpEngine/tree/master/designs) and copy the downloaded file to our data dir using `cp <the downloaded dsn file location> /group/rwhuskeygrp/derivative/fmriprep-latest/fmriprep/pipline_design.dsn`
+
+* Things that we should specifically look at are following:
+
+
+| Items  | Suggestion |
+| ------------- | ------------- |
+| regress_lopass[3]=0.08 | change to desired low pass filter or keep default|
+| regress_hipass[3]=0.01 | change to desired high pass filter or keep default|
+| confound2_gsr[2]=1 | change value to 0 if you do not want correct motion with gsr |
+| confound2_aroma[2]=1 | change to 0 if you do not want use aroma for motion correction |
+
+
+* Create a log output dir using `$ mkdir -p /group/rwhuskeygrp/slurm_logs/xcpengine` 
+
+* Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
+
+	```
+  #!/bin/bash
+  #
+  #SBATCH -J xcpengine
+  #SBATCH --time=120:00:00
+  #SBATCH -n 1
+  #SBATCH --cpus-per-task=16
+  #SBATCH --mem=40G
+  #SBATCH -p high2 # Queue names you can submit to
+  # Outputs ----------------------------------
+  #SBATCH -o /group/rwhuskeygrp/slurm_logs/xcpengine/%x-%A-%a.out
+  # ------------------------------------------
+  DATA_DIR="/group/rwhuskeygrp/bids_nii/derivatives/fmriprep-latest/fmriprep"
+  FULL_COHORT="$DATA_DIR/cohort.csv"
+
+  SINGULARITY_IMG="/group/rwhuskeygrp/singularity_images/xcpEngine.simg"
+  LINE_NUM=$( expr ${SLURM_ARRAY_TASK_ID} + 1 )
+  LINE=$(awk "NR==$LINE_NUM" $FULL_COHORT)
+  mkdir -p ${DATA_DIR}/tempcohort
+  TEMP_COHORT=$DATA_DIR/tempcohort/${SLURM_ARRAY_TASK_ID}.csv
+  HEADER=$(head -n 1 $FULL_COHORT)
+  echo $HEADER > $TEMP_COHORT
+  echo $LINE >> $TEMP_COHORT
+
+  SINGULARITY_CMD="singularity run -B $DATA_DIR:/home/user/data $SINGULARITY_IMG"
+
+  # Compose the command line
+  cmd="${SINGULARITY_CMD} -d /home/user/data/pipline_design.dsn -c \ 
+  /home/user/data/tempcohort/${SLURM_ARRAY_TASK_ID}.csv \ 
+  -o /home/user/data/output -r /home/user/data/ -i $TMPDIR"
+
+  # Setup done, run the command
+  echo Running task ${SLURM_ARRAY_TASK_ID}
+  echo Commandline: $cmd
+  module load singularity
+  eval $cmd
+  exitcode=$?
+
+  # Output results to a table
+  echo " ${SLURM_ARRAY_TASK_ID}    $exitcode" \
+      >> ${SLURM_JOB_NAME}.${SLURM_ARRAY_JOB_ID}.tsv
+  echo Finished tasks ${SLURM_ARRAY_TASK_ID} with exit code $exitcode
+  exit $exitcode
+
+	```
+* submit your job with: `$ sbatch --array=1-$(( $( wc -l /group/rwhuskeygrp/bids_nii/participants.tsv | cut -f1 -d' ' ) - 1 )) xcpengine.sh` 
+
+* run `$ squeue -u $(whoami)` to check if your job is running appropriately
