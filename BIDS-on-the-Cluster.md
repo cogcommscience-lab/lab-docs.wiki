@@ -1,7 +1,8 @@
 # Running BIDS Apps on the Unity Cluster (scom-marr)
 
-BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/articles/sdata201644)is a relatively new data structure designed to increase data sharing and replication among fMRI datasets. This data stricture also has streamlined data analysis, and there are many new [BIDS Apps](https://bids-apps.neuroimaging.io/) that use the latest and best tools for data processing and analysis. Our lab is committed to using BIDS on all new datasets. This wiki page explains how to use BIDS Apps on your local workstation or the lab cluster. A BIG thank you to the MemoLab for their [helpful documentation](http://www.thememolab.org/resources/2018/02/05/running-bidsapps-on-cluster/).
+BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/articles/sdata201644) is a relatively new data structure designed to increase data sharing and replication among fMRI datasets. This data stricture also has streamlined data analysis, and there are many new [BIDS Apps](https://bids-apps.neuroimaging.io/) that use the latest and best tools for data processing and analysis. Our lab is committed to using BIDS on all new datasets. This wiki page explains how to use BIDS Apps on your local workstation or the lab cluster. A BIG thank you to the MemoLab for their [helpful documentation](http://www.thememolab.org/resources/2018/02/05/running-bidsapps-on-cluster/).
 
+<!--
 ## How to run FMRIPREP
 
 * For testing, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1). You may want to increase the default memory settings. NB: This may already be installed on your workstation. Check.
@@ -31,7 +32,6 @@ The above should run all subjects from 005-042. Note, you can make some fancier 
 
 This will take a while to run. Once it is done, check your work!
 
-How much RAM do you need? Short answer is, we don't know just yet. But this [helpful guide](https://neurostars.org/t/how-much-ram-cpus-is-reasonable-to-run-pipelines-like-fmriprep/1086) points out how we might test this.
 
 # How to run MRIQC
 
@@ -66,15 +66,27 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 	singularity run --cleanenv /fs/project/huskey.29/flow_dynamic/singularity_images/poldracklab_mriqc_0.14.2-2018-08-21-0f8229583796.img /fs/project/huskey.29/flow_dynamic/bids_nii/ /fs/project/huskey.29/flow_dynamic/mriqc_output/ participant -w /fs/project/huskey.29/flow_dynamic/mriqc_work/ --n_procs 48
 	```
 * submit your job with: `$ qsub new_pbs_file_i_just_made.pbs`
+-->
+
 
 # How to run MRIQC on Peloton
 
-* Make mriqc singularity image following steps above
+* As with fmriprep, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1).
+* Get mriqc locally by running: `$ docker run -it poldracklab/mriqc:latest --version`
+* You need to make a singularity image of mriqc, just like fmriprep. To do this, run something like:
+	```
+	docker run --privileged -t --rm \
+	-v /var/run/docker.sock:/var/run/docker.sock \
+	-v /host/path/where/to/output/singularity/image:/output \
+	singularityware/docker2singularity \
+	poldracklab/fmriprep:<version>
+	```
 
+	NB: Be sure to update the output path. Also, you'll get the latest mriqc version by running the local docker command.
 * Copy your singularity mriqc image file to peloton server
-
-* Create a output log dir for slurm using `$ mkdir -p /group/rwhuskeygrp/slurm_logs/mriqc` 
-
+* Make sure your dataset is BIDS compliant
+* Now, ssh into Peloton. Be SURE to establish a tmux session.
+* Create a output log dir for slurm using something like (update file name for your project): `$ mkdir -p /group/rwhuskeygrp/slurm_logs/mriqc` 
 * Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
 
 	```
@@ -104,14 +116,14 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 
 # How to run FMRIPREP on Peloton
 
-* Make FMRIPREP singularity image following steps above
-
-* Copy your singularity FMRIPREP image file to peloton server
-
-* Copy your freesurfer [license file](https://surfer.nmr.mgh.harvard.edu/fswiki/License) to peloton server as `/group/rwhuskeygrp/license.txt`
-
-* Create a log output dir using `$ mkdir -p /group/rwhuskeygrp/slurm_logs/fmriprep` 
-
+* For testing, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1). You may want to increase the default memory settings. NB: This may already be installed on your workstation. Check.
+* Pull the latest version of fmriprep `docker pull poldracklab/fmriprep:latest`
+* Our cluster cannot directly run Docker. It uses Singularity. You will need to create a singularity image and upload it to scom-marr. Follow the directions for [Singularity < 2.5](https://fmriprep.readthedocs.io/en/latest/installation.html#singularity-container). Our cluster has a more modern Singularity install, but the directions for versions > 2.5 don't work. We'll solve this problem later.
+* Copy your singularity FMRIPREP image file to the Peloton server.
+* Copy your freesurfer [license file](https://surfer.nmr.mgh.harvard.edu/fswiki/License) to peloton server as `/group/rwhuskeygrp/license.txt` NB: you only need this license if you want to include FreeSurfer processing in your fmriprep pipeline (takes a long time to process, may not need it always).
+* Your dataset must be BIDS compliant. We use [heudiconv](https://github.com/nipy/heudiconv) for this.
+* Now, ssh into Peloton server. Be SURE to establish a tmux session. NB: For details on how to use the Peloton cluster, see [the documentation](https://wiki.cse.ucdavis.edu/support/systems/peloton).
+* Create a log output dir using something like (update file name for your project): `$ mkdir -p /group/rwhuskeygrp/slurm_logs/fmriprep` 
 * Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
 
 	```
@@ -181,15 +193,14 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
 
+How much RAM do you need? Short answer is, we don't know just yet. But this [helpful guide](https://neurostars.org/t/how-much-ram-cpus-is-reasonable-to-run-pipelines-like-fmriprep/1086) points out how we might test this.
+
 
 # How to run xcpEngine on Peloton
 
 * Make xcpEngine singularity image using `$ singularity build xcpEngine.simg docker://pennbbl/xcpengine:latest` 
-
 * Copy your singularity xcpEngine image file to peloton server
-
 * Create a csv file which contains the fmri image information (subject, run number, and file location) `touch /group/rwhuskeygrp/derivative/fmriprep-latest/fmriprep/cohort.csv`
-
 * Add the fmri image information into the csv file such as:
 ```
   id0,id1,img
@@ -199,7 +210,6 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 ```
 
 * Create a [pipeline design file](https://xcpengine.readthedocs.io/config/design.html#preparing-the-design-file) in the data dir. We can simply download the [design file](https://github.com/PennBBL/xcpEngine/tree/master/designs) and copy the downloaded file to our data dir using `cp <the downloaded dsn file location> /group/rwhuskeygrp/derivative/fmriprep-latest/fmriprep/pipline_design.dsn`
-
 * Things that we should specifically look at are following:
 
 
@@ -212,7 +222,6 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 
 
 * Create a log output dir using `$ mkdir -p /group/rwhuskeygrp/slurm_logs/xcpengine` 
-
 * Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
 
 	```
