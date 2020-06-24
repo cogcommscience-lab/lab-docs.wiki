@@ -66,3 +66,200 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 	singularity run --cleanenv /fs/project/huskey.29/flow_dynamic/singularity_images/poldracklab_mriqc_0.14.2-2018-08-21-0f8229583796.img /fs/project/huskey.29/flow_dynamic/bids_nii/ /fs/project/huskey.29/flow_dynamic/mriqc_output/ participant -w /fs/project/huskey.29/flow_dynamic/mriqc_work/ --n_procs 48
 	```
 * submit your job with: `$ qsub new_pbs_file_i_just_made.pbs`
+
+# How to run MRIQC on Peloton
+
+* Make mriqc singularity image following steps above
+
+* Copy your singularity mriqc image file to peloton server
+
+* Create a output log dir for slurm using `$ mkdir -p /group/rwhuskeygrp/slurm_logs/mriqc` 
+
+* Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
+
+	```
+  #!/bin/bash -l
+  
+  #SBATCH --job-name=mriqc
+  #SBATCH --output=/group/rwhuskeygrp/slurm_logs/mriqc/mriqc.out
+  #SBATCH --time=12:00:00
+  #SBATCH --partition=high2
+  #SBATCH --mem=200G
+  #SBATCH --cpus-per-task=32
+
+  mkdir -p /group/rwhuskeygrp/mriqc_output/logs
+  mkdir -p /group/rwhuskeygrp/mriqc_work
+
+  module load singularity
+  srun singularity run --home $HOME --cleanenv \
+  /group/rwhuskeygrp/singularity_images/mriqc.simg\
+  --no-sub /group/rwhuskeygrp/bids_nii /group/rwhuskeygrp/mriqc_output \
+  -w /group/rwhuskeygrp/mriqc_work participant \
+  --n_procs $SLURM_CPUS_PER_TASK
+	```
+* submit your job with: `$ sbatch new_sh_file_i_just_made.sh` 
+
+* run `$ squeue -u $(whoami)` to check if your job is running appropriately
+
+
+# How to run FMRIPREP on Peloton
+
+* Make FMRIPREP singularity image following steps above
+
+* Copy your singularity FMRIPREP image file to peloton server
+
+* Copy your freesurfer [license file](https://surfer.nmr.mgh.harvard.edu/fswiki/License) to peloton server as `/group/rwhuskeygrp/license.txt`
+
+* Create a log output dir using `$ mkdir -p /group/rwhuskeygrp/slurm_logs/fmriprep` 
+
+* Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
+
+	```
+  #!/bin/bash
+  #
+  #SBATCH -J fmriprep
+  #SBATCH --time=120:00:00
+  #SBATCH -n 1
+  #SBATCH --cpus-per-task=16
+  #SBATCH --mem=60G
+  #SBATCH -p high2 # Queue names you can submit to
+  # Outputs ----------------------------------
+  #SBATCH -o /group/rwhuskeygrp/slurm_logs/fmriprep/%x-%A-%a.out
+  #SBATCH -e /group/rwhuskeygrp/slurm_logs/fmriprep/%x-%A-%a.err
+  # ------------------------------------------
+ 
+  STUDY_DIR="/group/rwhuskeygrp"
+  DERIVS_DIR="bids_nii/derivatives/fmriprep-latest"
+
+  # Prepare some writeable bind-mount points.
+  TEMPLATEFLOW_HOST_HOME=$HOME/.cache/templateflow
+  FMRIPREP_HOST_CACHE=$HOME/.cache/fmriprep
+  mkdir -p ${TEMPLATEFLOW_HOST_HOME}
+  mkdir -p ${FMRIPREP_HOST_CACHE}
+
+  # Prepare derivatives folder
+  mkdir -p ${STUDY_DIR}/${DERIVS_DIR}
+  mkdir -p /group/rwhuskeygrp/fmriprepwork
+
+  # Make sure FS_LICENSE is defined in the container.
+  export SINGULARITYENV_FS_LICENSE=$HOME/license.txt
+
+  # Designate a templateflow bind-mount point
+  export SINGULARITYENV_TEMPLATEFLOW_HOME="/templateflow"
+
+  SINGULARITY_CMD="singularity run --cleanenv \
+  -B $STUDY_DIR:/data \
+  -B ${TEMPLATEFLOW_HOST_HOME}:${SINGULARITYENV_TEMPLATEFLOW_HOME} \
+  -B /group/rwhuskeygrp/fmriprepwork:/work \
+  /group/rwhuskeygrp/singularity_images/fmriprep-latest.simg"
+
+  # Parse the participants.tsv file and extract one subject ID from the line corresponding to this SLURM task.
+  subject=$( sed -n -E "$((${SLURM_ARRAY_TASK_ID} + 1))s/sub-(\S*)\>.*/\1/gp" 
+  ${STUDY_DIR}/bids_nii/participants.tsv )
+
+  # Compose the command line
+  cmd="${SINGULARITY_CMD} /data/bids_nii /data/${DERIVS_DIR} participant \
+  --participant-label $subject -w /work/ -vv --nthreads $SLURM_CPUS_PER_TASK \ 
+  --mem_mb 55000 --output-spaces MNI152NLin6Asym:res-2 MNI152NLin2009cAsym \
+  --use-aroma --fs-license-file /data/license.txt"
+
+  # Setup done, run the command
+  echo Running task ${SLURM_ARRAY_TASK_ID}
+  echo Commandline: $cmd
+  module load singularity
+  eval $cmd
+  exitcode=$?
+
+  # Output results to a table
+  echo "sub-$subject   ${SLURM_ARRAY_TASK_ID}    $exitcode" \
+      >> ${SLURM_JOB_NAME}.${SLURM_ARRAY_JOB_ID}.tsv
+  echo Finished tasks ${SLURM_ARRAY_TASK_ID} with exit code $exitcode
+  exit $exitcode
+
+	```
+* submit your job with: `$ sbatch --array=1-$(( $( wc -l /group/rwhuskeygrp/bids_nii/participants.tsv | cut -f1 -d' ' ) - 1 )) fmriprep.sh` 
+
+* run `$ squeue -u $(whoami)` to check if your job is running appropriately
+
+
+# How to run xcpEngine on Peloton
+
+* Make xcpEngine singularity image using `$ singularity build xcpEngine.simg docker://pennbbl/xcpengine:latest` 
+
+* Copy your singularity xcpEngine image file to peloton server
+
+* Create a csv file which contains the fmri image information (subject, run number, and file location) `touch /group/rwhuskeygrp/derivative/fmriprep-latest/fmriprep/cohort.csv`
+
+* Add the fmri image information into the csv file such as:
+```
+  id0,id1,img
+  sub-005,run-01,sub-005/func/sub-005_task-game_run-01_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz
+  sub-005,run-02,sub-005/func/sub-005_task-game_run-02_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz
+  sub-005,run-03,sub-005/func/sub-005_task-game_run-03_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz 
+```
+
+* Create a [pipeline design file](https://xcpengine.readthedocs.io/config/design.html#preparing-the-design-file) in the data dir. We can simply download the [design file](https://github.com/PennBBL/xcpEngine/tree/master/designs) and copy the downloaded file to our data dir using `cp <the downloaded dsn file location> /group/rwhuskeygrp/derivative/fmriprep-latest/fmriprep/pipline_design.dsn`
+
+* Things that we should specifically look at are following:
+
+
+| Items  | Suggestion |
+| ------------- | ------------- |
+| regress_lopass[3]=0.08 | change to desired low pass filter or keep default|
+| regress_hipass[3]=0.01 | change to desired high pass filter or keep default|
+| confound2_gsr[2]=1 | change value to 0 if you do not want correct motion with gsr |
+| confound2_aroma[2]=1 | change to 0 if you do not want use aroma for motion correction |
+
+
+* Create a log output dir using `$ mkdir -p /group/rwhuskeygrp/slurm_logs/xcpengine` 
+
+* Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
+
+	```
+  #!/bin/bash
+  #
+  #SBATCH -J xcpengine
+  #SBATCH --time=120:00:00
+  #SBATCH -n 1
+  #SBATCH --cpus-per-task=16
+  #SBATCH --mem=40G
+  #SBATCH -p high2 # Queue names you can submit to
+  # Outputs ----------------------------------
+  #SBATCH -o /group/rwhuskeygrp/slurm_logs/xcpengine/%x-%A-%a.out
+  # ------------------------------------------
+  DATA_DIR="/group/rwhuskeygrp/bids_nii/derivatives/fmriprep-latest/fmriprep"
+  FULL_COHORT="$DATA_DIR/cohort.csv"
+
+  SINGULARITY_IMG="/group/rwhuskeygrp/singularity_images/xcpEngine.simg"
+  LINE_NUM=$( expr ${SLURM_ARRAY_TASK_ID} + 1 )
+  LINE=$(awk "NR==$LINE_NUM" $FULL_COHORT)
+  mkdir -p ${DATA_DIR}/tempcohort
+  TEMP_COHORT=$DATA_DIR/tempcohort/${SLURM_ARRAY_TASK_ID}.csv
+  HEADER=$(head -n 1 $FULL_COHORT)
+  echo $HEADER > $TEMP_COHORT
+  echo $LINE >> $TEMP_COHORT
+
+  SINGULARITY_CMD="singularity run -B $DATA_DIR:/home/user/data $SINGULARITY_IMG"
+
+  # Compose the command line
+  cmd="${SINGULARITY_CMD} -d /home/user/data/pipline_design.dsn -c \ 
+  /home/user/data/tempcohort/${SLURM_ARRAY_TASK_ID}.csv \ 
+  -o /home/user/data/output -r /home/user/data/ -i $TMPDIR"
+
+  # Setup done, run the command
+  echo Running task ${SLURM_ARRAY_TASK_ID}
+  echo Commandline: $cmd
+  module load singularity
+  eval $cmd
+  exitcode=$?
+
+  # Output results to a table
+  echo " ${SLURM_ARRAY_TASK_ID}    $exitcode" \
+      >> ${SLURM_JOB_NAME}.${SLURM_ARRAY_JOB_ID}.tsv
+  echo Finished tasks ${SLURM_ARRAY_TASK_ID} with exit code $exitcode
+  exit $exitcode
+
+	```
+* submit your job with: `$ sbatch --array=1-$(( $( wc -l /group/rwhuskeygrp/bids_nii/participants.tsv | cut -f1 -d' ' ) - 1 )) xcpengine.sh` 
+
+* run `$ squeue -u $(whoami)` to check if your job is running appropriately
