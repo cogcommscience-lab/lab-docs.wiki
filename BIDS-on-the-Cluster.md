@@ -1,4 +1,4 @@
-# Running BIDS Apps on the Unity Cluster (scom-marr)
+# Running BIDS Apps on the Peloton Cluster (scom-marr)
 
 BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/articles/sdata201644) is a relatively new data structure designed to increase data sharing and replication among fMRI datasets. This data stricture also has streamlined data analysis, and there are many new [BIDS Apps](https://bids-apps.neuroimaging.io/) that use the latest and best tools for data processing and analysis. Our lab is committed to using BIDS on all new datasets. This wiki page explains how to use BIDS Apps on your local workstation or the lab cluster. A BIG thank you to the MemoLab for their [helpful documentation](http://www.thememolab.org/resources/2018/02/05/running-bidsapps-on-cluster/).
 
