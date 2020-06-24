@@ -42,6 +42,8 @@
 * Nature: [How to construct a Nature summary paragraph](https://s3-service-broker-live-19ea8b98-4d41-4cb4-be4c-d68f4963b7dd.s3.amazonaws.com/uploads/ckeditor/attachments/7808/2c_Summary_para.pdf)
 * Robb, 2018: [How to Get Fresh Perspective on a Project You’re Sick Of](https://www.thecut.com/2017/07/how-to-get-fresh-perspective-on-a-project-youre-sick-of.html)
 * Savage & Yeh, 2019: [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
+* Kallestinova, 2011: [How to Write Your First Research Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3178846/)
+* Lietzau: [Creating Outlines](http://writing2.richmond.edu/writing/wweb/outline.html)
 
 ### Tips for Writing Grants
 * Lewis et al., 2019: [Help funders help you: Five tips for writing effective funding applications](https://www.sciencemag.org/careers/2019/09/help-funders-help-you-five-tips-writing-effective-funding-applications)
