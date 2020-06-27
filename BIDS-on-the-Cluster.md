@@ -269,6 +269,6 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
   exit $exitcode
 
 	```
-* submit your job with: `$ sbatch --array=1-$(( $( wc -l /group/rwhuskeygrp/bids_nii/participants.tsv | cut -f1 -d' ' ) - 1 )) xcpengine.sh` 
+* submit your job with: `$ sbatch --array=1-<this should be the number of files that needs to be processed> xcpengine.sh` 
 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
