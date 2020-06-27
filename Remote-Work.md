@@ -20,3 +20,22 @@ If you have downloaded and installed the Zoom client and are logging in from wit
 For information on how to use Zoom for teaching, please see the "Zoom Web Conferencing" section on this page:
 
 https://keepteaching.ucdavis.edu/teach
+
+# How to work with Jupyter notebook [remotely](https://amber-md.github.io/pytraj/latest/tutorials/remote_jupyter_notebook)
+
+1. On the lab workstation, move to the dir where your notebook is at.
+
+2. Start a tmux session with `tmux new -s jupyter_notebook`
+
+3. In the tmux session, start jupyter notebook with `jupyter notebook --no-browser --port=8889`. And you should leave the tmux session running.
+
+4. On your local machine, connect to the jupyter notebook with `ssh -N -f -L localhost:8888:localhost:8889 <username>@<your_remote_host_name>`
+
+5. Then you should see something like:
+
+ `The Jupyter Notebook is running at: http://localhost:8889/?token=<this is the token that you should copy>` And copy the token.
+
+6. Open a browser page on your local machine, and type in `localhost:8888`
+
+7. Paste the token when asked to type in. Then you should be connected to the remote jupyter notebook server and ready to run scripts. 
+
