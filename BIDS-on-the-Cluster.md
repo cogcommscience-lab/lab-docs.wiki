@@ -219,6 +219,8 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 | regress_hipass[3]=0.01 | change to desired high pass filter or keep default|
 | confound2_gsr[2]=1 | change value to 0 if you do not want correct motion with gsr |
 | confound2_aroma[2]=1 | change to 0 if you do not want use aroma for motion correction |
+| regress_sptf[3]=none | no spatial smoothing is recommended for network analysis |
+| regress_smo[3]=0 | no spatial smoothing is recommended for network analysis |
 
 
 * Create a log output dir using `$ mkdir -p /group/rwhuskeygrp/slurm_logs/xcpengine` 
