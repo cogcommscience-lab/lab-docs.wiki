@@ -219,8 +219,8 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 | regress_hipass[3]=0.01 | change to desired high pass filter or keep default|
 | confound2_gsr[2]=1 | change value to 0 if you do not want correct motion with gsr |
 | confound2_aroma[2]=1 | change to 0 if you do not want use aroma for motion correction |
-| regress_sptf[3]=none | no spatial smoothing is recommended for network analysis |
-| regress_smo[3]=0 | no spatial smoothing is recommended for network analysis |
+| regress_sptf[3]=susan | For ICA denoising pipeline, spatial smoothing is recommended, otherwise spatial smoothing should be set to none |
+| regress_smo[3]=1 | For ICA denoising pipeline, spatial smoothing is recommended, otherwise spatial smoothing should be set to none |
 
 
 * Create a log output dir using `$ mkdir -p /group/rwhuskeygrp/slurm_logs/xcpengine` 
@@ -250,10 +250,8 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
   echo $HEADER > $TEMP_COHORT
   echo $LINE >> $TEMP_COHORT
 
-  SINGULARITY_CMD="singularity run -B $DATA_DIR:/home/user/data $SINGULARITY_IMG"
-
   # Compose the command line
-  cmd="${SINGULARITY_CMD} -d /home/user/data/pipline_design.dsn -c \ 
+  cmd="singularity run -B $DATA_DIR:/home/user/data $SINGULARITY_IMG -d /home/user/data/pipline_design.dsn -c \ 
   /home/user/data/tempcohort/${SLURM_ARRAY_TASK_ID}.csv \ 
   -o /home/user/data/output -r /home/user/data/ -i $TMPDIR"
 
@@ -273,4 +271,106 @@ How much RAM do you need? Short answer is, we don't know just yet. But this [hel
 	```
 * submit your job with: `$ sbatch --array=1-<this should be the number of files that needs to be processed> xcpengine.sh` 
 
+* run `$ squeue -u $(whoami)` to check if your job is running appropriately
+
+# How to run trimming on Peloton
+
+* Trimming process is to separate a 4-d image to a set of 3-d images along the time dimension. We will use [fslsplit](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) to do this.
+* Trimming in peloton using parallel processing might save time about half an hour or longer. 
+* Create a .sh file `touch trimming_parallel.sh` that looks something like what you see below. Be sure to update the paths and preamble.
+
+```
+#!/bin/bash
+# 
+#SBATCH -J trimming
+#SBATCH --time=120:00:00
+#SBATCH -n 1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=20G
+#SBATCH -p high2 # Queue names you can submit to
+# Outputs ----------------------------------
+#SBATCH -o /group/rwhuskeygrp/slurm_logs/trimming/%x-%A-%a.out
+#SBATCH --array=1-139
+# ------------------------------------------
+DATA_DIR="/group/rwhuskeygrp/bids_nii/derivatives/fmriprep-latest"
+
+# We will use metadata in the cohort.csv file that we used in the denoising processing using xcpengine
+FULL_COHORT="$DATA_DIR/fmriprep/cohort.csv"
+XCP_DATA_DIR="$DATA_DIR/output"
+
+SUB=$(awk "NR==$LINE_NUM" $FULL_COHORT | cut -d',' -f1)
+TASK=$(awk "NR==$LINE_NUM" $FULL_COHORT | cut -d',' -f2)
+
+FILE="${XCP_DATA_DIR}/${SUB}/${TASK}/${SUB}_${TASK}.nii.gz"
+OUT_DIR="/group/rwhuskeygrp/trimming/${SUB}/${TASK}"
+
+echo "FILE is $FILE"
+echo "mkdir -p ${OUT_DIR}"
+mkdir -p $OUT_DIR
+
+cmd="fslsplit ${FILE} ${OUT_DIR}/"
+
+# Setup done, run the command
+echo Running task ${SLURM_ARRAY_TASK_ID}
+echo Commandline: $cmd
+module load FSL
+eval $cmd
+exitcode=$?
+
+# Output results to a table
+echo " ${SLURM_ARRAY_TASK_ID}    $exitcode" \
+      >> ${SLURM_JOB_NAME}.${SLURM_ARRAY_JOB_ID}.tsv
+echo Finished tasks ${SLURM_ARRAY_TASK_ID} with exit code $exitcode
+exit $exitcode
+```
+* make a dir to save your log file `mkdir -p /group/rwhuskeygrp/slurm_logs/trimming/`
+* submit your job with: `$ sbatch trimming_parallel.sh` 
+* run `$ squeue -u $(whoami)` to check if your job is running appropriately
+
+# How to run merging on Peloton
+
+* Merging process is to merge a set of 3-d images to a 4-d image defined by TR. We will use [fslmerge](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) to do this.
+* Merging in peloton using parallel processing might save time as well.
+* Create a .sh file `touch merging_parallel.sh` that looks something like what you see below. Be sure to update the paths and preamble.
+```
+#!/bin/bash
+# 
+#SBATCH -J merging
+#SBATCH --time=120:00:00
+#SBATCH -n 1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=20G
+#SBATCH -p high2 # Queue names you can submit to
+# Outputs ----------------------------------
+#SBATCH -o /group/rwhuskeygrp/slurm_logs/merging/%x-%A-%a.out
+#SBATCH --array=1-139
+# ------------------------------------------
+DATA_DIR="/group/rwhuskeygrp/bids_nii/derivatives/fmriprep-latest"
+
+# We will use metadata stored in cohort.csv file that we created for denoising processing using xcpengine
+FULL_COHORT="$DATA_DIR/fmriprep/cohort.csv"
+
+SUB=$(awk "NR==$LINE_NUM" $FULL_COHORT | cut -d',' -f1)
+TASK=$(awk "NR==$LINE_NUM" $FULL_COHORT | cut -d',' -f2)
+
+TRIM_DIR="/group/rwhuskeygrp/trimming/${SUB}/${TASK}"
+OUT_DIR="/group/rwhuskeygrp/merging"
+mkdir -p ${OUT_DIR}
+cmd="fslmerge -tr ${OUT_DIR}/${SUB}_task-game_${TASK}_bold_space-MNI152NLin2009aAsym_preproc_merged.nii.gz ${TRIM_DIR}/{0010..0129}.nii.gz 2.0 "
+
+# Setup done, run the command
+echo Running task ${SLURM_ARRAY_TASK_ID}
+echo Commandline: $cmd
+module load FSL
+eval $cmd
+exitcode=$?
+
+# Output results to a table
+echo " ${SLURM_ARRAY_TASK_ID}    $exitcode" \
+      >> ${SLURM_JOB_NAME}.${SLURM_ARRAY_JOB_ID}.tsv
+echo Finished tasks ${SLURM_ARRAY_TASK_ID} with exit code $exitcode
+exit $exitcode
+```
+* make a dir to save your log file `mkdir -p /group/rwhuskeygrp/slurm_logs/merging/`
+* submit your job with: `$ sbatch merging_parallel.sh` 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
