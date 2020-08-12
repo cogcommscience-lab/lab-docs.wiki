@@ -374,3 +374,28 @@ exit $exitcode
 * make a dir to save your log file `mkdir -p /group/rwhuskeygrp/slurm_logs/merging/`
 * submit your job with: `$ sbatch merging_parallel.sh` 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
+
+# How to compute QCFC correlation using XcpEngine
+
+* Find network files in xcpengine output dir and then copy the file in a new dir `find <your xcpengine output dir> -name "*_power264_network.txt" | xargs -I % cp -p % <your target dir>/network/`
+
+* Find files describing quality control indices in xcpengine output dir and then copy the files in a new dir `find <your xcpengine output dir> -name "*_relMeanRMS.txt" | xargs -I % cp -p % <your target dir>/qc/`
+
+* Navigate to the fcqc dir `cd <your target dir>`
+
+* Define variables `run=$(ls network | cut -d '_' -f 2 | sort | uniq)`
+* Define variables `sub=$(ls network | cut -d '_' -f 1 | sort | uniq)`
+
+* Make a cohort file for XcpEngine processing `echo "id0,id1,motion,connectivity" > cohort.csv` 
+
+* Extract information from the quality control files and network files, and export the information to the cohort file
+`for i in $sub; do for j in $run; do echo "${i},${j},$(find -name "${i}_${j}_relMeanRMS.txt" -exec cat {} +),/data/network/${i}_${j}_power264_network.txt">>cohort.csv; done; done`
+
+* Make qcfc derivatives using XcpEngine utility [QCFC](https://xcpengine.readthedocs.io/utils/qcfc.html)
+`docker run --rm -it --entrypoint /xcpEngine/utils/qcfc.R -v <your target dir>:/data pennbbl/xcpengine:latest -c /data/cohort.csv -o /data/qcfc`
+
+* Copy the atlas files (power264MNI.nii.gz) of power et al. (2011).
+This could be found from [here](https://github.com/PennBBL/xcpEngine/tree/master/atlas/power264)
+
+* Final step: make plot and derivatives using XcpEngine utility [QCFC Dependence](https://xcpengine.readthedocs.io/utils/qcfcDistanceDependence.html)
+`docker run --rm -it -v <your target dir>:/data --entrypoint /xcpEngine/utils/qcfcDistanceDependence pennbbl/xcpengine:latest -a /data/power264MNI.nii.gz -q /data/qcfc.txt -o /data/fcdistance -d /data/distanceMatrix.txt -f /data/figureOutput.png -i /data/temp`
