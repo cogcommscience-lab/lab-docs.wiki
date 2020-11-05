@@ -399,3 +399,21 @@ This could be found from [here](https://github.com/PennBBL/xcpEngine/tree/master
 
 * Final step: make plot and derivatives using XcpEngine utility [QCFC Dependence](https://xcpengine.readthedocs.io/utils/qcfcDistanceDependence.html)
 `docker run --rm -it -v <your target dir>:/data --entrypoint /xcpEngine/utils/qcfcDistanceDependence pennbbl/xcpengine:latest -a /data/power264MNI.nii.gz -q /data/qcfc.txt -o /data/fcdistance -d /data/distanceMatrix.txt -f /data/figureOutput.png -i /data/temp`
+
+# How to deface your brain images using [PyDeface](https://github.com/poldracklab/pydeface)
+
+* Make sure your workstation has the dependencies
+
+| Package  | Tested version |
+| ------------- | ------------- |
+| FSL | 6.0.2 |
+| Python 3 | 3.7.3 |
+| NumPy | 1.17.1 |
+| NiBabel | 2.5.1 |
+| Nipype | 1.3.0-rc1 |
+
+* Create a tmux session if you are ssh at a remote workstation `tmux`
+
+* Navigate to your data dir `cd <your data dir>` and make a files_list variable using command `files_list=$(ls */*/*.nii.gz)`
+
+* For each file in your file_list, run the PyDeface function `for file in $file_list; do echo $file; pydeface $file; done`
