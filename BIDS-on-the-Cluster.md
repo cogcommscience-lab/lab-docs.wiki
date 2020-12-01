@@ -416,4 +416,4 @@ This could be found from [here](https://github.com/PennBBL/xcpEngine/tree/master
 
 * Navigate to your data dir `cd <your data dir>` and make a files_list variable using command `files_list=$(ls */*/*.nii.gz)`
 
-* For each file in your file_list, run the PyDeface function `for file in $file_list; do echo $file; pydeface $file; done`
+* For each file in your file_list, run the PyDeface function `for file in $files_list; do echo $file; pydeface $file; done`
