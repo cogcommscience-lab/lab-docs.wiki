@@ -277,3 +277,11 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 16. Connect to the VPN by enabling it Network Manager.
 
 17. You can now access lab servers or edit the department website (https://communicationedit.dss.ucdavis.edu/) from off campus.
+
+# OpenVPN for Linux
+
+1. Follow the instructions at this website: https://community.openvpn.net/openvpn/wiki/OpenVPN3Linux
+
+2. Download the OpenVPN DSS (UCSB) client: https://vpn.dss.ucdavis.edu/?src=connect
+
+3. Run the client from the CLI by following the instructions here: https://openvpn.net/vpn-server-resources/connecting-to-access-server-with-linux/
