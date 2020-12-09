@@ -417,3 +417,23 @@ This could be found from [here](https://github.com/PennBBL/xcpEngine/tree/master
 * Navigate to your data dir `cd <your data dir>` and make a files_list variable using command `files_list=$(ls */*/*.nii.gz)`
 
 * For each file in your file_list, run the PyDeface function `for file in $files_list; do echo $file; pydeface $file; done`
+
+# How to clean identifying information from BIDS json files
+
+* Navigate to your data dir `cd <your data dir>` and make a files_list variable using command `files_list=$(ls */*/*.json)`
+
+* Check your work `echo $files_list`
+
+* To delete `PerformedProcedureStepStartTime` run the following command: `for file in $files_list; do echo $file; jq 'del(recurse|.PerformedProcedureStepStartTime?)' $file > $file.edit; done`
+
+* Now, remove all the old json files that contained identifying information by running `for file in $files_list; do echo $file; rm $file; done`
+
+* Time to rename all the files so that they are not appended with .edit. Start with: `files_list=$(ls */*/*.edit)`
+
+* Then run `echo $files_list`
+
+* Then `for file in $files_list; do echo $file; mv -- "$file" "${file%.edit}"; done`
+
+* For more details on that last step, see https://www.howtogeek.com/423214/how-to-use-the-rename-command-on-linux/
+
+* Repeat for other information in the json files (e.g., AcquisitionTime, StudyTime, PerformedProcedureStepStartTime)
