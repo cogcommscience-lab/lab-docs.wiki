@@ -414,7 +414,9 @@ This could be found from [here](https://github.com/PennBBL/xcpEngine/tree/master
 
 * Create a tmux session if you are ssh at a remote workstation `tmux`
 
-* Navigate to your data dir `cd <your data dir>` and make a files_list variable using command `files_list=$(ls */*/*.nii.gz)`
+* Navigate to your data dir `cd <your data dir>` and make a files_list variable using command `files_list=$(ls */anat/*.nii.gz)`
+
+	* NB you only need to deface the high resolution scans (hence `anat` in the command above)
 
 * For each file in your file_list, run the PyDeface function `for file in $files_list; do echo $file; pydeface $file; done`
 
