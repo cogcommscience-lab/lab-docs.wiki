@@ -285,3 +285,8 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 2. Download the OpenVPN DSS (UCSB) client: https://vpn.dss.ucdavis.edu/?src=connect
 
 3. Run the client from the CLI by following the instructions here: https://openvpn.net/vpn-server-resources/connecting-to-access-server-with-linux/
+
+## Some helppful commands:
+
+* Start a session `openvpn3 session-start --config client.ovpn`
+* End a session `openvpn3 session-manage --disconnect --config $'client'.ovpn`
