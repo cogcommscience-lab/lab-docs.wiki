@@ -494,7 +494,7 @@ The flags are:
 `-r` recurse through directories
 `-h` make sizes more easily readable
 `-v` be verbose
-`-z` compress the transfer
+`-z` compress the transfer (NOTE: lots of overhead, can really slow a transfer, may only be useful on slower internet connections)
 `-l` transfers symlinks (this is a lowercase l)
 `-P` use partial+progress options (lets you easily watch progress and resume if the connection is interrupted)
 
