@@ -19,6 +19,7 @@
 
 ### Grad School and Job Market Advice
 * Barres, 2013: [How to pick a graduate advisor](https://www.sciencedirect.com/science/article/pii/S0896627313009070)
+* Alon, 2009: [How To Choose a Good Scientific Problem](https://doi.org/10.1016/j.molcel.2009.09.013)
 * Langin, 2019: [What matters in a Ph.D. adviser? Here’s what the research says](https://www.sciencemag.org/careers/2019/04/what-matters-phd-adviser-here-s-what-research-says)
 * Ruben, 2015: [How not to apply to grad school](https://www.sciencemag.org/careers/2015/04/how-not-apply-grad-school)
 * Kelsky, 2015: [The professor is in: The essential guide to turning your PhD into a job](https://www.amazon.com/dp/0553419420)
