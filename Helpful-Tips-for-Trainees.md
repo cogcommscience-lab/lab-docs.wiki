@@ -12,6 +12,13 @@
 * OSU Policies on Research Misconduct: [Office of Research Compliance: Research Misconduct](http://orc.osu.edu/regulations-policies/misconduct/)
 * Chivers, 2019: [Does psychology have a conflict-of-interest problem?](https://www.nature.com/articles/d41586-019-02041-5)
 
+## How to Complete CITI Training
+CITI training is required for all researchers who engage in human subjects research at UC Davis. The training explains our ethical obligations to conduct research that shows a commitment to: respect for persons, beneficence, and justice. CITI training is the first start to learning how to do this. To complete your CITI training, follow these steps:
+* Go to this website: https://research.ucdavis.edu/policiescompliance/irb-admin/outreach/citi/
+* Follow the Instructions for "Creating a CITI Account"
+* Complete the CITI Basic course for Social and Behavioral Researchers and staff
+* Then follow the instructions for linking your CITI training to IRBNet: https://research.ucdavis.edu/policiescompliance/irb-admin/researchers/irb-submissions/irbnet/
+
 ### How to Peer-Review
 * Stiller-Reeve, 2018: [How to write a thorough peer review](https://www.nature.com/articles/d41586-018-06991-0)
 * Puce, 2019: [On civility & criticism in science](https://neurowanderer.blog/2019/01/16/on-civility-criticism-in-science/)
