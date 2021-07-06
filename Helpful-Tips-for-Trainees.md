@@ -95,6 +95,7 @@ CITI training is required for all researchers who engage in human subjects resea
 * Fried & Robinaugh, 2019: [Improving psychological science by formalizing psychological theories: The value of computational modeling](https://osf.io/wk4f9/)
 * Markiewicz, 2019: [Contemporary Python Packaging](https://gist.github.com/effigies/c9f4194034ee218bab1668bfd7851cfc)
 * Bajada & Lipp, 2019: [OHBM ONDEMAND HOW-TO: DIFFUSION MRI](https://www.ohbmbrainmappingblog.com/blog/ohbm-ondemand-how-to-diffusion-mri)
+* Bartlett, 2021: [Introduction to Power Analysis](https://osf.io/zqphw/)
 
 ### Open Science Resources
 * Open Neuro Documentation: https://docs.openneuro.org/
