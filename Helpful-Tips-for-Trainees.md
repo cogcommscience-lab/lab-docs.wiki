@@ -56,7 +56,7 @@ CITI training is required for all researchers who engage in human subjects resea
 * Robb, 2018: [How to Get Fresh Perspective on a Project You’re Sick Of](https://www.thecut.com/2017/07/how-to-get-fresh-perspective-on-a-project-youre-sick-of.html)
 * Savage & Yeh, 2019: [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
 * Kallestinova, 2011: [How to Write Your First Research Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3178846/)
-* Lietzau: [Creating Outlines](http://writing2.richmond.edu/writing/wweb/outline.html)
+* Lietzau: [Creating Outlines](https://docs.google.com/document/d/1WwGABksX9r_drQNpNHtESDMh8jIwbE0O5c3vup0n6kk/edit?usp=sharing)
 
 ### Tips for Writing Grants
 * Lewis et al., 2019: [Help funders help you: Five tips for writing effective funding applications](https://www.sciencemag.org/careers/2019/09/help-funders-help-you-five-tips-writing-effective-funding-applications)
