@@ -16,7 +16,7 @@ you've finished your training, so it is important that you take care of this soo
 
 Creating an IRBNet account is very simple and should take approximately 5 minutes. Follow [these steps](https://research.ucdavis.edu/policiescompliance/irb-admin/researchers/irb-submissions/irbnet/) 
 
-1. Go to [www.irbnet.org](www.irbnet.org)
+1. Go to www.irbnet.org(www.irbnet.org)
 
 2. Click on "New User Registration"
 
