@@ -31,7 +31,7 @@
 * [[Contributing to the Lab Wiki]]: How you can add to the Wiki.
 
 ## IRB
-* [[IRB]]: How to complete IRB training at OSU.
+* [[IRB]]: How to complete IRB training at UC Davis.
 
 ## Remote Work
 * [[Remote-Work]]: How to access remote work services like Zoom.
