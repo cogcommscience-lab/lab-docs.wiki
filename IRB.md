@@ -16,7 +16,7 @@ you've finished your training, so it is important that you take care of this soo
 
 Creating an IRBNet account is very simple and should take approximately 5 minutes. Follow [these steps](https://research.ucdavis.edu/policiescompliance/irb-admin/researchers/irb-submissions/irbnet/) 
 
-1. Go to (www.irbnet.org)
+1. Go to www.irbnet.org
 
 2. Click on "New User Registration"
 
@@ -34,7 +34,7 @@ NOTE: If you lost or did not receive an activation email, please review our guid
 
 IRB training is handled by CITI. [This website](https://research.ucdavis.edu/policiescompliance/irb-admin/outreach/citi/) explains exactly what trainign is required. To complete your training, follow these steps:
 
-1. Go to [http://citiprogram.org/](http://citiprogram.org/)
+1. Go to http://citiprogram.org/
 
 2. At the top, right side of the screen locate and click "Register"
 
@@ -62,7 +62,7 @@ You must now complete the required training before linking those results to your
 
 UC Davis is utilizing the IRBNet enhancement that will link your CITI training credentials to your human subjects research protocols. In order to activate your CITI Integration please do the following:
 
-1. Enter your username and password at [www.irbnet.org](www.irbnet.org)
+1. Enter your username and password at www.irbnet.org
 
 2. Click the "User Profile" link in the top right corner of the screen
 
