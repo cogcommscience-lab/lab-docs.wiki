@@ -26,9 +26,9 @@ Creating an IRBNet account is very simple and should take approximately 5 minute
 
 5. Continue until you have completed registration
 
-6. When you receive an email from activation@irbnet.org, follow the link contained in the email to complete the account activation process*
+6. When you receive an email from activation@irbnet.org, follow the link contained in the email to complete the account activation process
 
-* If you lost or did not receive an activation email, please review our guidance document [Generating a New Activation Email](https://research.ucdavis.edu/wp-content/uploads/How-to-generate-a-new-activation-email.pdf)
+NOTE: If you lost or did not receive an activation email, please review our guidance document [Generating a New Activation Email](https://research.ucdavis.edu/wp-content/uploads/How-to-generate-a-new-activation-email.pdf)
 
 ### Required CITI Training
 
@@ -72,9 +72,9 @@ UC Davis is utilizing the IRBNet enhancement that will link your CITI training c
 
 5. To verify your ownership of the CITI account, you will receive a verification link from activation@irbnet.org at the institutional email address associated with your CITI affiliation
 
-6. Once you receive the email, click the verification link and you’re all set! Your coursework will be automatically pulled into IRBNet over the next 24-hours*
+6. Once you receive the email, click the verification link and you’re all set! Your coursework will be automatically pulled into IRBNet over the next 24-hours
 
-* If you do not receive an activation email, please review our guidance document [Updating your CITI Institutional Email](https://research.ucdavis.edu/wp-content/uploads/How-to-update-your-CITI-Institutional-email.pdf)
+NOTE: If you do not receive an activation email, please review our guidance document [Updating your CITI Institutional Email](https://research.ucdavis.edu/wp-content/uploads/How-to-update-your-CITI-Institutional-email.pdf)
 
 ### When You are Done
 
