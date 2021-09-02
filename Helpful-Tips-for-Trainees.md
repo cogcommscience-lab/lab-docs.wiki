@@ -19,13 +19,6 @@
 * OSU Policies on Research Misconduct: [Office of Research Compliance: Research Misconduct](http://orc.osu.edu/regulations-policies/misconduct/)
 * Chivers, 2019: [Does psychology have a conflict-of-interest problem?](https://www.nature.com/articles/d41586-019-02041-5)
 
-### How to Complete CITI Training
-CITI training is required for all researchers who engage in human subjects research at UC Davis. The training explains our ethical obligations to conduct research that shows a commitment to: respect for persons, beneficence, and justice. CITI training is the first start to learning how to do this. To complete your CITI training, follow these steps:
-* Go to this website: https://research.ucdavis.edu/policiescompliance/irb-admin/outreach/citi/
-* Follow the Instructions for "Creating a CITI Account"
-* Complete the CITI Basic course for Social and Behavioral Researchers and staff
-* Then follow the instructions for linking your CITI training to IRBNet: https://research.ucdavis.edu/policiescompliance/irb-admin/researchers/irb-submissions/irbnet/
-
 ### How to Peer-Review
 * Stiller-Reeve, 2018: [How to write a thorough peer review](https://www.nature.com/articles/d41586-018-06991-0)
 * Puce, 2019: [On civility & criticism in science](https://neurowanderer.blog/2019/01/16/on-civility-criticism-in-science/)
@@ -59,7 +52,8 @@ CITI training is required for all researchers who engage in human subjects resea
 * Robb, 2018: [How to Get Fresh Perspective on a Project You’re Sick Of](https://www.thecut.com/2017/07/how-to-get-fresh-perspective-on-a-project-youre-sick-of.html)
 * Savage & Yeh, 2019: [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
 * Kallestinova, 2011: [How to Write Your First Research Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3178846/)
-* Lietzau: [Creating Outlines](https://docs.google.com/document/d/1WwGABksX9r_drQNpNHtESDMh8jIwbE0O5c3vup0n6kk/edit?usp=sharing)
+* Lab: [Creating Outlines](https://docs.google.com/document/d/1WwGABksX9r_drQNpNHtESDMh8jIwbE0O5c3vup0n6kk/edit?usp=sharing)
+* Ecarnot et al, 2015: [Writing a scientific article: A step-by-step guide for beginners](https://doi.org/10.1016/j.eurger.2015.08.005)
 
 ### Tips for Writing Grants
 * Lewis et al., 2019: [Help funders help you: Five tips for writing effective funding applications](https://www.sciencemag.org/careers/2019/09/help-funders-help-you-five-tips-writing-effective-funding-applications)
