@@ -1,6 +1,6 @@
 # IRB at UC Davis
 
-Compliance with all UC Davis Human Subjects policies and procedures is critical. All lab members must complete the UC Davis IRB training. Failure to comply with these policies can 
+CITI training is required for all researchers who engage in human subjects research at UC Davis. The training explains our ethical obligations to conduct research that shows a commitment to: respect for persons, beneficence, and justice. CITI training is the first start to learning how to do this. Compliance with all UC Davis Human Subjects policies and procedures is critical. All lab members must complete the UC Davis IRB training. Failure to comply with these policies can 
 cause serious harm to our participants. Compliance failures might also result in our research privileges being revoked. Studies cannot begin without IRB approval, and 
 study protocols must strictly follow what was approved by IRB.
 
