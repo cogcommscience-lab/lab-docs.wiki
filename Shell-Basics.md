@@ -487,7 +487,7 @@ scom-corkin.
 	```$ rsync -rhvzlP username@scom-miller:home/username/subdirectory_i_want_copied/ .```
 
 	Note the final period. The above command transfers the CONTENTS OF THE `subdirectory_i_want_copied` directory on 
-scom-miller to whatever directory you are working in on scom-corkin (in this instance, `~`).
+scom-miller to whatever directory you are working in on scom-corkin (in this instance, `~`). If you want to transfer a directory itself, omit the "/" at the end of the path.
 
 The flags are:
 
