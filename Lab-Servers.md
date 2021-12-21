@@ -147,6 +147,7 @@ User/group permissions are handled via [Roles](https://roles.dss.ucdavis.edu/).
 NB: Only Richad has access to this
 
 	Fully Qualified Domain Name (FQDN): ls-190473-com-s.ou.ad3.ucdavis.edu
+	Domain (use this for Synology Drive): huskey-nas.dss.ucdavis.edu
 	IP Address: 169.237.107.18
 	
 	Username: AD3\rwhuskey
