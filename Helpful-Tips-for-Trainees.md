@@ -1,6 +1,7 @@
 ### UCD Opportunities
 * Envision UC Davis: [The program sponsors California senior undergraduates and recent bachelor's degree grads for an action-packed weekend on the Davis campus, allowing them to envision their future as a graduate student at UC Davis](https://grad.ucdavis.edu/envision-uc-davis)
 * McNair Scholars Program: [The McNair Scholars Program is designed to prepare undergraduate students for doctoral studies through involvement in research and other scholarly activities](https://mcnair.ucdavis.edu/)
+* ASPIRE Program: [The ASPIRE program offers a select group of UC Davis undergraduate students a unique opportunity to gain hands-on experience conducting research under the mentorship of world-renowned UC Davis faculty](https://mindbrain.ucdavis.edu/participate/aspire)
 
 ### Inclusion and Diversity
 * Freeman, 2018: [LGBTQ scientists are still left out](https://www.nature.com/articles/d41586-018-05587-y)
