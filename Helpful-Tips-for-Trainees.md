@@ -13,6 +13,7 @@
 * Subbaraman, 2020: [How #BlackInTheIvory put a spotlight on racism in academia](https://www.nature.com/articles/d41586-020-01741-7)
 * Gewin, 2020: [What Black scientists want from colleagues and their institutions](https://www.nature.com/articles/d41586-020-01883-8)
 * Gewin, 2021: [The hashtags that brought Black scientists together](https://www.nature.com/articles/d41586-021-02223-0)
+* Podcast: [The Science of Effective Mentoring in STEMM](https://www.nationalacademies.org/our-work/the-science-of-effective-mentoring-in-stemm)
 
 ### Research Ethics and Misconduct
 * Gunsalus & Robinson, 2018: [Nine pitfalls of research misconduct](https://www.nature.com/articles/d41586-018-05145-6)
