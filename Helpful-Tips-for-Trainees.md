@@ -112,6 +112,7 @@
 ### Starting As A New Assistant Prof
 * Lebo, 2016: [Managing Your Research Pipeline](https://doi.org/10.1017/S1049096516000160)
 * Nagpal, 2013: [The Awesomest 7-Year Postdoc or: How I Learned to Stop Worrying and Love the Tenure-Track Faculty Life](https://blogs.scientificamerican.com/guest-blog/the-awesomest-7-year-postdoc-or-how-i-learned-to-stop-worrying-and-love-the-tenure-track-faculty-life/)
+* Aguiar, 2022: [Rethinking Research Assessment for the Greater Good: Findings from the RPT Project](https://www.scholcommlab.ca/2022/05/04/findings-from-the-rpt-project/)
 
 
 Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo, on which this wiki was modeled.
