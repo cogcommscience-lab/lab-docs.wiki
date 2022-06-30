@@ -52,7 +52,7 @@ IRB training is handled by CITI. [This website](https://research.ucdavis.edu/pol
 
 9. Use the radio buttons to select the appropriate learner courses and click "Complete Registration."
 
-	* You will need to take the "CITI Basic course for Social and Behavioral Researchers and staff" course
+	* You will need to take the "Social & Behavioral Research - Basic/Refresher" course
 
 10. Click "Finalize Registration."
 
