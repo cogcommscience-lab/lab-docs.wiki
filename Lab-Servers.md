@@ -288,7 +288,7 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 
 1. Follow the instructions at this website: https://community.openvpn.net/openvpn/wiki/OpenVPN3Linux
 
-2. Download the OpenVPN DSS (UCD) client, requires Duo: https://vpn.ls.ucdavis.edu
+2. Download the OpenVPN DSS (UCD) client, requires Duo: https://vpn.ls.ucdavis.edu The client might be called a "user-locked profile". That is fine, just use whatever is appended with .ovpn in step 3
 
 3. Run the client from the CLI by following the instructions here: https://openvpn.net/vpn-server-resources/connecting-to-access-server-with-linux/
 
