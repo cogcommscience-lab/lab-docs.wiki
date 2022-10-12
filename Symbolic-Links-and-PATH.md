@@ -13,9 +13,9 @@ This fix will make it so that the latest version of Matlab opens.
 
 2. Update the symbolic link so that it points to the newest matlab
 
-	```$ sudo ln -fs /usr/local/MATLAB/R2018a/bin/matlab matlab
-	OR, depending on where LSIT installed it, Matlab might be in
-	 /usr/local/matlab/R2021B/bin/matlab```
+	```$ sudo ln -fs /usr/local/MATLAB/R2018a/bin/matlab matlab```
+OR, depending on where LSIT installed it, Matlab might be in
+	``` /usr/local/matlab/R2021B/bin/matlab```
 
 # Path
 
