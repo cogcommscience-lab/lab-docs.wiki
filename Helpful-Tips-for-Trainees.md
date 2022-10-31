@@ -26,6 +26,7 @@
 * Puce, 2019: [On civility & criticism in science](https://neurowanderer.blog/2019/01/16/on-civility-criticism-in-science/)
 * Wilcox, 2019: [Rude paper reviews are pervasive and sometimes harmful, study finds](https://www.sciencemag.org/news/2019/12/rude-paper-reviews-are-pervasive-and-sometimes-harmful-study-finds)
 * Salmi & Blease: [A step-by-step guide to peer review: a template for patients and novice reviewers](http://dx.doi.org/10.1136/bmjhci-2021-100392)
+* Haroz, 2022: [Reviewing Tip: The 10-Minute Data Check](http://steveharoz.com/blog/2022/reviewing-tip-the-10-minute-data-check/)
 
 ### Grad School and Job Market Advice
 * Barres, 2013: [How to pick a graduate advisor](https://www.sciencedirect.com/science/article/pii/S0896627313009070)
@@ -113,7 +114,7 @@
 * Lebo, 2016: [Managing Your Research Pipeline](https://doi.org/10.1017/S1049096516000160)
 * Nagpal, 2013: [The Awesomest 7-Year Postdoc or: How I Learned to Stop Worrying and Love the Tenure-Track Faculty Life](https://blogs.scientificamerican.com/guest-blog/the-awesomest-7-year-postdoc-or-how-i-learned-to-stop-worrying-and-love-the-tenure-track-faculty-life/)
 * Aguiar, 2022: [Rethinking Research Assessment for the Greater Good: Findings from the RPT Project](https://www.scholcommlab.ca/2022/05/04/findings-from-the-rpt-project/)
-
+* Pike et al., 2022: [10 Simple Rules for a Supportive Laboratory Environment](https://doi.org/10.1162/jocn_a_01928)
 
 Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo, on which this wiki was modeled.
 
