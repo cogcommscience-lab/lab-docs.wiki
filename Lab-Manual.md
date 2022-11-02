@@ -67,16 +67,14 @@ is that you get your work done.
 * Show Up: Don't miss your meetings. Don't miss class. Run your subjects.
 
 * Lab: Lock it! If you are the last one to leave, make sure all the lab doors are locked and the lights are off. Do not leave 
-the lab doors open if no one is inside. 
-
-* Interior lab doors should remain open at all times if you or others are working in the lab. 
+the lab doors open if no one is inside.
 
 * Keep it clean: This is a shared space for all of us. Lets keep it nice and tidy. There is a vacuum cleaner and wipes if you spill.
 
 * Put things where they belong: Did you check out some lab equipment? Borrow a book? Bring it back, and put it back where you 
 found it.
 
-* Dress code: We are a casual lab. But do dress nicely when working with participants.
+* Dress code: We are a casual lab. For non-fMRI studies, dress as you please. For fMRI studies, please come in fMRI-safe attire.
 
 * Be on time or early: Show up for your meetings or participant session on time or a little early. Don't keep people waiting. 
 It is rude.
@@ -210,6 +208,6 @@ a message on Slack!
 
 ## Lab Meetings
 
-We have weekly lab meetings that last ~2 hours. These are a chance for you to get group feedback on a project, workshop an 
-idea, practice a presentation, learn about a new analysis, etc. Lab members must attend each meeting, and undergraduates are 
+We have weekly lab meetings that last ~1 hours. These are a chance for you to get group feedback on a project (data/code), workshop an 
+idea, practice a presentation, learn about a new analysis, run a journal club, etc. Lab members must attend each meeting, and undergraduates are 
 encouraged to attend as much as possible.
