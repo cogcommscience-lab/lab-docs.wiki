@@ -90,6 +90,7 @@
 * Furnell, 2017: [Breaking the silence around mental health](https://www.sciencemag.org/careers/2018/09/breaking-silence-around-mental-health)
 * Services at OSU: [Office of Student Life: Student Advocacy Center](https://advocacy.osu.edu/)
 * Björnmalm, 2019: [In academia, hard work is expected—but taking a break is effort well spent, too](https://www.sciencemag.org/careers/2019/04/academia-hard-work-expected-taking-break-effort-well-spent-too)
+* UC Davis: [Aggie Mental Health](https://mentalhealth.ucdavis.edu/)
 
 ### fMRI Concerns
 * Bandettini, 2018: [Twenty-Six Controversies and Challenges in fMRI](http://www.thebrainblog.org/2018/12/23/twenty-six-controversies-and-challenges-in-fmri/)
