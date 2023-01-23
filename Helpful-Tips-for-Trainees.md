@@ -43,6 +43,8 @@
 * Niv: [PNI/PSY Graduate Program Application Tips](https://nivlab.princeton.edu/pnipsy-graduate-phd-program-application-tips)
 * Kim et al, 2021: [Networking 101 for Graduate Students: Building a Bigger Table](https://doi.org/10.1017/S1049096521001025)
 * Gupta & Waismel-Manor, 2006: [Network in Progress: A Conference Primer for Graduate Students](https://doi.org/10.1017/S1049096506060720)
+* Duke Emerging Leaders Institute: [Time Management Resources for Graduate Students and Postdocs](https://sites.duke.edu/timemanagementresources/)
+
 
 ### Lab Life
 * Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
