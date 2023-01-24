@@ -78,6 +78,7 @@
 * Gau: [Crash course on BIDS, Docker, and Git/GitHub](https://osf.io/9kre8/)
 * Chang: [Introduction to fMRI data analysis - includes notebooks](https://dartbrains.org/intro)
 * Healy: [The Plain Person’s Guide to Plain Text Social Science](https://plain-text.co/)
+* Harvard: [CS50: Introduction to Computer Science](https://pll.harvard.edu/course/cs50-introduction-computer-science)
 
 ### Tips for Data
 * Nowogrodzki, 2020: [Eleven tips for working with large data sets](https://www.nature.com/articles/d41586-020-00062-z)
