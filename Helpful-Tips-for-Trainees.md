@@ -110,6 +110,7 @@
 * Bajada & Lipp, 2019: [OHBM ONDEMAND HOW-TO: DIFFUSION MRI](https://www.ohbmbrainmappingblog.com/blog/ohbm-ondemand-how-to-diffusion-mri)
 * Bartlett, 2021: [Introduction to Power Analysis](https://osf.io/zqphw/)
 * Devlin, 2022: [Designing and Analysing fMRI Experiments](https://ucl.podia.com/designing-and-analysing-fmri-experiments)
+* Luck: [Virtual ERP Boot Camp: Introduction to ERPs](https://courses.erpinfo.org/courses/Intro-to-ERPs)
 
 ### Open Science Resources
 * Open Neuro Documentation: https://docs.openneuro.org/
