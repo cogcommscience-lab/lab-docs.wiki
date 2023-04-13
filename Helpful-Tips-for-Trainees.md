@@ -73,16 +73,12 @@
 * Colin Purrington: [Designing Conference Posters](https://colinpurrington.com/tips/poster-design/)
 
 ### Where to Print a Poster at UCD
-* First Choice: [ITHELP@METRO](https://ithelp.metro.ucdavis.edu/kb/poster-printing)
-    * 24 hour turnaround
-    * Prints on either 36 or 42 inch poster paper
-    * Costs $35
-* Second Choice: [LSIT Poster Printing](https://lsit.ucdavis.edu/services/poster-printing)
+* First Choice: [LSIT Poster Printing](https://lsit.ucdavis.edu/services/poster-printing)
     * 24 hour turnaround
     * Prints on 42 inch poster paper
     * Costs $33 
     * Poster paper is of low-quality
-* Last Resort: [Repo Graphics](https://reprographics.ucdavis.edu/large-format)
+* Second Choice: [Repo Graphics](https://reprographics.ucdavis.edu/large-format)
     * 5-day turnaround
     * Unknown paper size
     * Unknown cost (but probably high)
