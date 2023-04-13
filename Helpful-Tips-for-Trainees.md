@@ -45,7 +45,6 @@
 * Gupta & Waismel-Manor, 2006: [Network in Progress: A Conference Primer for Graduate Students](https://doi.org/10.1017/S1049096506060720)
 * Duke Emerging Leaders Institute: [Time Management Resources for Graduate Students and Postdocs](https://sites.duke.edu/timemanagementresources/)
 
-
 ### Lab Life
 * Norris et al., 2018: [Health tips for research groups](https://www.nature.com/articles/d41586-018-05146-5)
 * Fyshe, 2018: [How to start a research lab](http://science.sciencemag.org/content/361/6402/618)
@@ -72,6 +71,28 @@
 * Lewis, Gruber, Van Bavel, & Somerville, 2019: [Three tips for giving a great research talk](https://www.sciencemag.org/careers/2019/04/three-tips-giving-great-research-talk)
 * NYU: [How to Create a Research Poster](https://guides.nyu.edu/posters/poster-basics)
 * Colin Purrington: [Designing Conference Posters](https://colinpurrington.com/tips/poster-design/)
+
+### Where to Print a Poster at UCD
+* First Choice: [ITHELP@METRO](https://ithelp.metro.ucdavis.edu/kb/poster-printing)
+    * 24 hour turnaround
+    * Prints on either 36 or 42 inch poster paper
+    * Costs $35
+* Second Choice: [LSIT Poster Printing](https://lsit.ucdavis.edu/services/poster-printing)
+    * 24 hour turnaround
+    * Prints on 42 inch poster paper
+    * Costs $33 
+    * Poster paper is of low-quality
+* Last Resort: [Repo Graphics](https://reprographics.ucdavis.edu/large-format)
+    * 5-day turnaround
+    * Unknown paper size
+    * Unknown cost (but probably high)
+    * Unknown quality (but probably high)
+* URC: [Undergraduate Research Center](https://urc.ucdavis.edu/poster-printing)
+    * 5-day turnaround
+    * Prints on 36 inch poster paper
+    * Free!
+    * High quality
+NB: For all posters, you'll need a recharge account. Ask Richard.
 
 ### Tips for Programming
 * Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
