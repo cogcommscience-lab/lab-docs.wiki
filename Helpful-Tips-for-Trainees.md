@@ -92,6 +92,7 @@
     * Prints on 36 inch poster paper
     * Free!
     * High quality
+
 NB: For all posters, you'll need a recharge account. Ask Richard.
 
 ### Tips for Programming
