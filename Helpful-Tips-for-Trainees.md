@@ -129,6 +129,8 @@ NB: For all posters, you'll need a recharge account. Ask Richard.
 * Bartlett, 2021: [Introduction to Power Analysis](https://osf.io/zqphw/)
 * Devlin, 2022: [Designing and Analysing fMRI Experiments](https://ucl.podia.com/designing-and-analysing-fmri-experiments)
 * Luck: [Virtual ERP Boot Camp: Introduction to ERPs](https://courses.erpinfo.org/courses/Intro-to-ERPs)
+* Mumford: [fMRI End of Summer Cram Session](https://www.youtube.com/playlist?list=PLB2iAtgpI4YHkZcDGfuKuAlQLSHx7pqLo)
+* Saxe: [fMRI Bootcamp](https://www.youtube.com/watch?v=yA65FuSpOMs&list=PLyGKBDfnk-iDVpUGSR_GlDmQrZOS0Lk6k)
 
 ### Open Science Resources
 * Open Neuro Documentation: https://docs.openneuro.org/
