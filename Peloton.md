@@ -1,6 +1,6 @@
 # Working with Peloton
 
-Our lab uses the [Peloton2 cluster](https://mps-cluster.ucdavis.edu/) for jobs with big computational demands. We have two nodes on Peloton (head node scom-marr). Each node has 48 cores/96 threads and 256GB of RAM. This node is dedicated for lab use and we have first priority when submitting jobs to this node.
+Our lab uses the [Peloton2 cluster](https://hpc.ucdavis.edu/) for jobs with big computational demands. We have two nodes on Peloton (head node scom-marr). Each node has 48 cores/96 threads and 256GB of RAM. This node is dedicated for lab use and we have first priority when submitting jobs to this node.
 
 There are [other nodes on Peloton](http://stats.cse.ucdavis.edu/ganglia/?c=peloton&m=load_one&r=hour&s=descending&hc=4&mc=2), and we can access them if there is a need (we might have to wait for other people's jobs to finish), see [here](https://mps-cluster.ucdavis.edu/operations) for more information on job queue priority.
 
@@ -8,19 +8,30 @@ Peloton is a High-Performance Computing (HPC) environment at UC Davis. This guid
 
 But, before you begin, you will need to make an account on Peloton. To do that, follow these steps:
 
-1. In a browser, navigate to the [Account Request Form](https://wiki.cse.ucdavis.edu/cgi-bin/mps.pl) and fill in the required information. Select Letters and Sciences as your sponsor.
+1. In a browser, navigate to the [Account Request Form](https://hippo.ucdavis.edu/Peloton/create) and fill in the required information. Select Letters and Sciences as your sponsor.
 
-2. You will need to generate an SSH key (if you haven't done this already). Click [here](https://wiki.cse.ucdavis.edu/cgi-bin/index2.pl) to learn how to generate a SSH key pair.
+2. You will need to generate an SSH key (if you haven't done this already). Click [here](https://hpc.ucdavis.edu/faq#ssh-key) to learn how to generate a SSH key pair.
 
-3. SUPER IMPORTANT: Upload your PUBLIC key (and NOT your private key). Running ```ssh-keygen``` (discussed in step 2)  will generate two files the private key (usually named identity or id_rsa or id_dsa) in your your home in the .ssh directory (this is a hidden directory, you may need to enable "show hidden directories" to find it). The file with the .pub extension is your public key and the one without an extension is your private key.
+3. SUPER IMPORTANT: Upload your PUBLIC key (and NOT your private key). Running ```ssh-keygen``` (discussed in "How to generate a key pair on your machine" FAQ heading) will generate two files the private key (usually named identity or id_rsa or id_dsa) in your your home in the .ssh directory (this is a hidden directory, you may need to enable "show hidden directories" to find it). The file with the .pub extension is your public key and the one without an extension is your private key.
 
 4. Save the confirmation page.
 
 ## Server Details:
 
 ```
+username@peloton.hpc.ucdavis.edu			marr (Peloton head node)
+```
+
+### OLD and depreciated DNS
+```
 username@peloton.cse.ucdavis.edu			marr (Peloton head node)
 ```
+
+If you are a legacy user who previously used the now depreciated DNS and get this error "Warning: Remote Host Identification Has Changed" Follow these steps to remove your old host key:
+
+1. Linux: `ssh-keygen -R peloton.cse.ucdavis.edu`
+
+2. Windows OpenSSH - Edit (or remove) the known_hosts file in the Windows Explorer application at: %USERPROFILE%/.ssh/known_hosts
 
 ## Lab Directory on Peloton
 
@@ -48,6 +59,8 @@ Peloton only supports one SSH Key. If you want to ssh into Peloton from multiple
 
 3. Change the permissions
 
+	`$ chmod 700 ~/.ssh`
+
 	`$ chmod 600 ~/.ssh/id_rsa`
 
 4. Add the private key to the list maintained by ssh-agent:
@@ -55,6 +68,8 @@ Peloton only supports one SSH Key. If you want to ssh into Peloton from multiple
 	`$ ssh-add`
 
 5. That should do the trick!
+
+Having trouble? Read the [How to move and copy SSH keys FAQ](https://hpc.ucdavis.edu/faq#ssh-key)
 
 ## How to Submit a Job to the High2 Partition
 
@@ -64,6 +79,7 @@ Peloton only supports one SSH Key. If you want to ssh into Peloton from multiple
 
 1. [How to use SLURM](https://wiki.cse.ucdavis.edu/support:hpc:software:slurm)
 2. [Intro to HPC](http://kona.cse.ucdavis.edu/intro-to-hpc/intro-to-hpc.slide#1)
+3. [HPC FAQ](https://hpc.ucdavis.edu/faq)
 
 
 <!---## Some Important Notes about Working on Peloton (this is out of date and is for OSU Unity)
