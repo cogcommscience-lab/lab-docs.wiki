@@ -16,6 +16,12 @@ But, before you begin, you will need to make an account on Peloton. To do that, 
 
 4. Save the confirmation page.
 
+
+## Who to contact
+
+If you are having trouble, email hpc-help@ucdavis.edu. There is an #hpc channel on the UC Davis Slack. This is a great channel and you should be on it.
+
+
 ## Server Details:
 
 ```
