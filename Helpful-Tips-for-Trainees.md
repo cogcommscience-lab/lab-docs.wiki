@@ -61,6 +61,7 @@
 * Kallestinova, 2011: [How to Write Your First Research Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3178846/)
 * Lab: [Creating Outlines](https://docs.google.com/document/d/1WwGABksX9r_drQNpNHtESDMh8jIwbE0O5c3vup0n6kk/edit?usp=sharing)
 * Ecarnot et al, 2015: [Writing a scientific article: A step-by-step guide for beginners](https://doi.org/10.1016/j.eurger.2015.08.005)
+* Wagenmakers, 2009: [Teaching Graduate Students How to Write Clearly](https://www.psychologicalscience.org/observer/teaching-graduate-students-how-to-write-clearly)
 
 ### Tips for Writing Grants
 * Lewis et al., 2019: [Help funders help you: Five tips for writing effective funding applications](https://www.sciencemag.org/careers/2019/09/help-funders-help-you-five-tips-writing-effective-funding-applications)
