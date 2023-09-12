@@ -296,3 +296,9 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 
 * Start a session `openvpn3 session-start --config client.ovpn`
 * End a session `openvpn3 session-manage --disconnect --config $'client'.ovpn`
+
+## UC Davis Listserves:
+
+1. cmnsenatefaculty@ucdavis.edu: This email list is used for reaching out to Senate faculty members.  This is the primary list that we use for personnel matters as well as announcements that only pertain to senate faculty.
+2. cmnacademics@ucdavis.edu: This email list has all departmental faculty personnel (senate faculty, continuing and pre-six lecturers), and is used to announce events open to the general department personnel and for broad announcements, such as building facilities issues or general campus updates. Temporary affiliates such as post-docs and visiting scholars will also be added to this list.
+3. cmngrads@ucdavis.edu: This is the email list that we use to send messages to our graduate students.  Senate faculty members are also subscribed to this list and they will also receive emails sent to this list. Graduate students, if you want to send a message to all in the department, please send it to Stephanie for distribution.
