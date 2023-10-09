@@ -181,7 +181,7 @@ You need a different VPN to connect to lab servers or to make edits to the depar
 
 1. Connect to the VPN
 
-2. Access the lab  servers (see above) or edit the department website (communication.ucdavis.edu/login) from off campus.
+2. Access the lab  servers (see above) or edit the department website [](communication.ucdavis.edu/login) from off campus.
 
 # OpenVPN for Linux
 
