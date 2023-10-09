@@ -28,10 +28,11 @@ If you are having trouble, email hpc-help@ucdavis.edu. There is an #hpc channel 
 username@peloton.hpc.ucdavis.edu			marr (Peloton head node)
 ```
 
-### OLD and depreciated DNS
+<!--### OLD and depreciated DNS
 ```
 username@peloton.cse.ucdavis.edu			marr (Peloton head node)
 ```
+-->
 
 If you are a legacy user who previously used the now depreciated DNS and get this error "Warning: Remote Host Identification Has Changed" Follow these steps to remove your old host key:
 
@@ -39,11 +40,15 @@ If you are a legacy user who previously used the now depreciated DNS and get thi
 
 2. Windows OpenSSH - Edit (or remove) the known_hosts file in the Windows Explorer application at: %USERPROFILE%/.ssh/known_hosts
 
-## Lab Directory on Peloton
+## Lab Group and Directory on Peloton
+
+Our lab's account name is rwhuskeygrp.
 
 When you connect to Peloton, you'll land in your home directory. Data for our lab live in `/group/rwhuskeygrp`. To access simply:
 
 	$ cd /group/rwhuskeygrp
+
+You may need to specify our account name with the `-A [ACCOUNT]` name flag for `sbatch` and `srun`, or by modifying the corresponding line in your job submission scripts. 
 
 ## Rsync data to/from Peloton:
 

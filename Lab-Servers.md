@@ -159,7 +159,6 @@ NB: Only Richad has access to this
 	Password: Kerberos Password
 
 # Connect to UCD Library from off Campus
-
 You will need a VPN to access the UCD Library from an off campus location:
 
 )1. Install and connect using a [VPN](https://www.library.ucdavis.edu/service/connect-from-off-campus/#desktops-notebooks-1)
@@ -178,111 +177,11 @@ You can run the VPN from a terminal, but this is not mandatory:
 
 # Connect to lab servers and make edits to https://communication.ucdavis.edu
 
-You need a different VPN to connect to lab servers or to make edits to the department website. If you have a PC or Mac, this is easy. If Linux, a bit more involved. First thing you will need to do is navigate to the [DSS VPN](https://it.dss.ucdavis.edu/services/dss-vpn) website. Then, follow these steps:
+You need a different VPN to connect to lab servers or to make edits to the department website. If you have a PC or Mac, this is easy. If Linux, a bit more involved (see OpenVPN for Linux section below). If you do not already have the VPN installed, navigate to the [LS VPN](https://it.dss.ucdavis.edu/services/dss-vpn) website. Then, follow these steps:
 
-1. If PC or Mac, follow the steps on the webiste. IFF Linux, follow the steps below:
+1. Connect to the VPN
 
-2. In a web browser, go to https://vpn.dss.ucdavis.edu.
-
-3. Enter in your KeberosID and KerberosPassphrase.
-
-4. In the dropdown, select "Login" then press "Go".
-
-5. Download your profile under connection profiles (user-locked profile). Save it to a known location.
-
-6. On your computer, open System Settings, then open Network settings.
-
-7. Click on the “Plus” icon in the lower-left corner. A prompt should appear.
-
-8. In the interface dropdown, select VPN, then click “Create”. A new prompt should appear.
-
-9. For the VPN type, check if “OpenVPN” is an option. If it is not an option (most likely), then follow these instructions:
-
-	1. Close the Network settings windows.
-
-	2. Open a terminal window.
-
-	3. Enter:
-
-	`$ sudo apt-get install openvpn network-manager-openvpn network-manager-openvpn-gnome`
-
-	`$ sudo service network-manager restart`
-
-	4. Refer to: https://help.ubuntu.com/community/NetworkManager if you need more help.
-
-10. Now you need to create individuals files from the client.ovpn file you download:
-
-	1. Make a directory called openvpn in your home directory
-
-	2. Copy the client.ovpn file you downloaded into the openvpn you created.
-
-	3. Optional: Keep an original copy of the file – call it client.ovpn.orig
-
-	4. Open the client.ovpn file in a text editor.
-
-	5. Create a file called ca.crt – copy the text between `<ca>` and `</ca>` from client.ovpn into this file.
-
-	6. Create a file called client.crt – copy the text between `<cert>` and `</cert>` from client.ovpn into this file.
-
-	7. Create a file called client.key – copy the text between `<key>` and `</key>` from client.ovpn into this file.
-
-	8. Create a file called ta.key – copy the text between `<tls-auth>` and `</tls-auth>` from client.ovpn into this file.
-
-	9. At this point, you should have at least 5 files in your openvpn directory: client.ovpn, ca.crt, client.crt, client.key, ta.key.
-
-11. Now you need to modify the client.ovpn file:
-
-	1. Open client.vpn with a text editor.
-
-	2. Just before the ## —–BEGIN RSA SIGNATURE—– line add the lines:
-
-	```
-	ca ca.crt
-	
-	cert client.crt
-	
-	key client.key
-	
-	tls-auth ta.key
-	```
-
-	3. Save the file and exit the editor.
-
-12. Restart your system.
-
-13. Navigate to the Network Manager and create the VPN interface. For the VPN connection type, select: Import a saved VPN configuration. Click “Create”. Navigate to the openvpn directory that you created, select the “client.ovpn” file and click “Open”. This should import most settings into the next screen. 
-
-14. In the Editing Connection window, most settings should have auto-populated.
-
-	1. Connection name: change from client to DSS IT VPN
-
-	2. Gateway must be imported already
-
-	3. Type is: Password with Certificates ( TLS ) – this was also set for me
-
-	4. Provide the username and password for VPN
-
-		1. Username: YourKerberosID
-
-		2. Password: YourKerberosPassphrase
-
-	5. User certificate will be client.crt
-
-	6. CA certificate will be ca.crt
-
-	7. Private Key will be client.key
-
-	8. Click on Advanced -> TLS Authentication Tab
-
-	9. Key file will be ta.key
-
-	10. Key Direction must be 1
-
-15. Click save on all windows and close all windows.
-
-16. Connect to the VPN by enabling it Network Manager.
-
-17. You can now access lab servers or edit the department website (https://communicationedit.dss.ucdavis.edu/) from off campus.
+2. Access the lab  servers (see above) or edit the department website (communication.ucdavis.edu/login) from off campus.
 
 # OpenVPN for Linux
 
