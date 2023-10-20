@@ -1,5 +1,4 @@
 # Mentor/Mentee Expectations
-
 This document was inspired by a mentoring workshop that Richard attended facilitated by [Professor Stephanie Robert from the University of 
 Wisconsin-Madison](https://pophealth.wisc.edu/stephanie-robert). In draws heavily on the materials shared in that workshop, lightly adapting them for use 
 in the Cognitive Communication Science Lab.
@@ -69,7 +68,7 @@ international meetings. This is part of you taking control of your professional 
 balance are important to sustaining a professional career over the long term.
 
 *I expect that you will talk with me about career planning.* You may wish to continue in academia. Or you may wish to take a job outside of academia. I 
-support both options, and have professional experience in both academic in corporate settings. Honest conversations about your career goals will help us 
+support both options, and have professional experience in both academic and in corporate settings. Honest conversations about your career goals will help us 
 develop the right course of action for your career. 
 
 *I expect you to contribute to the lab.* This means working from the lab regularly, contributing to the lab wiki, contributing to the lab culture, and 
