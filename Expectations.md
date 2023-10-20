@@ -6,7 +6,7 @@ in the Cognitive Communication Science Lab.
 
 ## Preamble
 
-The relationship between a trainee (MA/PhD student, postdoc, undergraduate student) and her/his advisor/mentor is a special one. Trainees rely on their 
+The relationship between a trainee (MA/PhD student, postdoc, undergraduate student) and their advisor/mentor is a special one. Trainees rely on their 
 mentors for stewardship and support to develop as independent scholars. Mentors often experience the relationships with their mentees as very rewarding - 
 helping individuals reach their goals, seeding the field with strong scholars, and reaping benefits from the intellectual exchange. Because of the 
 importance of these relationships, clarity of expectations and communication can help develop and maintain a strong mentor/mentee relationship. Towards 
@@ -14,8 +14,7 @@ this end, this document aims to make clear some of the expectations that I have 
 
 ## My Commitment to You
 
-Sometimes I'm wrong. I know know this. Sometimes I'm wrong about a method, about an analysis, about a result, or about how something is interpreted. I also get things wrong when it comes to supporting trainees, and being an advocate and ally for trainees, especially international trainees, trainees of color, and trainees from underrepresented groups. Just as I strive to be a better scientist, I strive to be a better advocate and ally. I am constantly taking concrete steps towards improvement on both fronts. 
-
+Sometimes I'm wrong. I know this. Sometimes I'm wrong about a method, about an analysis, about a result, or about how something is interpreted. I also get things wrong when it comes to supporting trainees, and being an advocate and ally for trainees, especially international trainees, trainees of color, and trainees from underrepresented groups. Just as I strive to be a better scientist, I strive to be a better advocate and ally. I am constantly taking concrete steps towards improvement on both fronts. 
 I commit to having an open mind, to listening, and to taking action. When I make a mistake, I commit to change, and I commit to not making that mistake again. Please tell me if I am wrong. I am committed to scientific rigor in the lab. I am also committed to making the lab a safe, inclusive, diverse, anti-racist and anti-hate space. If I fail in these endeavors, please tell me so that I can apologize and correct my actions. I also recognize that there is a structural power imbalance between mentor and mentee. If you do not feel comfortable telling me, please tell someone in a position of authority so that they can take action. The Graduate Studies Chair and Department Chair are good places to start.
 
 I commit these things to you.
@@ -42,7 +41,7 @@ solve how to get the work done, determine realistic timelines, etc. You can deci
 constraints to help you minimize the impact on your professional development and timely progress.
 
 *I expect you to let me know when you need to meet with me.* In addition to weekly lab meetings, you are encouraged to meet with me as needed. At 
-different points in the program, we may have more or less frequent contact. If there is something that you need to talk about sooner than our next meting, 
+different points in the program, we may have more or less frequent contact. If there is something that you need to talk about sooner than our next meeting, 
 you should contact me and set up a time.
 
 *I expect that you will be open to receiving constructive criticism of your work* - or that you will commit to improve on your ability to learn from 
