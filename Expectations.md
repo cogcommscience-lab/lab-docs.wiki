@@ -28,7 +28,7 @@ includes being frank with each other about our own strengths and weaknesses and 
 also to determine how to best get your educational and professional needs met and to advocate for yourself.
 
 *I expect that you will read the [Lab Manual](https://github.com/cogcommscience-lab/lab-docs/wiki/Lab-Manual) and relevant guidelines from the Department such 
-as the [Department of Communication Graduate Student Handbook](https://communication.ucdavis.edu/graduate/handbook-and-guidance/grad-handbooks)*, and update yourself on that 
+as the [Department of Communication Graduate Student Handbook](https://communication.ucdavis.edu/handbooks-and-guidance)*, and update yourself on that 
 information at each stage of your program. I can help you *interpret* the guidelines, but I expect that you take the initiative to review program 
 guidelines first before asking for my guidance.
 
