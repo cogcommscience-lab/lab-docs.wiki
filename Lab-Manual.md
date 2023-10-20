@@ -5,11 +5,11 @@ glad to have you in the lab and look forward to the awesome things you will do. 
 develop multiple skills (e.g., research,programming, data analysis, writing) as you learn about communication, neuroscience, and computational social science. We work 
 hard in the lab, and take our research seriously. But we also like to have fun, and hope that you do to!
 
-This lab manual was originally inspired by a mentoring workshop that Richard attended facilitated by [Professor Stephanie 
+This lab manual was originally inspired by a mentoring workshop that I attended facilitated by [Professor Stephanie 
 Robert from the University of Wisconsin-Madison](https://pophealth.wisc.edu/stephanie-robert). It borrows heavily from ideas 
 presented in that workshop, but also from the [Aly Lab Manual](https://github.com/alylab/labmanual) and from Emily Falk's [Communication Neuroscience Lab](https://cn.asc.upenn.edu/). In fact, some key 
 sections are lightly edited from the Aly Lab manual. Like our lab, this document is a work in progress and will evolve over 
-time. Want to add something, or see an idea better articulated? Then talk with Richard.
+time. Want to add something, or see an idea better articulated? Then talk with me.
 
 # Expectations and Responsibilities
 
@@ -41,11 +41,11 @@ calculations to make sure things are working the way they are supposed to. Don't
 integrity are of the highest importance.
 
 * Be Honest: Do not plagiarize. Do not fabricate data. Do not fudge results. Do not engage in questionable research practices. 
-Don't p-hack. Don't know what these things are or why they matter? Talk with Richard and read the [[Helpful Tips for Trainees]] on the lab wiki. Academic misconduct is **not** tolerated and is grounds 
+Don't p-hack. Don't know what these things are or why they matter? Talk with me and read the [[Helpful Tips for Trainees]] on the lab wiki. Academic misconduct is **not** tolerated and is grounds 
 for expulsion from the lab. Instances of academic misconduct will be reported to UCD.
 
 * Find A Balance: Science is hard (see a theme here?). And sometimes science is isolating. If you are struggling, talk with 
-Richard. If you are uncomfortable talking with Richard, seek [resources on 
+me. If you are uncomfortable talking with me, seek [resources on 
 campus](https://shcs.ucdavis.edu/counseling-services) or talk with another faculty member. Don't 
 say silent. If there is an issue, bring it up.
 
@@ -53,7 +53,7 @@ say silent. If there is an issue, bring it up.
 and Google Scholar.
 
 * Have a Life: Work-life balance is critical. This balance looks a little different for everyone. But have a life outside of 
-the lab. Don't abandon your hobbies. If you are feeling overwhelmed, talk with Richard about ways to manage your load.
+the lab. Don't abandon your hobbies. If you are feeling overwhelmed, talk with me about ways to manage your load.
 
 ### Small Picture
 
@@ -83,7 +83,7 @@ It is rude.
 
 The lab follows all [UCD codes of conduct](https://ossja.ucdavis.edu/code-academic-conduct) and members in the lab are expected to abide by 
 these rules. Discrimination and harassment are not tolerated. Period. If you are being harassed or discriminated against, or 
-notice this happening to someone else, tell Richard or another faculty member right away.
+notice this happening to someone else, tell me or another faculty member right away.
 
 In general, lab members are expected to behave in a professional manner and treat each other with the highest-levels of respect. This is not limited to, but includes:
 
@@ -123,7 +123,7 @@ accurate, that all deserving authors have been credited, that all authors have g
 handles responses to inquiries after the manuscript is published."
 
 We do our best to specify authorship order at the onset of a project. This is a discussion that should happen openly and 
-honestly. Typically, for grant-funded research, Richard will take first-author on the first publication resulting from the 
+honestly. Typically, for grant-funded research, I will take first-author on the first publication resulting from the 
 grant. For non-grant funded research, or for the second paper from the project, a student who spearheads the project can 
 expect first-author. Authorship order may change depending on contribution and effort.
 
@@ -134,7 +134,7 @@ members must complete [UCD's IRB training](https://research.ucdavis.edu/policies
 policies can cause serious harm to our participants. Compliance failures might also result in our research privileges being 
 revoked. Studies cannot begin without IRB approval, and study protocols must strictly follow what was approved by IRB.
 
-If a participant becomes sick, uncomfortable, or there is some other issue during a research session, notify Richard right 
+If a participant becomes sick, uncomfortable, or there is some other issue during a research session, notify me right 
 away. We may have to report this.
 
 Finally, write your IRB protocols such that deidentified data are available for sharing in public repos. This contributes to 
@@ -150,7 +150,7 @@ lab. If you figure out how to do something cool, or have some tips for pulling s
 ## Lab Communication
 
 Lab communication will primarily happen via email (members@cogcommscience.com) and Slack (https://cogcommscience.slack.com). Email 
-Richard to get added to the lab email list and Slack.
+me to get added to the lab email list and Slack.
 
 For Slack, please try to keep each channel focused and on-topic. For messages to just one person, use direct messages. Slack 
 will be a major form of communication for our lab. So please install it on your phone and computer. You are not expected to 
@@ -163,7 +163,7 @@ server [here](https://github.com/cogcommscience-lab/lab-docs/wiki/Lab-Servers).
 
 ## GitHub
 
-The lab’s GitHub (https://github.com/cogcommscience-lab) should be used to share code. Talk with Richard about when code is 
+The lab’s GitHub (https://github.com/cogcommscience-lab) should be used to share code. Talk with me about when code is 
 ready to be added to the Lab GitHub. For details on how to use the lab GitHub, see the wiki for [core 
 principles](https://github.com/cogcommscience-lab/lab-docs/wiki/Styleguide) and [general 
 guidelines](https://github.com/cogcommscience-lab/lab-docs/wiki/Git).
@@ -171,13 +171,13 @@ guidelines](https://github.com/cogcommscience-lab/lab-docs/wiki/Git).
 ## Open Science Framework (OSF)
 
 We are creating OSF pages for projects. This is where data, stimuli, and everything else necessary to reproduce a project 
-belongs. Talk with Richard before posting data to OSF.
+belongs. Talk with me before posting data to OSF.
 
 ## Calendar
 
 We have a [Google 
 Calendar](https://calendar.google.com/calendar/embed?src=umn.edu_ttu48k449hpai0ai67025jfbc0%40group.calendar.google.com&ctz=America%2FLos_Angeles) 
-for the lab. Email Richard for access. This calendar should include:
+for the lab. Email me for access. This calendar should include:
 
 * Scheduled fMRI participants
 * Scheduled behavioral data collection sessions
