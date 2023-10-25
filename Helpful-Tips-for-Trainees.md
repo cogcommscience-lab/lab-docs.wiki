@@ -72,6 +72,7 @@
 * Lewis, Gruber, Van Bavel, & Somerville, 2019: [Three tips for giving a great research talk](https://www.sciencemag.org/careers/2019/04/three-tips-giving-great-research-talk)
 * NYU: [How to Create a Research Poster](https://guides.nyu.edu/posters/poster-basics)
 * Colin Purrington: [Designing Conference Posters](https://colinpurrington.com/tips/poster-design/)
+* Bloom: [How to give a better-than-average talk](https://smallpotatoes.paulbloom.net/p/how-to-give-a-better-than-average)
 
 ### Where to Print a Poster at UCD
 * First Choice: [LSIT Poster Printing](https://lsit.ucdavis.edu/services/poster-printing)
