@@ -147,6 +147,24 @@ Password: Kerberos Password
 
 User/group permissions are handled via [Roles](https://roles.dss.ucdavis.edu/).
 
+Login rights (lab workstations: LS-190346 / 169.237.107.49 / Miller; LS-190345 / 169.237.107.47 / Corkin)
+OU\DSS-US-COM-HUSKEY-USERS > In Roles Management, "Huskey Lab" application > "Users"
+OU\DSS-US-COM-HUSKEY-ADMINS > In Roles Management, "Huskey Lab" application > "Admins"
+OU\LS-US-COM-HUSKEY-FACULTY > In Roles Management, "Huskey Lab" application > "Faculty"
+OU\LS-US-COM-HUSKEY-GRAD-STUDENT-ADMINS > In Roles Management, "Huskey Lab" application > "Grad Student Admins"
+OU\DSS-US-COM-Huskey-Grad > In Roles Management, "Huskey Lab" application > "Grad Students"
+OU\LS-US-COM-HUSKEY-RAs > In Roles Management, "Huskey Lab" application > "RAs"
+
+Sudo rights (lab workstations: LS-190346 / 169.237.107.49 / Miller; LS-190345 / 169.237.107.47 / Corkin)
+OU\DSS-US-COM-HUSKEY-ADMINS > In Roles Management, "Huskey Lab" application > "Admins"
+OU\LS-US-COM-HUSKEY-GRAD-STUDENT-ADMINS > In Roles Management, "Huskey Lab" application > "Grad Student Admins"
+
+Login rights (Richard's workstation: LS-190347 / 169.237.107.48 / Dennett)
+OU\DSS-US-COM-HUSKEY-ADMINS > In Roles Management, "Huskey Lab" application > "Admins"
+
+Sudo rights (Richard's workstation: LS-190347 / 169.237.107.48 / Dennett)
+OU\DSS-US-COM-HUSKEY-ADMINS > In Roles Management, "Huskey Lab" application > "Admins"
+
 # For [Synology Drive](https://www.synology.com/en-global/knowledgebase/DSM/help/SynologyDriveClient/synologydriveclient) Backups
 
 NB: Only Richad has access to this
