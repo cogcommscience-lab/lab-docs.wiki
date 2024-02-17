@@ -135,6 +135,7 @@ NB: For all posters, you'll need a recharge account. Ask Richard.
 * Saxe: [fMRI Bootcamp](https://www.youtube.com/watch?v=yA65FuSpOMs&list=PLyGKBDfnk-iDVpUGSR_GlDmQrZOS0Lk6k)
 * Lindquist & Wager: [Principles of fMRI](https://www.youtube.com/playlist?list=PLfXA4opIOVrGHncHRxI3Qa5GeCSudwmxM)
 * Shaw & Flake: [MLM and SEM](https://www.ncme.org/itemsportal/digital-modules/dm34)
+* Mueller: [Distance, Similarity, and Multidimensional Scaling, Self-Organizing Maps](https://pages.mtu.edu/~shanem/psy5220/daily/Day16/MDS.html)
 
 ### Open Science Resources
 * Open Neuro Documentation: https://docs.openneuro.org/
