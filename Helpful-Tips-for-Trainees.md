@@ -134,6 +134,7 @@ NB: For all posters, you'll need a recharge account. Ask Richard.
 * Mumford: [fMRI End of Summer Cram Session](https://www.youtube.com/playlist?list=PLB2iAtgpI4YHkZcDGfuKuAlQLSHx7pqLo)
 * Saxe: [fMRI Bootcamp](https://www.youtube.com/watch?v=yA65FuSpOMs&list=PLyGKBDfnk-iDVpUGSR_GlDmQrZOS0Lk6k)
 * Lindquist & Wager: [Principles of fMRI](https://www.youtube.com/playlist?list=PLfXA4opIOVrGHncHRxI3Qa5GeCSudwmxM)
+* Shaw & Flake: [MLM and SEM](https://www.ncme.org/itemsportal/digital-modules/dm34)
 
 ### Open Science Resources
 * Open Neuro Documentation: https://docs.openneuro.org/
