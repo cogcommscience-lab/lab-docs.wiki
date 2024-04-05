@@ -136,6 +136,7 @@ NB: For all posters, you'll need a recharge account. Ask Richard.
 * Lindquist & Wager: [Principles of fMRI](https://www.youtube.com/playlist?list=PLfXA4opIOVrGHncHRxI3Qa5GeCSudwmxM)
 * Shaw & Flake: [MLM and SEM](https://www.ncme.org/itemsportal/digital-modules/dm34)
 * Mueller: [Distance, Similarity, and Multidimensional Scaling, Self-Organizing Maps](https://pages.mtu.edu/~shanem/psy5220/daily/Day16/MDS.html)
+* Pakzad: [Reading & Editing DICOM Metadata w/ Python](https://medium.com/@ashkanpakzad/reading-editing-dicom-metadata-w-python-8204223a59f6)
 
 ### Open Science Resources
 * Open Neuro Documentation: https://docs.openneuro.org/
