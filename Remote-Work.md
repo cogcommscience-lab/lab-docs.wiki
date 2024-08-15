@@ -43,39 +43,51 @@ https://keepteaching.ucdavis.edu/teach
 
 To conduct online experiment, we will need three components: 
 
-(1) Online recruitment platform (SONA or Prolific/M-Turk)
-(2) Online survey platform (Qualtrics)
-(3) Online behavioral platform (Pavlovia)
+- Online recruitment platform (SONA or Prolific/M-Turk)
+- Online survey platform (Qualtrics)
+- Online behavioral platform (Pavlovia)
 
-1. The first step is to design an online survey to give consent to participants. When doing so, we need to collect participants' ID that is automatically given by SONA or Prolific. So, we need to create a meta data field in Qualtrics, which will collect the participants' ID and store it in survey data. 
+1. The first step is to design an online survey to give consent to participants. 
 
-To do so, go to Survey Flow, and add Embedded Data, then create a new field called "id". 
+When doing so, we must collect the participants' ID that SONA or Prolific automatically gives. 
 
-2. The second step is to build an online behavioral experiment and host it in an online experiment host site. We recommend using PsychoPy/PsychoJS to build the behaviral experiment task, and host it in Pavlovia. 
+So, we need to create a metadata field in Qualtrics to collect the participants' ID and store it in survey data. 
 
-3. We need to connect the consent page to online behavioral experiment. This can be done by redirecting the participants to the online experiment after they have completed the consent survey. 
+To do so, go to Survey Flow, add Embedded Data, then create a new field called `id`. 
 
-To do so, we need to copy the online experiment hyperlink like `https://run.pavlovia.org/<YOUR ORGANIZATION ID>/<YOUR STUDY NAME>/html`. You can easily find this link in your pavlovia study page. 
+2. The second step is to build an online behavioral experiment and host it on an online experiment host site. 
 
-Next, we need to copy and paste this link into the Qualtrics survey, you can do this by setting `End of Survey` to `Redirect to URL`, and paste the link to `Website URL`. 
+We recommend using PsychoPy/PsychoJS to build the behavioral experiment task and host it in Pavlovia. 
 
-After you have paste the link into `Website URL`, you need to pass the participants' ID to Pavlovia experiment. To do so, you need to copy and paste this `?id=${e://Field/id}` to the end of URL you just inserted. 
+3. We need to connect the consent page to the online behavioral experiment. 
 
-After doing so, the Qualtrics survey will automatically put the participants ID into the URL to Pavlovia. 
+This can be done by redirecting the participants to the online experiment after they have completed the consent survey. 
 
-4. Next, you will need to a second Qualtrics survey to collect demographic data from participants. So, you need to build a new demographic survey in Qualtrics. 
+To do so, we need to copy the online experiment hyperlink like `https://run.pavlovia.org/<YOUR ORGANIZATION ID>/<YOUR STUDY NAME>/html`. 
+
+You can easily find this link on your Pavlovia study page. 
+
+Next, we need to copy and paste this link into the Qualtrics survey, you can do this by setting `End of Survey` to `Redirect to URL`, and pasting the link to `Website URL`. 
+
+After you have pasted the link into `Website URL`, you need to pass the participants' ID to Pavlovia experiment. 
+
+To do so, you need to copy and paste this `?id=${e://Field/id}` to the end of the URL you just inserted. 
+
+After doing so, the Qualtrics survey will automatically put the participants' ID into the URL to Pavlovia. 
+
+4. Next, you will need to do a second Qualtrics survey to collect demographic data from participants. So, you need to build a new demographic survey in Qualtrics. 
 
 5. Similarly, you need to set an embedded data `id` in step 1 in your demographic survey.
 
-6. Next, you need to connect the online experiment with demographic survey. 
+6. Next, you need to connect the online experiment with the demographic survey. 
 
 To do so, you will go to the Javascript file in Pavlovia, and find the function `updateInfo`. 
 
-In the `updateInfo` function, you can find `util.addInfoFromUrl(expInfo);`. This code will help Pavlovia recognize the embeded variable, participants' ID, and save it in the `expInfo` dictionary.  
+In the `updateInfo` function, you can find `util.addInfoFromUrl(expInfo);`. This code will help Pavlovia recognize the embedded variable, participants' ID, and save it in the `expInfo` dictionary.  
 
 If you can not find this line of code. you need to insert this code. 
 
-Next, you need to set the the redirect URL using 
+Next, you need to set the redirect URL using 
 
 ```
 let redirectUrlQualtrics = 'https://<DEMOGRAPHIC SURVEY URL>?id=' + expInfo['id'];
@@ -87,7 +99,7 @@ you may also set a withdrawn URL for participants who withdrawn from the experim
 let withdrawUrlQualtrics = 'https://<WITHDRWAN SURVEY URL>?id=' + expInfo['id'];
 ```
 
-Note that if you have a withdrawn survey, you need to create a new survey in qualtrics. 
+Note that if you have a withdrawn survey, you need to create a new survey in Qualtrics. 
 
 Lastly, you need to set
 
@@ -97,10 +109,24 @@ psychoJS.setRedirectUrls(redirectUrlQualtrics, withdrawUrlQualtrics);
 
 So that participants who completed the experiment will be redirected to `redirectUrlQualtrics`, and participants who withdrawn will be redirected to `withdrawUrlQualtrics`.
 
-7. The last step is to build the first step (SONA or Prolific) and the last step (SONA or Prolific).
+7. For the first step, we need to insert the Qualtrics consent survey into the SONA or Prolific study design. 
 
-In Prolific, it is using a completion code for each participant, so you can just put the URL with completion code to your demographic survey redirect URL similar to step 3, like `https://app.prolific.com/submissions/complete?cc=<COMPLETION CODE>`.
+In Prolific, in `How do you want to collect your data?`, choose `External study link`, and insert the consent survey URL into the URL box.
 
-In SONA, you can find the URL in SONA experiment setup page. It looks like `https://ucdavis.sona-systems.com/webstudy_credit.aspx?experiment_id=<SOME ID>&credit_token=<SOME TOKEN>&survey_code=${e://Field/id}`.
+In `Recording Prolific IDs`, choose `I'll use URL parameters`, and click `Configure parameters`, then change the text in `PROLIFIC PID` box to `id`. 
 
-Then, you can test if it works. 
+In SONA, what you need to do is insert the URL to `Study URL`, and add `?id=%SURVEY_CODE%` at the end of the survey URL. 
+
+8. Finally, we need to redirect participants from the demographic survey to SONA or Prolific to automatically grant participants credits or compensations.
+
+In Prolific, it uses a completion code for each participant, so you can just put the URL with completion code to your demographic survey redirect URL similar to step 3, like `https://app.prolific.com/submissions/complete?cc=<COMPLETION CODE>`. 
+
+You can find this URL on your Prolific study design page.
+
+In SONA, you can also find the URL on SONA experiment page. 
+
+After you have created the SONA experiment, it will appear at the `Qualtrics Redirect to a URL` box. 
+
+It looks like `https://ucdavis.sona-systems.com/webstudy_credit.aspx?experiment_id=<SOME ID>&credit_token=<SOME TOKEN>&survey_code=${e://Field/id}`.
+
+Then, you can test if this pipeline works. 
