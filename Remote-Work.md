@@ -43,9 +43,9 @@ https://keepteaching.ucdavis.edu/teach
 
 To conduct online experiment, we will need three components: 
 
-- Online recruitment platform (SONA or Prolific/M-Turk)
-- Online survey platform (Qualtrics)
-- Online behavioral platform (Pavlovia)
+- Online recruitment platform ([SONA](https://pscresearch.faculty.ucdavis.edu/logging-into-sona/) or [Prolific](https://www.prolific.com/)/M-Turk)
+- Online survey platform ([Qualtrics](https://www.qualtrics.com/))
+- Online behavioral platform ([Pavlovia](https://pavlovia.org/))
 
 1. The first step is to design an online survey to give consent to participants. 
 
@@ -57,7 +57,7 @@ To do so, go to Survey Flow, add Embedded Data, then create a new field called `
 
 2. The second step is to build an online behavioral experiment and host it on an online experiment host site. 
 
-We recommend using PsychoPy/PsychoJS to build the behavioral experiment task and host it in Pavlovia. 
+We recommend using [PsychoPy/PsychoJS](https://www.psychopy.org/) to build the behavioral experiment task and host it in Pavlovia. 
 
 3. We need to connect the consent page to the online behavioral experiment. 
 
