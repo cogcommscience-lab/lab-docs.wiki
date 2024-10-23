@@ -16,6 +16,7 @@ But, before you begin, you will need to make an account on Peloton. To do that, 
 
 4. Save the confirmation page.
 
+5. For more guidance on using the HPC, see the [HPC Core Facility Cluster Documentation](https://docs.hpc.ucdavis.edu/general/account-requests/).
 
 ## Who to contact
 
