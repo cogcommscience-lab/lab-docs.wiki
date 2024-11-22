@@ -9,7 +9,7 @@
 * [[Git]]: A quick introduction on how to use Git and GitHub for version control.
 * [[Styleguide]]: How to write code in the lab.
 * [GitHub](https://github.com/cogcommscience-lab): We have a CCS Lab GitHub repo. Please use it.
-* [Learning How To Program](Learning-to-Program:-How-To-Get-Started)
+* [[Learning-to-Program:-How-To-Get-Started]]
 * [C^2 Lab Resources](https://ucdavis.app.box.com/notes/696501326274): Needs Kerberos login - If you don't have access, ask Richard
 
 ## Data Storage
