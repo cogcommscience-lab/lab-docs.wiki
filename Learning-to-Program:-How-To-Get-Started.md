@@ -9,5 +9,11 @@ Before starting the training, you’ll need to set up your computer. Follow the 
     * [How to install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
     * Why? This creates a Linux-like environment where you can run Bash commands, just like on a Mac
 * **Everyone:**
+    * Install Anaconda
+        * [Anaconda Installation Instructions](https://docs.anaconda.com/anaconda/install/)
+        * Follow all steps, including verifying the installation with `shasum`. If you get stuck, this page has helpful videos:
+            * [Workshop Install Instructions](https://carpentries.github.io/workshop-template/install_instructions/#python)
+        * Why? Anaconda makes it easy to manage Python and install the tools we’ll use
+    * [Shell Basics on the Lab Wiki](Shell-Basics)
 
  
