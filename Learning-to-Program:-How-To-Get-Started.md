@@ -32,5 +32,5 @@ Now for the fun part! These self-paced lessons will introduce you to the basics 
 # Helpful Tips:
 * **Take Your Time:** The time estimates are just guides—don’t worry if it takes longer. This isn’t about getting it perfect, just building a solid starting foundation.
 * **Feel Stuck?** That’s completely normal when learning to program! If you run into issues, email me, or try Googling—it’s a skill you’ll use often. You can also ask ChatGPT to explain how code works. It's really good at that!
-* **What’s Next?** Start with the preparation steps in the order listed. Once those are done, move on to ``The Unix Shell'' training.
+* **What’s Next?** Start with the preparation steps in the order listed. Once those are done, move on to 'The Unix Shell' training.
 
