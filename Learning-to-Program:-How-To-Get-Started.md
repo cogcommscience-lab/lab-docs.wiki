@@ -14,6 +14,11 @@ Before starting the training, you’ll need to set up your computer. Follow the 
         * Follow all steps, including verifying the installation with `shasum`. If you get stuck, this page has helpful videos:
             * [Workshop Install Instructions](https://carpentries.github.io/workshop-template/install_instructions/#python)
         * Why? Anaconda makes it easy to manage Python and install the tools we’ll use
-    * [Shell Basics on the Lab Wiki](Shell-Basics)
+    * Once these steps are done, bookmark this resource for later:
+        * [Shell Basics on the Lab Wiki](Shell-Basics)
 
- 
+ # Step 2: Training (~18 hours total):
+Now for the fun part! These self-paced lessons will introduce you to the basics of Bash and Python programming. Please complete these trainings in the order listed below, remembering that each training is self-paced and has multiple spots where you can pause and return later.
+1. **The Unix Shell (~2 hours):**
+    * [The Unix Shell Training](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/)
+
