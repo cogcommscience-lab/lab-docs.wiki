@@ -109,7 +109,8 @@ For MacOS:
 
 <img src="pictures/Lab_servers_image2.png" width="200px" height="400px">
 
-3. Type in `cifs://AD3;<your Kerbose ID>@frey-nas.dss.ucdavis/Huskey_Lab`
+3. Type in `cifs://AD3;<yourKerboseID>@frey-nas.dss.ucdavis.edu/Huskey_Lab`
+NOTE: update <yourKerboseID> with your specific KerboseID (e.g., the user ID you use to login to UC Davis services)
 
 <img src="pictures/Lab_servers_image5.png" width="300px" height="200px">
 
@@ -120,6 +121,8 @@ And then hit Connect
 <img src="pictures/Lab_servers_image4.png" width="400px" height="200px">
 
 5. Then you can access the server through sidebar
+
+NOTE: Steps 6 and 7 aren't mandatory. Also, you won't be able to connect at login unless you also sign into the VPN
 
 6. Go to System Preferences -> Users&Groups -> Login Items
 
