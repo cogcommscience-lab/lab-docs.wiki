@@ -13,6 +13,8 @@ If you are stuck and need help, check out the [HPC Documentation](https://docs.h
 
 # How to Access the Free-Tier on Hive
 
+## How to Make an Account on Hive
+
 Any faculty member, grad student, or other researcher may sign up for an account on the new Hive computing cluster, which is managed by the [High Performance Computing Core Facility](https://hpc.ucdavis.edu/) (HPC CF) under the [Office of Research](https://research.ucdavis.edu/). There is a generous free tier of service on Hive that is available to anyone, and people who need computing power beyond the free tier can pay reasonable [recharge rates](https://hpc.ucdavis.edu/rates) for additional compute and storage.
 
 To sign up for an account on Hive:
@@ -23,6 +25,8 @@ To sign up for an account on Hive:
     * You will need to make a SSH key. Follow [these steps](https://hpc.ucdavis.edu/faq/access-to-hpc#ssh-key) to make one.
 
 You will receive an email once your account is provisioned.
+
+## How to Sign Into Hive
 
 There are two primary ways to access Hive:
 1. Command Line: Logging in via SSH to hive.hpc.ucdavis.edu, and log in with your UC Davis credentials.
