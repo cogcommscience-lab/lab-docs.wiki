@@ -74,7 +74,7 @@ For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
 	NB: On later releases of Ubuntu, you may need to add this, instead
 	
 	$ sudo nano /etc/fstab
-	//frey-nas.dss.ucdavis.edu/Huskey_Lab /mnt/ccsl_nas cifs credentials=/home/rwhuskey/.smbcredentials,domain=ad3,vers=1.0,iocharset=utf8 0 0
+	//frey-nas.dss.ucdavis.edu/Huskey_Lab /mnt/ccsl_nas cifs credentials=/home/REPLACEWITHYOURUSERNAME/.smbcredentials,domain=ad3,vers=1.0,iocharset=utf8 0 0
 	```
 
 3. In your `home` directory make a smbcredentials file. It should only include your username. Do NOT add password as this is insecure on a system with multiple sudoers. You will be prompted for your Kerberos password when trying to mount the server.
