@@ -3,7 +3,12 @@ The [Hive](https://hpc.ucdavis.edu/clusters) cluster replaced the [[Peloton]] cl
 
 # Where to Get Help
 
-If you are stuck and need help, check out the [HPC Documentation](https://docs.hpc.ucdavis.edu/). This extensive resource can help you troubleshoot many issues you might encounter. 
+If you are stuck and need help, check out the [HPC Documentation](https://docs.hpc.ucdavis.edu/). This extensive resource can help you troubleshoot many issues you might encounter. These links are also useful:
+
+- For common issues and questions, see the [HPC FAQ](https://hpc.ucdavis.edu/faq)
+- To learn about Linux commands and scripts, see the [HPC Help Docs](https://hpc.ucdavis.edu/helpdocs)
+- Data Science Training tutorials, see this [GitHub Repo](https://ngs-docs.github.io/2021-august-remote-computing/index.html)
+- Need more help. Open a ticket by emailing [hpc-help@ucdavis.edu](mailto:hpc-help@ucdavis.edu?subject=Support%20Request%3A%20Hive)
 
 
 # How to Access the Free-Tier on Hive
@@ -20,6 +25,9 @@ You will receive an email once your account is provisioned.
 
 There are two primary ways to access Hive:
 1. Command Line: Logging in via SSH to hive.hpc.ucdavis.edu, and log in with your UC Davis credentials.
+  a. To log in from a terminal: `$ ssh <username>@hive.hpc.ucdavis.edu`
+  b. Be sure to replace <username> with your kerberos name
+  c. This requires you to have set up a ssh key
 2. Open OnDemand* (GUI; web-based): Visit (https://ondemand.hive.hpc.ucdavis.edu/), and log in with your UC Davis credentials.
 
 *[Open OnDemand](https://openondemand.org/) is an exciting new service that makes many computational research tools, backed by a high-performance computing cluster, available directly in your web browser. Currently, you can access JupyterLab (Python environment), RStudio (R environment), and a standard Linux Desktop environment.
