@@ -25,9 +25,9 @@ You will receive an email once your account is provisioned.
 
 There are two primary ways to access Hive:
 1. Command Line: Logging in via SSH to hive.hpc.ucdavis.edu, and log in with your UC Davis credentials.
-  a. To log in from a terminal: `$ ssh <username>@hive.hpc.ucdavis.edu`
-  b. Be sure to replace <username> with your kerberos name
-  c. This requires you to have set up a ssh key
+    * To log in from a terminal: `$ ssh <username>@hive.hpc.ucdavis.edu`
+    * Be sure to replace <username> with your kerberos name
+    * This requires you to have set up a ssh key
 2. Open OnDemand* (GUI; web-based): Visit (https://ondemand.hive.hpc.ucdavis.edu/), and log in with your UC Davis credentials.
 
 *[Open OnDemand](https://openondemand.org/) is an exciting new service that makes many computational research tools, backed by a high-performance computing cluster, available directly in your web browser. Currently, you can access JupyterLab (Python environment), RStudio (R environment), and a standard Linux Desktop environment.
