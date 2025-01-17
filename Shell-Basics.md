@@ -97,6 +97,12 @@ machine's authorized_keys file. This is simple:
 
 	You can now ssh into a system without entering your password.
 
+4. Test that it works. Just open a terminal and execute:
+
+```$ ssh username@machineipaddress```
+
+So long as you don't get promoted for your password, it worked!
+
 If you get stuck, [here is a great guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2)
 
 ### How to add a shortname for a remote machine
