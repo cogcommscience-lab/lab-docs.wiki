@@ -81,9 +81,7 @@ This assumes you have never generated an RSA keypair for your system. If you hav
 
 	```Enter passphrase (empty for no passphrase):```
 
-	You do NOT have to enter a passprhase. This is basically an extra password on top of your key. If you do NOT want to enter a 
-passphrase, just press "enter" on your keyboard. You will be prompted to enter the passprhase again. If you did not enter a 
-passphrase, just hit "enter" again on your keyboard. You'll get an output telling you what happened.
+	You do not have to enter a passprhase, but you REALLY should. This is an extra password on top of your key and it makes your system much more secure and limits people's access. If you do NOT want to enter a passphrase, just press "enter" on your keyboard. You will be prompted to enter the passprhase again. If you did not enter a passphrase, just hit "enter" again on your keyboard. You'll get an output telling you what happened.
 
 	The public key is now located in `/home/username/.ssh/id_rsa.pub.` The private key (identification) is now located in 
 `/home/username/.ssh/id_rsa.`
