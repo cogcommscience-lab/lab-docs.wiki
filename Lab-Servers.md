@@ -8,6 +8,7 @@ username@peloton.cse.ucdavis.edu			marr (Peloton head node)
 169.237.107.47						corkin (Lab workstation; LS-190345)
 169.237.107.48						dennett (Richard's workstation)
 //frey-nas.dss.ucdavis.edu/Huskey_Lab			hopper (Lab production server)
+//LS-190472-S.ou.ad3.ucdavis.edu			hopper (DNS name for lab production server)
 http://huskey-nas.dss.ucdavis.edu/Huskey-Scratch	gazzaniga (Lab backup server)
 ```
 
@@ -97,6 +98,8 @@ NB: If you make an error when testing your configuration settings, just run: `PS
 	```
 
 **NOTE:** If you do this on a workstation that is not your primary workstation, you will have to update fstab (step 2) with your username.
+
+Instructions for doing this via a [GUI](https://raspberrytips.com/map-network-drive-on-ubuntu/) and via the [command line](https://documentation.ubuntu.com/server/how-to/samba/mount-cifs-shares-permanently/)
 
 ## For MacOS:
 
