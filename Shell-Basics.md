@@ -116,14 +116,15 @@ makes it easier to ssh into a remote machine. This is simple:
 
 2. Use a text editor to add IP address information. This example uses the `nano` text editor.
 
-	```$ nano hosts```
+	```$ sudo nano hosts```
 
-3. Add the IP addressess for the remote machines. You'll want to add these IPs BELOW the IP address for your local machine 
-(probably something like 127.0.0.1). You'll want to start adding IPs on line 3. IP addresses for lab systems are:
+3. Add the IP addressess for the remote machines. You'll want to add these IPs BELOW the IP address(addresses) for your local machine 
+(probably something like 127.0.0.1). You'll want to add these IP addresses on a new line at the VERY BOTTOM of "hosts"". IP addresses for lab systems are listed below. Put the IP address for your workstation in "hosts". Alternatively, you can put all in, if you plan to use all workstations. NB, the space between the IP address and the hostname is a tab:
 
 ```
-169.237.107.49				miller (Lab workstation)
-169.237.107.47				corkin (Lab workstation)
+169.237.107.49	miller
+169.237.107.47	corkin
+169.237.107.48	dennett
 ```
 
 NB: NB marr is different, see below
