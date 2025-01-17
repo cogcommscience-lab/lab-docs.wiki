@@ -61,20 +61,15 @@ NB: If you make an error when testing your configuration settings, just run: `PS
 
 # How to Mount the lab storage server (hopper)
 
-For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
+## For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
 
 1. Open a terminal
 
 2. Add the following line to `/etc/fstab`
 
+	`$ sudo nano /etc/fstab`
 	```
-	$ sudo nano /etc/fstab
-	//frey-nas.dss.ucdavis.edu/Huskey_Lab /mnt/ccsl_nas cifs credentials=/home/REPLACEWITHYOURUSERNAME/.smbcredentials,domain=ad3,vers=1.0,iocharset=utf8,sec=ntlm 0 0
-	
-	NB: On later releases of Ubuntu, you may need to add this, instead
-	
-	$ sudo nano /etc/fstab
-	//frey-nas.dss.ucdavis.edu/Huskey_Lab /mnt/ccsl_nas cifs credentials=/home/REPLACEWITHYOURUSERNAME/.smbcredentials,domain=ad3,vers=1.0,iocharset=utf8 0 0
+	//LS-190472-S.ou.ad3.ucdavis.edu/Huskey_Lab/mnt/ccsl_nas cifs credentials=/home/REPLACEWITHYOURUSERNAME/.smbcredentials,domain=ad3,vers=2.0,iocharset=utf8 0 0
 	```
 
 3. In your `home` directory make a smbcredentials file. It should only include your username. Do NOT add password as this is insecure on a system with multiple sudoers. You will be prompted for your Kerberos password when trying to mount the server.
@@ -89,17 +84,23 @@ For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
 
 	```
 	$ chmod 600 ~/.smbcredentials
-	```
 
-5. Mount the share. It should now mount on startup
+	```
+5. Reload `systemd` configuration files 
+
+	`$ sudo systemctl daemon-reload`
+
+6. Mount the share. It should now mount on startup
 
 	```
 	$ sudo mount -a
 	```
 
-For MacOS:
+**NOTE:** If you do this on a workstation that is not your primary workstation, you will have to update fstab (step 2) with your username.
 
-1. Connect to [OpenVPN](https://www.library.ucdavis.edu/wp-content/uploads/vpn-clients/UCD-VPN-Instructions-Mac.pdf)
+## For MacOS:
+
+1. Connect to the [LS IT VPN For macOS](https://lsit.ucdavis.edu/using-lsit-vpn-macintosh)
 
 <img src="pictures/Lab_servers_image1.png" width="300px" height="250px">
 
@@ -136,7 +137,28 @@ NOTE: Steps 6 and 7 aren't mandatory. Also, you won't be able to connect at logi
 
 	Your mac will connect to the server upon reboot
 
- 
+## For Windows:
+
+1. Connect to the [LS IT VPN For Windows](https://lsit.ucdavis.edu/using-dss-vpn-windows)
+
+2. Go to Windows Explorer > This PC > Click "..." (see red circle in image below)
+
+![image](https://github.com/user-attachments/assets/21f024f2-6b7a-445f-9675-8f1a5c8981e8)
+
+3. You will now have the "Map Network Drive" option (see image below). Select "Map Network Drive"
+
+![image1](https://github.com/user-attachments/assets/f6abf354-895a-457a-8360-703b976bdbe2)
+
+4. Pick a drive letter (any will do so long as it is not already in use). NB: you need to use the Windows backslashes instead of forward slashes for the path.
+
+5. Enter `\\LS-190472-S.ou.ad3.ucdavis.edu\Huskey_Lab` for "Folder"
+
+![image2](https://github.com/user-attachments/assets/d8fd366e-1447-4a9b-9b36-1dab11f944e1)
+
+6. If this is your personal laptop, you'll need to check the "Connect using different credentials" box and enter their AD3(Kerberos) username and password. NB: You can ignore this step if you are using a UC Davis administered PC computer, and you are already signed into that computer using your Kerberos username and password.
+
+7. If you don't want to try to connect every time you turn your laptop on, disable "reconnect at login".
+
 # How to access the lab backup server
 
 NB: Only Richard has access to this
