@@ -118,14 +118,18 @@ makes it easier to ssh into a remote machine. This is simple:
 
 	```$ sudo nano hosts```
 
-3. Add the IP addressess for the remote machines. You'll want to add these IPs BELOW the IP address(addresses) for your local machine 
-(probably something like 127.0.0.1). You'll want to add these IP addresses on a new line at the VERY BOTTOM of "hosts"". IP addresses for lab systems are listed below. Put the IP address for your workstation in "hosts". Alternatively, you can put all in, if you plan to use all workstations. NB, the space between the IP address and the hostname is a tab:
+3. Add the IP address(addresses) for the lab workstations (remote machines). You'll want to add these IPs BELOW the IP address(addresses) for your local machine (probably something like 127.0.0.1). You'll want to add these IP addresses on a new line at the VERY BOTTOM of the "hosts" file. IP addresses for lab systems are listed below, and the workstation name is the "hostname". Put the IP address and "hostname" for your workstation in the "hosts" file. Alternatively, you can put all in, if you plan to use all workstations. NB, the space between the IP address and the hostname is a tab:
 
 ```
 169.237.107.49	miller
 169.237.107.47	corkin
 169.237.107.48	dennett
 ```
+
+4. check that it worked by opening a terminal and entering this command (being sure to replace `yourusername` with your username and `yourhostname` with the hostname for the workstation you are trying to loginto)
+
+`$ ssh yourusername@yourhostname`
+
 
 NB: NB marr is different, see below
 
