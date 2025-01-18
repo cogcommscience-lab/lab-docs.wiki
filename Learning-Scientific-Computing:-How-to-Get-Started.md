@@ -27,7 +27,7 @@ It will probably be easiest for you to do this, for the first time, while physic
 
 # Step 4: Practice Remote Access (2 Hours)
 
-Once you've created an account, it is time to figure out how to access the lab resources from home. To do this, you'll need to have the LS IT VPN installed and configured. If you haven't done this already, here are instructions for how to do it on [Windows](https://lsit.ucdavis.edu/using-dss-vpn-windows) or [macOS)(https://lsit.ucdavis.edu/using-lsit-vpn-macintosh).
+Once you've created an account, it is time to figure out how to access the lab resources from home. To do this, you'll need to have the LS IT VPN installed and configured. If you haven't done this already, here are instructions for how to do it on [Windows](https://lsit.ucdavis.edu/using-dss-vpn-windows) or [macOS](https://lsit.ucdavis.edu/using-lsit-vpn-macintosh).
 
 Once the VPN is installed, configured, and connected, complete these tasks:
 
