@@ -66,7 +66,7 @@ NB: If you make an error when testing your configuration settings, just run: `PS
 
 1. Open a terminal
 
-2. Add the following line to `/etc/fstab`
+2. Add the following line to `/etc/fstab`. NB: Be sure to change `REPLACEWITHYOURUSERNAME` with your kerberos username/id.
 
 	`$ sudo nano /etc/fstab`
 	```
