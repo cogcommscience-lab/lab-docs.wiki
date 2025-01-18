@@ -32,7 +32,7 @@ Once your Peloton account has been created and approved, you can ssh into Peloto
 Alternatively, you can add a hostname to `/etc/hosts` by copying the following information to a new line at the bottom of the `hosts` file:
 
 ```
-username@peloton.hpc.ucdavis.edu	marr
+peloton.hpc.ucdavis.edu	marr
 ```
 
 Once you've down that, you can ssh into Peloton as follows
