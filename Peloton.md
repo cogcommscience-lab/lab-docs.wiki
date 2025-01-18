@@ -25,21 +25,19 @@ If you are having trouble, email hpc-help@ucdavis.edu. There is an #hpc channel 
 
 ## Server Details:
 
+Once your Peloton account has been created and approved, you can ssh into Peloton using the following command:
+
+`$ ssh username@peloton.hpc.ucdavis.edu`
+
+Alternatively, you can add a hostname to `/etc/hosts` by copying the following information to a new line at the bottom of the `hosts` file:
+
 ```
-username@peloton.hpc.ucdavis.edu			marr (Peloton head node)
+username@peloton.hpc.ucdavis.edu	marr
 ```
 
-<!--### OLD and depreciated DNS
-```
-username@peloton.cse.ucdavis.edu			marr (Peloton head node)
-```
--->
+Once you've down that, you can ssh into Peloton as follows
 
-If you are a legacy user who previously used the now depreciated DNS and get this error "Warning: Remote Host Identification Has Changed" Follow these steps to remove your old host key:
-
-1. Linux: `ssh-keygen -R peloton.cse.ucdavis.edu`
-
-2. Windows OpenSSH - Edit (or remove) the known_hosts file in the Windows Explorer application at: %USERPROFILE%/.ssh/known_hosts
+`$ ssh username@marr`
 
 ## Lab Group and Directory on Peloton
 
