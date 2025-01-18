@@ -10,20 +10,32 @@ place to start looking for tips.
 
 ## How to multiply a terminal session
 
-Tmux is a great resource. It keeps a terminal session active, even if you flip the lid closed on your laptop. This is great if 
-you are trying to run an analysis on a remote machine. Also lets you set up a session and keep it configured just the way you 
-like it. There are a number of ways you can customize a tmux session, but the basic commands to start one are:
+Tmux is a great resource. It keeps a terminal session active, even if you flip the lid closed on your laptop or close your terminal (doing these things will kill your terminal session, without a tmux session). This is great if you are trying to run an analysis on a remote machine. Also lets you set up a session and keep it configured just the way you like it. There are a number of ways you can customize a tmux session, but the basic commands to start one are listed below:
+
+After logging into a remote machine via ssh (e.g., `$ ssh username@hostname`)
+
+Start a new tmux session. NB, as a convention, Richard usually replaces sessionname with his initials (rwh) so that he doesn't forget what the sessionname is:
 
 ```$ tmux new-session -t sessionname```
 
-If you close your terminal, you can always reattach to the tmux section:
+If you close your terminal, or your laptop lid, you can always reattach to the tmux section by first sshing into the remote machine (e.g., `$ ssh username@hostname`) and then running this command (being sure to use the same sessioname as you used above when starting the tmux session:
 
 ```$ tmux attach -t sessionname```
+
+Check that this works! Close the terminal, and then ssh back into the remote machine, and then see if you can get back to your tmux session.
 
 The tmux session will persist until you (a) turn off the machine where you initiated the session (e.g., the remote machine), 
 or (b) kill the session. To kill a session, enter:
 
 ```$ tmux kill-session -t sessionname```
+
+Sometimes it is really helpful to have two panes in the same tmux session. To try that, follow these steps:
+
+1. On our keyboard, press `ctrl+b` (this is a prefix that you need to enter before running additional commands)
+2. Release `ctrl + b` and then press the `%` key on your keyboard
+3. Woah! A new pane on the right! But, how do I get my cursor to the pane on the left? Press `ctrl + b` and then, after releasing, press the `left` arrow key (or, if you want to move from the left pane to the right, follow those steps, but pressing the `right` arrow key)
+4. How do I kill the current pane I'm working in? Simple, press `ctrl + b` and then, after releasing, press the `x` key. You will be prompted with `kill-pane #? (y/n)`. Press the `y` key to kill the pane.
+5. There are all sorts of cool things you can do with tmux, read a [cheat sheet](https://tmuxcheatsheet.com/)
 
 ## How to monitor system resources
 
