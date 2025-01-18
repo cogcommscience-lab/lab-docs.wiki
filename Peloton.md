@@ -25,7 +25,9 @@ If you are having trouble, email hpc-help@ucdavis.edu. There is an #hpc channel 
 
 ## Server Details:
 
-Once your Peloton account has been created and approved, you can ssh into Peloton using the following command:
+Once your Peloton account has been created and approved, you can ssh into Peloton once you are logged into the VPN.
+
+Once logged into the VPN, use the following command:
 
 `$ ssh username@peloton.hpc.ucdavis.edu`
 
