@@ -9,7 +9,7 @@ username@peloton.cse.ucdavis.edu			marr (Peloton head node)
 169.237.107.48						dennett (Lab workstation; LS-190347)
 //frey-nas.dss.ucdavis.edu/Huskey_Lab			hopper (Lab production server)
 //LS-190472-S.ou.ad3.ucdavis.edu			hopper (DNS name for lab production server)
-http://huskey-nas.dss.ucdavis.edu/Huskey-Scratch	gazzaniga (Lab backup server)
+http://huskey-nas.dss.ucdavis.edu/Huskey-Scratch	gazzaniga (Lab backup server; Synology RS3618xs)
 ```
 
 # Modifying Prompt
