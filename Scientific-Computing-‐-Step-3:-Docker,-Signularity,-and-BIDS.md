@@ -4,6 +4,8 @@ Docker is a platform that allows users to create, deploy, and run applications i
 
 Docker’s ability to create self-contained, reproducible environments is particularly valuable in fields like neuroimaging, where complex software dependencies and standardized data formats are essential for reliable analysis. One prominent example of this is the Brain Imaging Data Structure (BIDS), which provides a universal framework for organizing fMRI and EEG datasets. By integrating Docker-based solutions, BIDS ensures that researchers can run analysis pipelines seamlessly across different systems, enhancing reproducibility and simplifying data sharing in neuroimaging research.
 
+Our lab relies on both Docker and BIDS, so it is essential that you understand both.
+
 # Step 1: Docker Training (~4 Hours)
 
 This self-paced lesson will introduce you to the basics of Docker. Please complete this training in the order listed below, remembering that the training is self-paced and has multiple spots where you can pause and return later.
