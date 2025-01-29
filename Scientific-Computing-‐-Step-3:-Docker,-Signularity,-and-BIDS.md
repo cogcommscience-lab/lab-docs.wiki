@@ -14,6 +14,7 @@ This self-paced lesson will introduce you to the basics of Docker. Please comple
 
 1. Reproducible Computational Environments Using Containers
     * [Introduction to Docker Training](https://carpentries-incubator.github.io/docker-introduction/index.html)
+    * **NOTE:** If you choose to do this on a lab workstation (you should), start at the [verify installation](https://carpentries-incubator.github.io/docker-introduction/index.html#verify-installation) instructions. Alternatively, if you do this on your own computer, start at the [summary and setup](https://carpentries-incubator.github.io/docker-introduction/index.html) instructions.
     * Why? Our lab uses Docker--and Singularity which is essentially Docker for HPC--extensively. This is particularly true for fMRI analyses. The field is increasingly moving toward standardized and reproducible pre-processing and analysis pipelines, and those pipelines rely on Docker. Hence, you also need to know about Docker.
 
 # Step 2: Do Some Academic Reading (~5 Hours)
