@@ -38,6 +38,16 @@ Now it is time to learn about analyses you'll need to do, and why they matter. T
 
 You now understand how we use Docker + standardization via BIDS, and scientific computing. You'll need to start using these tools soon. And to do that, you'll need to read their documents as you work on your analyses. Reading package documentation and using those materials to inform your work is a standard practice for scientific computing, so it will be important for you to start developing these skills.
 
+* HeuDiConv:
+    * Software that transforms raw fMRI data (in the medical imaging DICOM standard) to a 4-dimensiona (4) .nii file (the fMRI data analysis standard). HeuDiConv is a pain to use, but it is also really powerful and flexible and worth learning.
+    * https://heudiconv.readthedocs.io/en/latest/index.html
+* MRIQC: 
+    * MRIQC extracts no-reference IQMs (image quality metrics) from structural (T1w and T2w) and functional MRI (magnetic resonance imaging) data.
+    * https://mriqc.readthedocs.io/en/latest/
+* fMRIPrep:
+    * fMRIPrep is a NiPreps (NeuroImaging PREProcessing toolS) application ([www.nipreps.org](https://www.nipreps.org/)) for the preprocessing of task-based and resting-state functional MRI (fMRI).
+    * https://fmriprep.org/en/stable/#
+
 # Helpful Tips:
 
 * **Take Your Time:** The time estimates are just guides—don’t worry if it takes longer. This isn’t about getting it perfect, just building a solid starting foundation.
