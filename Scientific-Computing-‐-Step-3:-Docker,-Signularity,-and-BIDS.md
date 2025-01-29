@@ -2,6 +2,8 @@
 
 Docker is a platform that allows users to create, deploy, and run applications in lightweight, portable containers that package software and its dependencies together. This is especially valuable for scientific computing because it ensures reproducibility, enabling researchers to share and execute code across different environments without worrying about software conflicts or system differences. By streamlining deployment and scalability, Docker also makes it easier to run complex simulations, manage dependencies, and leverage high-performance computing resources efficiently.
 
+Docker’s ability to create self-contained, reproducible environments is particularly valuable in fields like neuroimaging, where complex software dependencies and standardized data formats are essential for reliable analysis. One prominent example of this is the Brain Imaging Data Structure (BIDS), which provides a universal framework for organizing fMRI and EEG datasets. By integrating Docker-based solutions, BIDS ensures that researchers can run analysis pipelines seamlessly across different systems, enhancing reproducibility and simplifying data sharing in neuroimaging research.
+
 # Step 1: Docker Training (~4 Hours)
 
 This self-paced lesson will introduce you to the basics of Docker. Please complete this training in the order listed below, remembering that the training is self-paced and has multiple spots where you can pause and return later.
