@@ -1,14 +1,14 @@
 # Why This Matters
 
-Before we can analyze fMRI data, we need to convert it from the raw medical imaging format (DICOM) into the standardized neuroimaging format (NIfTI). This process is crucial because:
+Before we can analyze fMRI data, we need to convert it from the raw medical imaging format (DICOM) into the standardized neuroimaging format (NIfTI). While doing so, we also need to structure the data in a BIDS compliant way (see [Gorgolewski et al., 2016, Scientific Data](https://doi.org/10.1038/sdata.2016.44)). This process is crucial because:
 
 * DICOM files are designed for medical use and include a lot of metadata that we don’t need for analysis.
 * NIfTI files are the standard format for fMRI data analysis, supported by all major neuroimaging software (e.g., fMRIPrep, MRIQC, AFNI, SPM, FSL).
-* Standardized conversion ensures that our data is properly organized for preprocessing pipelines like fMRIPrep, improving reproducibility and collaboration.
+* Standardized conversion and BIDS structuring ensures that our data is properly organized for preprocessing pipelines like fMRIPrep, improving reproducibility and collaboration.
 
 In this training, you'll learn how to use HeuDiConv, a powerful and flexible tool for converting raw DICOMs to BIDS-formatted NIfTI files. While HeuDiConv can be frustrating to use at first, it provides essential control over how data is structured and labeled.
 
-Seriously, Heidiconv is powerful, but a giant pain in the neck. I've tried to take a lot of the pain out of using it. But, just so you get an idea... here's a meme I made at 2am many years ago after struggling to get my heudiconv code to work.
+Seriously, HeuDiConv is powerful, but a giant pain in the neck. I've tried to take a lot of the pain out of using it. But, just so you get an idea... here's a meme I made at 2am many years ago after struggling to get my HeuDiConv code to work.
 
 ![heudicomv_meme](https://github.com/user-attachments/assets/aa96c561-5e1c-4254-a6ec-72ebda71d77c)
 
@@ -18,9 +18,15 @@ Before diving into the hands-on portion, take some time to read about how HeuDiC
 
 Read: [HeuDiConv Documentation](https://heudiconv.readthedocs.io/en/latest/)
 
-* Focus on the Basic Usage and Command-Line Interface sections.
-* Skim the BIDS structure section to understand how files are organized after conversion.
+* Focus on the [tutorials](https://heudiconv.readthedocs.io/en/latest/tutorials.html). Particularly:
+    * [Quickstart](https://heudiconv.readthedocs.io/en/latest/quickstart.html)
+    * [Custom Heuristics(https://heudiconv.readthedocs.io/en/latest/custom-heuristic.html)
+    * NOTE: You do NOT have to do their tutorials. Just read how the code works
+* See also the external tutorials at the bottom of [this page](https://heudiconv.readthedocs.io/en/latest/tutorials.html)
+    * NOTE: Some of these tutorials may not be up to date with the latest releases of heudiconv.
 * If you run into unfamiliar terms, don’t stress—you’ll understand them better once you start working with actual data.
+
+Final note: HeuDiConv uses subject IDs in a zero-padded format (sub-001, sub-002). Your data will be structured automatically, but it's good to be aware of this convention.
 
 # Step 2: Practice Converting Data (~2 Hours)
 
@@ -34,7 +40,7 @@ Start by reading the README.txt file in that directory. It will guide you throug
 
 # Step 3: Check Your Work (~30 Minutes)
 
-Navigate through your new directories. See how the data are structured. Try to open files and get a sense for what is in them. These are the raw data you will now start working with extensively.
+Navigate through your new directories. See how the data are structured. Try to open files and get a sense for what is in them. These are the raw data you will now start working with extensively. Given what you know about the BIDS structure, does everything look right? Note files that the BIDS validator gave warnings for. Look at them. Can you figure out why there was a warning? 
 
 Use fsleyes to look at an image:
 
@@ -42,5 +48,6 @@ Use fsleyes to look at an image:
 
 # Step 4: OPTIONAL Install FSL on your laptop (~1 Hour)
 
-FSL is a major fmri software package that our lab uses extensively. It is already installed on the lab workstations. But you might want it on your laptop, especially if you plan to work from home sometimes. To install FSL, follow [these directions](https://fsl.fmrib.ox.ac.uk/fsl/docs/#/).
+While not required, installing additional software on your laptop can be helpful if you want to analyze data outside the lab.
 
+FSL is a major fmri software package that our lab uses extensively. It is already installed on the lab workstations. But you might want it on your laptop, especially if you plan to work from home sometimes. To install FSL, follow [these directions](https://fsl.fmrib.ox.ac.uk/fsl/docs/#/).
