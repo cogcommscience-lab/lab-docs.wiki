@@ -2,16 +2,24 @@
 # Symbolic Links
 A symbolic link, also termed a soft link, is a special kind of file that points to another file, much like a shortcut in Windows or a Macintosh alias. 
 
+## How do I get Matlab to Run?
+
+You can get it running by entering the following in a terminal:
+
+	```/usr/local/matlab/R2024A/bin/matlab```
+
+Alternatively, you can add Matlab to your PATH, which makes loading it much easier. To do that, follow the steps, below.
+
 ## You just updated to the newest Matlab. Here is how you update the symbolic link
 
 You have the latest Matlab (great! maybe...). But when you type `matlab` from a command line, the old version opens. Oops! 
 This fix will make it so that the latest version of Matlab opens.
 
-1. Change directory into your local bin (it should already have a ‘matlab’ symlink)
+1. Change directory into your local bin (it should already have a ‘matlab’ symlink, if it doesn't make one)
 
 	```$ cd usr/local/bin```
 
-2. Update the symbolic link so that it points to the newest matlab
+2. Update the symbolic link so that it points to the newest matlab (this means you'll need to update the syntax below to match where Matlab is installed).
 
 	```$ sudo ln -fs /usr/local/MATLAB/R2018a/bin/matlab matlab```
 OR, depending on where LSIT installed it, Matlab might be in
