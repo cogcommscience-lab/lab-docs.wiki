@@ -13,22 +13,22 @@
 * Ground (white) & Reference (blue) are most important.
 * Start filling reference electrodes first, then all measuring electrodes.
 * **Recommended**: 2-3 tubes of gel per session.
-* Apply gel sparingly first, then exfoliate scalp by moving the syringe tip (e.g, think of filing it to look like 1 perfect scoop of ice cream in a small bowl).
+* Apply gel sparingly first, then exfoliate scalp by moving the syringe tip (e.g, think of filling it to look like 1 perfect scoop of ice cream in a small bowl).
 * **Tip**: Work in pairs (one person on each side of the head).
 ## Electrode Impedance Check:
-* Click "Impedance Measurement" → "Impedance on Reference" first.
+* Click "Impedance Measurement" > "Impedance on Reference" first.
 * Hit the stream button on the bottom left.
 * **Good impedance**: Below 10kΩ (green), but up to 30kΩ (yellow) is acceptable if stable.
 * If the impedance is high, move the gel rather than adding more.
-* Now switch "Impedance Measurement" → "All Electrodes" and fill the rest of the electrodes.
+* Now switch "Impedance Measurement" > "All Electrodes" and fill the rest of the electrodes.
 * **Electrode display**: can change between name, number, impedance value (use numbers for gel filling if wanted as it matches the labels on the cap).
 * If electrodes wont turn color go to “Settings” > “Impedance measurement OFF” > “Signals” >  “Full screen” to check if the electrode is flatlining (you can change the scale closer to 50 to see closer on the signal lines.
-* Dont monitor the impedance while recording (it won't tell you anything the signal itself won't tell you);  it will take too much power.
+* Don't monitor the impedance while recording (it won't tell you anything the signal itself won't tell you);  it will take too much power.
 
 # Software Setup & Recording
 ## Connecting the Amplifier:
 * Ensure Bluetooth is functioning (check Device Manager for conflicts).
-* Click "Disconnected" toggle in the top left corner → "Connect".
+* Click "Disconnected" toggle in the top left corner > "Connect".
 * Blue blinking light = Connected.
 * Red blinking light = Battery < 10% (do not use).
 ## Settings Tab:
@@ -42,10 +42,10 @@
 * View brain waves in real-time.
 * 3D head tracking: Click the "3D" button for movement visualization.
 * Common signal characteristics:
-* **Eye blinks**: Fp1 & Fp2 (small bumps).
-* **Alpha waves**: P3, P4, O1, O2 (eyes closed).
-* **Muscle noise**: T7, T8 (shoulders need relaxation).
-* **Keyboard events**: Purple line indicates key presses.
+> * **Eye blinks**: Fp1 & Fp2 (small bumps).
+> * **Alpha waves**: P3, P4, O1, O2 (eyes closed).
+> * **Muscle noise**: T7, T8 (shoulders need relaxation).
+> * **Keyboard events**: Purple line indicates key presses.
 ## Recording Data:
 * PC Recording (Bluetooth) & Device Recording (SD Card) recommended for backup.
 * **PC Recording**: Records EEG, keyboard markers, motion tracking, and PsychoPy streams.
@@ -64,9 +64,9 @@
 * Uses Principal Component Analysis (PCA) to remove artifacts.
 * Set cutoff to 15 (higher than 5 to avoid excessive data loss).
 * Provides both raw and corrected data.
-## Mix Function:
-* Blue = Removed data (artifacts).
-* Orange = Retained data (brain signals).
+* Mix Function:
+> * Blue = Removed data (artifacts).
+> * Orange = Retained data (brain signals).
 ## Filters & Preprocessing:
 * Default filter spreads signals out in the software.
 * In MATLAB, signals appear compressed and require additional processing.
