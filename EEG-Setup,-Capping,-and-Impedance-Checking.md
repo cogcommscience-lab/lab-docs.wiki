@@ -9,7 +9,7 @@
 * Secure amplifier casing onto the cap before putting it on the head.
 * Strap the chin strap securely.
 ## Electrode Placement:
-* **Total**: 34 electrodes, 32 recording electrodes plus ground and reference
+* **Total**: 34 electrodes, 32 recording electrodes plus ground and reference.
 * Ground (white) & Reference (blue) are most important.
 * Start filling reference electrodes first, then all measuring electrodes.
 * **Recommended**: 2-3 tubes of gel per session.
@@ -41,7 +41,7 @@
 ## Signals Tab:
 * View brain waves in real-time.
 * 3D head tracking: Click the "3D" button for movement visualization.
-* Common signal characteristics:
+* **Common signal characteristics:**
 > * **Eye blinks**: Fp1 & Fp2 (small bumps).
 > * **Alpha waves**: P3, P4, O1, O2 (eyes closed).
 > * **Muscle noise**: T7, T8 (shoulders need relaxation).
@@ -64,7 +64,7 @@
 * Uses Principal Component Analysis (PCA) to remove artifacts.
 * Set cutoff to 15 (higher than 5 to avoid excessive data loss).
 * Provides both raw and corrected data.
-* Mix Function:
+* **Mix Function:**
 > * Blue = Removed data (artifacts).
 > * Orange = Retained data (brain signals).
 ## Filters & Preprocessing:
@@ -101,4 +101,4 @@
 * 3D head movement tracking is not recorded but can be exported for reconstruction in external software.
 * Triggers can be labeled manually or within stimulus code.
 * Electrodes may stop recording (rarely). Decide whether to continue or restart recording.
-* **Tip**: Rachael's old lab would just adjust with the syringe to see if we can fix the signal during recording (it takes a couple seconds); depends on if your experiment can spare for the slight distraction
+* **Tip**: Rachael's old lab would just adjust with the syringe to see if we can fix the signal during recording (it takes a couple seconds); depends on if your experiment can spare for the slight distraction.
