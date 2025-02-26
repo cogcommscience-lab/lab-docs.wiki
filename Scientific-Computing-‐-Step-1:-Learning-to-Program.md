@@ -28,6 +28,9 @@ Now for the fun part! These self-paced lessons will introduce you to the basics 
 3. **Plotting and Programming in Python (~8 hours):**
     * [Plotting and Programming in Python](https://swcarpentry.github.io/python-novice-gapminder/index.html)
     * Why? This builds on the Python basics and introduces data visualization, which is essential for analyzing and presenting fMRI data
+4. **File Permissions in Uni (~15 minutes):x**
+    * [Linux file permissions explained](https://www.redhat.com/en/blog/linux-file-permissions-explained)
+    * Why? File permissions are core to the security model used by Linux systems. They determine who can access files and directories on a system and how. If you don't know how they work, you will not be able to work with files in a scientific computing environment.
 
 # Helpful Tips:
 * **Take Your Time:** The time estimates are just guides—don’t worry if it takes longer. This isn’t about getting it perfect, just building a solid starting foundation.
