@@ -93,8 +93,7 @@ Lab systems at UCD are installed and configured using a purpose-built ISO. If yo
 	`$ echo $PATH` 
 
 You should see anaconda. It might look something like this:
-
-	`/opt/anaconda3/bin:/opt/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/anaconda3/bin`
+	```/opt/anaconda3/bin:/opt/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/anaconda3/bin```
 
 5. If that didn't work, or if there is no `/etc/environment` file, you make it by entering the following command:
 
