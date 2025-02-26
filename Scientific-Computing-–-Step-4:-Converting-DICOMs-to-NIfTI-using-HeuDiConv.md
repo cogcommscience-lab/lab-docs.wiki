@@ -38,7 +38,7 @@ The training data are located at:
 
 Start by reading the README.txt file in that directory. It will guide you through all the steps. The code is heavily commented, which makes it look messy. But the goal is to make things really explicit.
 
-**NOTE:** If this is your first time running Anaconda on your workstation, you may get an error that looks like this when you try to call `jypyter notebook`:
+**NOTE:** If this is your first time running Anaconda on your workstation, you may get an error that looks like this when you try to call `$ jypyter notebook` from a terminal:
 
 ```
 Command 'jupyter' not found, but can be installed with:
