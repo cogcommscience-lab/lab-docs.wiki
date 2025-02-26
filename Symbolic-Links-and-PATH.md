@@ -85,10 +85,17 @@ Lab systems at UCD are installed and configured using a purpose-built ISO. If yo
 
 	`$ sudo nano /etc/environment`
 
-	add `/opt/anaconda3/bin` to the file
+	add `:/opt/anaconda3/bin` to the file. It might help to add it to the very end before the final quotation mark
 
-4. Completely log out of the system. When you log back in, check `$ echo $PATH`. You should see anaconda. If not, contunue.
+	Save and close after updating the `environment` file
 
-5. If there is no `/etc/environment` file, you make it by entering the following command:
+4. Save all your work, close all your windows, and completely log out of the system. When you log back in, check:
+	`$ echo $PATH` 
+
+You should see anaconda. It might look something like this:
+
+	`/opt/anaconda3/bin:/opt/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/anaconda3/bin`
+
+5. If that didn't work, or if there is no `/etc/environment` file, you make it by entering the following command:
 
 	`export PATH="/opt/anaconda3/bin:$PATH"`
