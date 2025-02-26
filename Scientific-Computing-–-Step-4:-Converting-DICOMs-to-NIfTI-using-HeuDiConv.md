@@ -38,6 +38,14 @@ The training data are located at:
 
 Start by reading the README.txt file in that directory. It will guide you through all the steps. The code is heavily commented, which makes it look messy. But the goal is to make things really explicit.
 
+**NOTE:** If this is your first time running Anaconda on your workstation, you may get an error that looks like this when you try to call `jypyter notebook`:
+
+```Command 'jupyter' not found, but can be installed with:
+apt install jupyter-core
+Please ask your administrator```
+
+You do NOT need to install jypyter. It is already installed in a location that allows for multiple users to access the same installation. All you need to do is add Anaconda to your PATH. In short, PATH lets you call a program from anywhere in a terminal using a relative link. Follow [this guide to learn how to add Anaconda to path](https://github.com/cogcommscience-lab/lab-docs/wiki/Symbolic-Links-and-PATH#adding-conda-to-path).
+
 # Step 3: Check Your Work (~30 Minutes)
 
 Navigate through your new directories. See how the data are structured. Try to open files and get a sense for what is in them. These are the raw data you will now start working with extensively. Given what you know about the BIDS structure, does everything look right? Note files that the BIDS validator gave warnings for. Look at them. Can you figure out why there was a warning? 
