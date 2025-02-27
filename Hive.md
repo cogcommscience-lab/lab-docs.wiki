@@ -40,12 +40,10 @@ Data live in two key areas on Hive:
     * All users get free 20G of storage in their home directory. This is located at `/home/username/`
     * Our department has 20TB of storage, which can be accessed at `/quobyte/rwhuskeygrp/`
 
-# Slurm and job scheduling
-
-## Required account and flags for job scheduling via Slurm
+## Slurm and job scheduling
 Want to schedule jobs using Slurm and the command line? To do that, you will need to add `--account=rwhuskeygrp` to your srun/sbatch commands. Not sure how to use Slurm? Check out this [handy guide](https://hpc.ucdavis.edu/faq/slurm).
 
-# How many resources are available?
+## How many resources are available?
 
 The Department of Communication purchased 48 compute cores and 768 gigs of RAM. As a department, that means we have priority access when requesting these resources. 
 
