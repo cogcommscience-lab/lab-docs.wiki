@@ -20,7 +20,7 @@ To sign up for an account on Hive:
 
 1. Visit (https://hippo.ucdavis.edu/) and log in with your UC Davis credentials.
 2. Select the HIVE cluster
-3. Select `rwhuskeygrp` as your sponsor—this is the free tier.
+3. Select `rwhuskeygrp` as your sponsor. This is the tier paid for by the Department.
     * You will need to make a SSH key. Follow [these steps](https://hpc.ucdavis.edu/faq/access-to-hpc#ssh-key) to make one.
 
 You will receive an email once your account is provisioned.
