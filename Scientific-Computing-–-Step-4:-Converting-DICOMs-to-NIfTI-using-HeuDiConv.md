@@ -48,20 +48,21 @@ Please ask your administrator
 
 You do NOT need to install jypyter. It is already installed in a location that allows for multiple users to access the same installation. All you need to do is add Anaconda to your PATH. In short, PATH lets you call a program from anywhere in a terminal using a relative link. Follow [this guide to learn how to add Anaconda to path](https://github.com/cogcommscience-lab/lab-docs/wiki/Symbolic-Links-and-PATH#adding-conda-to-path).
 
-**NOTE** When uploading your files to the browser-based BIDS validator, you'll need to use the file GUI to access where the server is mounted. You can do this as follows:
+**NOTE:** When uploading your files to the browser-based BIDS validator, you'll need to use the file GUI to access where the server is mounted. You can do this as follows:
 * Click "Select Dataset Files"
+* Click "+ Other locations"
 * Click "Computer"
 * Click "mnt"
 * Click "ccsl_nas"
 * Navigate to your new directory with the BIDS files
 * You can always find the lab server following this procedure
 
-**Cool Trick** You can make the lab server easier to find in the future. Follow these steps:
+**Cool Trick:** You can make the lab server easier to find in the future. Follow these steps:
 * On the sidebar, open the file browser
 * Click "+ Other Locations"
 * Click "Ubuntu"
 * Click "mnt"
-* Click and drag "ccsl_nass" to the file browser sidebar until you see "New Bookmark". Release your mouse click
+* Click and drag "ccsl_nas" to the file browser sidebar until you see "New Bookmark". Release your mouse click
 * The server will now always be easily accessible from the file browser
 
 # Step 3: Check Your Work (~30 Minutes)
