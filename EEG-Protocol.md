@@ -33,6 +33,7 @@ If you have any questions or need further information, please feel free to reach
 Best regards,
 [Name]
 [Contact Information]
+```
 
 ## Test run/record the game platform and EEG software
 
