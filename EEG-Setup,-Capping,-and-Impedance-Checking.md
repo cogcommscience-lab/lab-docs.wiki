@@ -76,21 +76,50 @@
 ## Post-Session Cleaning:
 * Remove the amplifier before washing the cap.
 * Disconnect connector box (place in a waterproof bag).
-* Rinse cap in warm water (inside & outside).
-* Use mascara brushes to push gel through electrodes.
-* Use baby shampoo if necessary (or sanitizer); air dry or use a hairdryer on cold.
+* Rinse cap in cool-to-warm water (not hot), being sure to turn the cap both inside & outside. Follow [these cap washing instructions from mbt](https://support.mbraintrain.com/faq/cap-cleaning-and-disinfecting)
+* Use mascara brushes and or toothbrush (ONLY use soft toothbrush bristles on the cap, NOT the tongue scraper) to push gel through electrodes.
+* Once gel is completely removed from the cap and electrodes:
+    * Take plastic tub next to the drying cap drying rack, place in sink, and lace cap in the tub.
+    * Leave EEG amplifier socket/connector outside of tub, being sure that it stays dry.
+    * Apply Envirocide over the cap and electrodes.
+    * The cap does NOT need to be fully submerged
+    * Instead, all parts of the cap and electrodes should be wet with Envirocide.
+    * Also wet the toothbrush you used to clean gel from the cap.
+    * Also wet any plastic combs and or mascara brushes used during the study.
+    * The cap, electrodes, toothbrushes, combs, and mascara brushes must stay wet with Envirocide for 3 minutes (this completes a full sterilization)
+    * Rinse envirocide from cap, electrodes, toothbrushes, combs, and mascara brushes using the lab sink.
+* Air dry cap, electrodes, toothbrushes, combs, and mascara brushes on rack, using fan or a hairdryer on cold if necessary. Be sure to support eeg amplifier wires, do not allow strain on wires.
 * Do NOT use rubbing alcohol.
+* ONLY clean cap and electrodes with [white-listed cleaners](https://www.easycap.de/wp-content/uploads/2020/07/Easycap_Disinfection_SARS-CoV-2_whitelist_V2.pdf).
 * Offer to wash the participant's hair after the session.
+* Clean sink using water and Clorox wipes
+
+## Important notes about Envirocide:
+Each bottle costs about $45. Please use as much as you need to fully wet the entire cap, all electrodes, toothbrushs, combs, and mascara brushes. But please do not waste. Use what you need, just be mindful.
+
+**IMPORTANT** Please wear gloves (provided in lab) while working with Envirocide. It is a skin irritant. If you get it on your skin, wash completely
+* Review the [safety sheet for working with Envirocide](https://embed.widencdn.net/download/kavokerr/uaijw0xrj7/EnviroCide-EN-GHS-SDS-02-23-22-US_CAN.pdf?u=iywczu).
+
+## Cleaning Salon Towels
+Promptly wash all towels and laundry bags after a data collection in order to prevent mold/mildew. To clean towels and laundry bags, follow these steps:
+* Wash in a hot-water laundry cycle with detergent and half a cup of bleach (towels and laundry bags are bleach safe).
+* Dry on a high-heat setting.
+
 ## Repair & Maintenance:
 * Electrodes are repairable. May require shipping the cap back for repairs.
 * Amplifier can be repaired. Ship back to the manufacturer.
+* Repairs are:
+    * Terrible for your research. They may result in long (e.g. one month) delays.
+    * Expensive. Repairs cost money, international shipping rates are high, and customs fees associated with international shipping are massive.
+* **Be very careful with the equipment.(( Depending on the lab's finances, we may not be able to replace damaged equipment for a prolonged period of time.
+
 ## Battery Life:
 * **Lasts**: 4-12 hours (8 hours typical).
 * **Full charge time**: 4.5 - 5 hours.
 * **Charging**: Use USB-A to USB-C (DO NOT use USB-C to USB-C as it is a fast charging cable and will not work).
 
 # Troubleshooting Guide
-* **Bluetooth connection issues**: Check Device Manager for conflicting drivers.
+* **Bluetooth connection issues**: Check Device Manager for conflicting drivers. If necessary, review install instructions found on the USB Drive associated with the Smarting Pro Amplifier (see gold box in storage closet in lab).
 * **Red blinking light**: Battery < 10% → Charge before use.
 * **High impedance values**: Move gel around electrodes; do not add more.
 * **Electrode won’t turn green**: Check impedance settings, ensure amplifier is clicked in.
