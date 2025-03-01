@@ -15,6 +15,7 @@
 * **Recommended**: 2-3 tubes of gel per session.
 * Apply gel sparingly first, then exfoliate scalp by moving the syringe tip (e.g, think of filling it to look like 1 perfect scoop of ice cream in a small bowl).
 * **Tip**: Work in pairs (one person on each side of the head).
+* **NOTE**: Each gel syringe costs about $5. These costs add up rapidly. Please use as many gel syringes as you need to get a good signal. BUT also please be cautious to try to not unnecessarily waste. For participants with thinner or less hair, you may need 1-2 syringes. For participants with thick hair, or a lot of hair, you may need 3+ syringes. Data quality must come first. So use what you need to. Just, try to not waste.
 ## Electrode Impedance Check:
 * Click "Impedance Measurement" > "Impedance on Reference" first.
 * Hit the stream button on the bottom left.
