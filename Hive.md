@@ -14,9 +14,9 @@ If you are stuck and need help, check out the [HPC Documentation](https://docs.h
 
 ## How to Make an Account on Hive
 
-Any faculty member, grad student, or other researcher may sign up for an account on the new Hive computing cluster, which is managed by the [High Performance Computing Core Facility](https://hpc.ucdavis.edu/) (HPC CF) under the [Office of Research](https://research.ucdavis.edu/). There is a generous free tier of service on Hive that is available to anyone, and people who need computing power beyond the free tier can pay reasonable [recharge rates](https://hpc.ucdavis.edu/rates) for additional compute and storage.
+Any faculty member, grad student, or other researcher may sign up for an account on the new Hive computing cluster, which is managed by the [High Performance Computing Core Facility](https://hpc.ucdavis.edu/) (HPC CF) under the [Office of Research](https://research.ucdavis.edu/). There is a generous free tier of service on Hive that is available to anyone. This is managed on the `publicgrp`.
 
-To sign up for an account on Hive:
+Our department has purchased compute resources on HIVE. To sign up for an account on Hive and access department compute resources, follow these steps:
 
 1. Visit (https://hippo.ucdavis.edu/) and log in with your UC Davis credentials.
 2. Select the HIVE cluster
@@ -24,6 +24,8 @@ To sign up for an account on Hive:
     * You will need to make a SSH key. Follow [these steps](https://hpc.ucdavis.edu/faq/access-to-hpc#ssh-key) to make one.
 
 You will receive an email once your account is provisioned.
+
+**IMPORTANT:** If you already have an account on Hippo, but for a different research group (e.g., `publicgrp`) you will need to [request access to another group on a cluster](https://docs.hpc.ucdavis.edu/general/account-requests/#how-to-request-a-new-account-on-a-cluster).
 
 ## How to Sign Into Hive
 There are two primary ways to access Hive:
@@ -39,6 +41,11 @@ There are two primary ways to access Hive:
 Data live in two key areas on Hive:
     * All users get free 20G of storage in their home directory. This is located at `/home/username/`
     * Our department has 20TB of storage, which can be accessed at `/quobyte/rwhuskeygrp/`
+
+## How to restrict access to your data on Hive
+All data for our department live in one shared partition. This means any user with access to `rwhuskeygrp` has access to your data and code unless the necessary steps are taken. To restrict access to new directories you create (and the data within those directories), you will need to `chmod 700` that directory. 
+
+**IMPORTANT:** `chmod` is a bash command that is executed in a unix shell. If you do not know the bash programming language, or the unix shell, then you will want to take this two-hour long [Unix Shell training](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/)from Software Carpentry. Richard has also compiled a [shell basics cheat-sheet](https://github.com/cogcommscience-lab/lab-docs/wiki/Shell-Basics) that you can reference. Finally, `chmod` changes file and directory permissions. If you don't know what those are, check out [Linux file permissions explained](https://www.redhat.com/en/blog/linux-file-permissions-explained). 
 
 ## Slurm and job scheduling
 Want to schedule jobs using Slurm and the command line? To do that, you will need to add `--account=rwhuskeygrp` to your srun/sbatch commands. Not sure how to use Slurm? Check out this [handy guide](https://hpc.ucdavis.edu/faq/slurm).
