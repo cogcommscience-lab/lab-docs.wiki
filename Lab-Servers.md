@@ -62,44 +62,23 @@ NB: If you make an error when testing your configuration settings, just run: `PS
 
 # How to Mount the lab storage server (hopper)
 
-## For [Ubuntu:](https://wiki.ubuntu.com/MountWindowsSharesPermanently)
+## For The Lab Workstations:
 
-1. Open a terminal
+This lab server automatically mount on the lab workstations after reboot. They follow an adaptation of [this procedure](https://wiki.ubuntu.com/MountWindowsSharesPermanently). The relevant syntax can be found in `/etc/fstab`
 
-2. Add the following line to `/etc/fstab`. NB: Be sure to change `REPLACEWITHYOURUSERNAME` with your kerberos username/id.
+This syntax will mount the lab server on reboot. The way this works is as follows:
+1. Jeff Trask of LSIT created a local Synology account on this workstation and mounted the server under that user account.
+2. That user account has root access and mounts the server with 777.
+3. By doing so, aall users can read/write to the server, from a *workstation*, can read/write without having to elevate permissions.
+4. The server will re-mount on restart
+5. This limits security risk because:
+    * The new user account is not on Active Directory (so it does not have access to other Davis services)
+    * The new user account only has permissions for the lab server (and, the local workstation, of course)
+    * The credentials for the new user account are not stored in the user directory.
 
-	`$ sudo nano /etc/fstab`
-	```
-	//LS-190472-S.ou.ad3.ucdavis.edu/Huskey_Lab/mnt/ccsl_nas cifs credentials=/home/REPLACEWITHYOURUSERNAME/.smbcredentials,domain=ad3,vers=2.0,iocharset=utf8 0 0
-	```
+**NOTE:** if you mount the server on your own laptop, all files and directories you create will still be restricted to you unless you change their permissions. Best to SSH in.
 
-3. In your `home` directory make a smbcredentials file. It should only include your username. Do NOT add password as this is insecure on a system with multiple sudoers. You will be prompted for your Kerberos password when trying to mount the server.
-
-	```
-	$ nano ~/.smbcredentials
-	
-	username=YOURKERBEROSID
-	```
-
-4. Make it so that no one but you has access to that file
-
-	```
-	$ chmod 600 ~/.smbcredentials
-
-	```
-5. Reload `systemd` configuration files 
-
-	`$ sudo systemctl daemon-reload`
-
-6. Mount the share. It should now mount on startup
-
-	```
-	$ sudo mount -a
-	```
-
-**NOTE:** If you do this on a workstation that is not your primary workstation, you will have to update fstab (step 2) with your username.
-
-Instructions for doing this via a [GUI](https://raspberrytips.com/map-network-drive-on-ubuntu/) and via the [command line](https://documentation.ubuntu.com/server/how-to/samba/mount-cifs-shares-permanently/)
+**NOTE:** If this procedure stops working, we'll need to open a ticket with LSIT. Talk with Richard ASAP.
 
 ## For MacOS:
 
