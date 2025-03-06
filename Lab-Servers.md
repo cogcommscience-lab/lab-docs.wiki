@@ -66,6 +66,10 @@ NB: If you make an error when testing your configuration settings, just run: `PS
 
 This lab server automatically mount on the lab workstations after reboot. They follow an adaptation of [this procedure](https://wiki.ubuntu.com/MountWindowsSharesPermanently). The relevant syntax can be found in `/etc/fstab`
 
+You can now find the lab server on a lab workstation at the following file path:
+
+`$ mnt/ccsl_nas/`
+
 This syntax will mount the lab server on reboot. The way this works is as follows:
 1. Jeff Trask of LSIT created a local Synology account on this workstation and mounted the server under that user account.
 2. That user account has root access and mounts the server with 777.
