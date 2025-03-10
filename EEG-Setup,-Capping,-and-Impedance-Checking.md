@@ -22,7 +22,7 @@
 * **Good impedance**: Below 10kΩ (green), but up to 30kΩ (yellow) is acceptable if stable.
 * If the impedance is high, move the gel rather than adding more.
 * Now switch "Impedance Measurement" > "All Electrodes" and fill the rest of the electrodes.
-* **Electrode display**: can change between name, number, impedance value (use numbers for gel filling if wanted as it matches the labels on the cap).
+* **Electrode display**: can change between name, number, impedance value (use numbers for gel filling if wanted as it matches the labels on the cap). To do that, from the main window, under "Electrodes display:" select "Electrode number"
 * If electrodes wont turn color go to “Settings” > “Impedance measurement OFF” > “Signals” >  “Full screen” to check if the electrode is flatlining (you can change the scale closer to 50 to see closer on the signal lines.
 * Don't monitor the impedance while recording (it won't tell you anything the signal itself won't tell you);  it will take too much power; and, MOST IMPORTANTLY, it will add noise to your data.
 
