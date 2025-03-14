@@ -56,7 +56,7 @@ You may need to specify our account name with the `-A [ACCOUNT]` name flag for `
 If you do an rsync to/from Peloton, you need to make sure you specify the port. Your rsync command should look something like:
 
 ```
-$ rsync -rhvzlP -e "ssh -p 2022" path/to/directory/i/want/copied/to/peloton username@peloton.cse.ucdavis.edu:/group/rwhuskeygrp
+$ rsync -rhvzlP path/to/directory/i/want/copied/to/peloton username@peloton.hpc.ucdavis.edu:/group/rwhuskeygrp
 ```
 
 This will transfer data from your local workstation to the lab directory on Peloton.
