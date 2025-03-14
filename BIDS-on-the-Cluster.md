@@ -7,7 +7,7 @@ BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/a
 
 * For testing, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1). You may want to increase the default memory settings. NB: This may already be installed on your workstation. Check.
 * Pull the latest version of fmriprep `docker pull poldracklab/fmriprep:latest`
-* Our cluster cannot directly run Docker. It uses Singularity. You will need to create a singularity image and upload it to scom-marr. Follow the directions for [Singularity < 2.5](https://fmriprep.readthedocs.io/en/latest/installation.html#singularity-container). Our cluster has a more modern Singularity install, but the directions for versions > 2.5 don't work. We'll solve this problem later.
+* Our cluster cannot directly run Docker. It uses Singularity. You will need to create a singularity image and upload it to scom-marr. Follow the directions for [Singularity < 2.5](https://www.nipreps.org/apps/singularity/). Our cluster has a more modern Singularity install, but the directions for versions > 2.5 don't work. We'll solve this problem later.
 * Copy the image to scom-marr.
 * You'll need a FreeSurfer [license file](https://surfer.nmr.mgh.harvard.edu/fswiki/License). We already have one at `/fs/project/huskey.29/freesurfer`. NB: you only need this license if you want to include FreeSurfer processing in your fmriprep pipeline (takes a long time to process, may not need it always).
 * Your dataset must be BIDS compliant. We use [heudiconv](https://github.com/nipy/heudiconv) for this.
@@ -33,17 +33,17 @@ The above should run all subjects from 005-042. Note, you can make some fancier 
 This will take a while to run. Once it is done, check your work!
 
 
-# How to run MRIQC
+# How to run fmriprep
 
-* As with fmriprep, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1).
-* Get mriqc locally by running: `$ docker run -it poldracklab/mriqc:latest --version`
+* Your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1).
+* Get mriqc locally by running: `$ docker run -it nipreps/mriqc:latest --version`
 * You need to make a singularity image of mriqc, just like fmriprep. To do this, run something like:
 	```
 	docker run --privileged -t --rm \
 	-v /var/run/docker.sock:/var/run/docker.sock \
-	-v /host/path/where/to/output/singularity/image:/output \
+	-v /absolute/path/to/output/folder:/output \
 	singularityware/docker2singularity \
-	poldracklab/fmriprep:<version>
+	nipreps/fmriprep:latest
 	```
 
 	NB: Be sure to update the output path. Also, you'll get the latest mriqc version by running the local docker command.
@@ -72,14 +72,14 @@ This will take a while to run. Once it is done, check your work!
 # How to run MRIQC on Peloton
 
 * As with fmriprep, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1).
-* Get mriqc locally by running: `$ docker run -it poldracklab/mriqc:latest --version`
+* Get mriqc locally by running: `$ docker run -it nipreps/mriqc:latest --version`
 * You need to make a singularity image of mriqc, just like fmriprep. To do this, run something like:
 	```
 	docker run --privileged -t --rm \
 	-v /var/run/docker.sock:/var/run/docker.sock \
-	-v /host/path/where/to/output/singularity/image:/output \
+	-v /absolute/path/to/output/folder:/output \
 	singularityware/docker2singularity \
-	poldracklab/fmriprep:<version>
+	nipreps/mriqc:latest
 	```
 
 	NB: Be sure to update the output path. Also, you'll get the latest mriqc version by running the local docker command.
