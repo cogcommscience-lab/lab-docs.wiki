@@ -83,7 +83,7 @@ This will take a while to run. Once it is done, check your work!
 	```
 
 	NB: Be sure to update the output path. Also, you'll get the latest mriqc version by running the local docker command.
-* Copy your singularity mriqc image file to peloton server
+* Copy your singularity mriqc image file to [lab directory](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#lab-group-and-directory-on-peloton) peloton server. Follow these [instructions for rsync](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#rsync-data-tofrom-peloton)
 * Make sure your dataset is BIDS compliant
 * Now, ssh into Peloton. Be SURE to establish a tmux session.
 * Create a output log dir for slurm using something like (update file name for your project): `$ mkdir -p /group/rwhuskeygrp/slurm_logs/mriqc` 
