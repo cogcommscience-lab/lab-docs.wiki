@@ -105,7 +105,7 @@ This will take a while to run. Once it is done, check your work!
   module load singularity
   srun singularity run --home $HOME --cleanenv \
   /group/rwhuskeygrp/{study_name}/singularity_images/{image_name}.simg \
-  --no-sub /group/rwhuskeygrp/{study_name}/bids_nii //group/rwhuskeygrp/{study_name}/mriqc/mriqc_output \
+  --no-sub /group/rwhuskeygrp/{study_name}/bids_nii /group/rwhuskeygrp/{study_name}/mriqc/mriqc_output \
   -w /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work participant \
   --n_procs $SLURM_CPUS_PER_TASK
 	```
