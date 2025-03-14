@@ -53,10 +53,10 @@ You may need to specify our account name with the `-A [ACCOUNT]` name flag for `
 
 ## Rsync data to/from Peloton:
 
-If you do an rsync to/from Peloton, you need to make sure you specify the port. Your rsync command should look something like:
+If you do an rsync to/from Peloton, you need to correctly specify your syntax. This changes from time to time. If your syntax is not working, check the [latest HPC documentation](https://hpc.ucdavis.edu/faq/manage-data#data-transfer). Your rsync command should look something like:
 
 ```
-$ rsync -rhvzlP path/to/directory/i/want/copied/to/peloton username@peloton.hpc.ucdavis.edu:/group/rwhuskeygrp
+$ rsync -aP -e ssh path/to/directory/i/want/copied/to/peloton username@peloton.hpc.ucdavis.edu:/group/rwhuskeygrp
 ```
 
 This will transfer data from your local workstation to the lab directory on Peloton.
