@@ -87,26 +87,26 @@ This will take a while to run. Once it is done, check your work!
 * Make sure your dataset is BIDS compliant
 * Now, ssh into Peloton. Be SURE to establish a tmux session.
 * Create a output log dir for slurm using something like (update file name for your project): `$ mkdir -p /group/rwhuskeygrp/slurm_logs/mriqc` 
-* Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
+* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble.
 
 	```
   #!/bin/bash -l
   
-  #SBATCH --job-name=mriqc
-  #SBATCH --output=/group/rwhuskeygrp/slurm_logs/mriqc/mriqc.out
+  #SBATCH --job-name=rwhuskeygrp_mriqc
+  #SBATCH --output=/group/rwhuskeygrp/{study_name}/slurm_logs/mriqc/mriqc.out
   #SBATCH --time=12:00:00
   #SBATCH --partition=high2
   #SBATCH --mem=200G
   #SBATCH --cpus-per-task=32
 
-  mkdir -p /group/rwhuskeygrp/mriqc_output/logs
-  mkdir -p /group/rwhuskeygrp/mriqc_work
+  mkdir -p /group/rwhuskeygrp/{study_name}/mriqc/mriqc_output/logs
+  mkdir -p /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work
 
   module load singularity
   srun singularity run --home $HOME --cleanenv \
-  /group/rwhuskeygrp/singularity_images/mriqc.simg\
-  --no-sub /group/rwhuskeygrp/bids_nii /group/rwhuskeygrp/mriqc_output \
-  -w /group/rwhuskeygrp/mriqc_work participant \
+  /group/rwhuskeygrp/{study_name}/singularity_images/{image_name}.simg \
+  --no-sub /group/rwhuskeygrp/{study_name}/bids_nii //group/rwhuskeygrp/{study_name}/mriqc/mriqc_output \
+  -w /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work participant \
   --n_procs $SLURM_CPUS_PER_TASK
 	```
 * submit your job with: `$ sbatch new_sh_file_i_just_made.sh` 
