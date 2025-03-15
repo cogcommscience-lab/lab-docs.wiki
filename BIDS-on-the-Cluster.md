@@ -30,23 +30,23 @@ IMPORTANT: You may want to add the following flags:
 -w /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work participant (Path where intermediate results should be stored)
 
 ```
-  #!/bin/bash -l
+#!/bin/bash -l
   
-  #SBATCH --job-name=rwhuskeygrp_mriqc
-  #SBATCH --output=/group/rwhuskeygrp/{study_name}/slurm_logs/mriqc/mriqc.out
-  #SBATCH --time=12:00:00
-  #SBATCH --partition=high2
-  #SBATCH --mem=200G
-  #SBATCH --cpus-per-task=32
+#SBATCH --job-name=rwhuskeygrp_mriqc
+#SBATCH --output=/group/rwhuskeygrp/{study_name}/slurm_logs/mriqc/mriqc.out
+#SBATCH --time=12:00:00
+#SBATCH --partition=high2
+#SBATCH --mem=200G
+#SBATCH --cpus-per-task=32
 
-  mkdir -p /group/rwhuskeygrp/{study_name}/mriqc/mriqc_output/logs
-  mkdir -p /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work
+mkdir -p /group/rwhuskeygrp/{study_name}/mriqc/mriqc_output/logs
+mkdir -p /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work
 
-  module load deprecated/singularity/3.5.2
-  srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:/data --bind /group/rwhuskeygrp/{study_name}/mriqc/mriqc_output:/out \
-  /group/rwhuskeygrp/{study_name}/singularity_images/nipreps_mriqc_latest-2025-01-13-6c3daacf1801.simg \
-  /data /out participant \  
-  --n_procs $SLURM_CPUS_PER_TASK
+module load deprecated/singularity/3.5.2
+srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:/data --bind /group/rwhuskeygrp/{study_name}/mriqc/mriqc_output:/out \
+/group/rwhuskeygrp/{study_name}/singularity_images/nipreps_mriqc_latest-2025-01-13-6c3daacf1801.simg \
+/data /out participant \  
+--n_procs $SLURM_CPUS_PER_TASK
 ```
 * submit your job with: `$ sbatch new_sh_file_i_just_made.sh` 
 
