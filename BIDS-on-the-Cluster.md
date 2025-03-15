@@ -26,8 +26,8 @@ BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/a
 * Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running mriqc via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/mriqc.html), which helped Richard realize that the reason his earlier slurm scripts were not working was because of a binding issue. That guide gives nice code for resolving that issue.
 
 IMPORTANT: You may want to add the following flags:
---no-sub (prevents the sending of anonymous image quality metrics to the MRIQC developers)
--w /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work participant (Path where intermediate results should be stored)
+`--no-sub` (prevents the sending of anonymous image quality metrics to the MRIQC developers)
+`-w /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work participant` (Path where intermediate results should be stored)
 
 ```
 #!/bin/bash -l
