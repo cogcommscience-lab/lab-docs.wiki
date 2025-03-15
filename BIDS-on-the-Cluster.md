@@ -23,7 +23,7 @@ BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/a
 * Now, ssh into Peloton. Be SURE to establish a tmux session.
 * Create a output log dir for slurm using something like (update file name for your project): `$ mkdir -p /group/rwhuskeygrp/slurm_logs/mriqc` 
     * These logs are super useful for debugging. Monitor them as your code runs to see if your code crashed, and why.
-* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running mriqc via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/mriqc.html), which helped Richard realize that the reason his slurm script he made wasn't working was because of a binding issue. That guide gives nice code for resolving that issue.
+* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running mriqc via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/mriqc.html), which helped Richard realize that the reason his earlier slurm scripts were not working was because of a binding issue. That guide gives nice code for resolving that issue.
 
 IMPORTANT: You may want to add the following flags:
 --no-sub (prevents the sending of anonymous image quality metrics to the MRIQC developers)
