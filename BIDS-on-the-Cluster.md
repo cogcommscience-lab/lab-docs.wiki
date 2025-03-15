@@ -7,12 +7,14 @@ BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/a
 * As with fmriprep, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1).
 * Get mriqc locally by running: `$ docker run -it nipreps/mriqc:latest --version`
 * You need to make a singularity image of mriqc, just like fmriprep. To do this, run something like:
+
 	```
 	docker run --privileged -t --rm \
 	-v /var/run/docker.sock:/var/run/docker.sock \
 	-v /absolute/path/to/output/folder:/output \
 	singularityware/docker2singularity \
 	nipreps/mriqc:latest
+
 	```
 
 	NB: Be sure to update the output path. Also, you'll get the latest mriqc version by running the local docker command.
