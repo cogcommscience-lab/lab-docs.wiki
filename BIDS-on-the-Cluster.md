@@ -29,7 +29,7 @@ IMPORTANT: You may want to add the following flags:
 --no-sub (prevents the sending of anonymous image quality metrics to the MRIQC developers)
 -w /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work participant (Path where intermediate results should be stored)
 
-	```
+```
   #!/bin/bash -l
   
   #SBATCH --job-name=rwhuskeygrp_mriqc
@@ -47,7 +47,7 @@ IMPORTANT: You may want to add the following flags:
   /group/rwhuskeygrp/{study_name}/singularity_images/nipreps_mriqc_latest-2025-01-13-6c3daacf1801.simg \
   /data /out participant \  
   --n_procs $SLURM_CPUS_PER_TASK
-	```
+```
 * submit your job with: `$ sbatch new_sh_file_i_just_made.sh` 
 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
