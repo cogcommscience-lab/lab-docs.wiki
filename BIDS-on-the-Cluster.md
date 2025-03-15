@@ -87,7 +87,11 @@ This will take a while to run. Once it is done, check your work!
 * Make sure your dataset is BIDS compliant
 * Now, ssh into Peloton. Be SURE to establish a tmux session.
 * Create a output log dir for slurm using something like (update file name for your project): `$ mkdir -p /group/rwhuskeygrp/slurm_logs/mriqc` 
-* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble.
+* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. Many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/mriqc.html).
+
+IMPORTANT: You may want to add the following flags:
+--no-sub (prevents the sending of anonymous image quality metrics to the MRIQC developers)
+-w /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work participant (Path where intermediate results should be stored)
 
 	```
   #!/bin/bash -l
@@ -102,11 +106,10 @@ This will take a while to run. Once it is done, check your work!
   mkdir -p /group/rwhuskeygrp/{study_name}/mriqc/mriqc_output/logs
   mkdir -p /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work
 
-  module load singularity
-  srun singularity run --home $HOME --cleanenv \
-  /group/rwhuskeygrp/{study_name}/singularity_images/{image_name}.simg \
-  --no-sub /group/rwhuskeygrp/{study_name}/bids_nii /group/rwhuskeygrp/{study_name}/mriqc/mriqc_output \
-  -w /group/rwhuskeygrp/{study_name}/mriqc/mriqc_work participant \
+  module load deprecated/singularity/3.5.2
+  srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:/data --bind /group/rwhuskeygrp/{study_name}/mriqc/mriqc_output:/out \
+  /group/rwhuskeygrp/{study_name}/singularity_images/nipreps_mriqc_latest-2025-01-13-6c3daacf1801.simg \
+  /data /out participant \  
   --n_procs $SLURM_CPUS_PER_TASK
 	```
 * submit your job with: `$ sbatch new_sh_file_i_just_made.sh` 
