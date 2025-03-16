@@ -4,9 +4,9 @@ BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/a
 
 # How to run MRIQC on Peloton
 
-* As with fmriprep, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1).
+* Your local system needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1). If you are on a lab workstation, this is already installed and configured.
 * Get mriqc locally by running: `$ docker run -it nipreps/mriqc:latest --version`
-* You need to make a singularity image of mriqc, just like fmriprep. To do this, run something like:
+* Our cluster cannot directly run Docker. It uses Singularity. You will need to create a singularity image and upload it to our cluster. It will help for you to review the directions for creating a [Singularity < 2.5](https://www.nipreps.org/apps/singularity/) image. Our cluster has a more modern Singularity install, but the directions for versions > 2.5 don't work. Once you've reviewed those directions, you can make a singularity image of mriqc by running this syntax from your terminal:
 
 	```
 	docker run --privileged -t --rm \
@@ -18,10 +18,10 @@ BIDS [Gorgolewski et al., 2016, Nature Scientific Data](https://www.nature.com/a
 	```
 
 	NB: Be sure to update the output path. Also, you'll get the latest mriqc version by running the local docker command.
-* Copy your singularity mriqc image file to [lab directory](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#lab-group-and-directory-on-peloton) peloton server. Follow these [instructions for rsync](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#rsync-data-tofrom-peloton)
+* Copy your singularity mriqc image file to [lab directory](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#lab-group-and-directory-on-peloton) peloton server. Follow these [instructions for scp and/or rsync](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#rsync-data-tofrom-peloton)
 * Make sure your dataset is BIDS compliant
 * Now, ssh into Peloton. Be SURE to establish a tmux session.
-* Create a output log dir for slurm using something like (update file name for your project): `$ mkdir -p /group/rwhuskeygrp/slurm_logs/mriqc` 
+* Create a output log dir for slurm using something like (update file path for your project): `$ mkdir -p /group/rwhuskeygrp/{study_name}/slurm_logs/mriqc` 
     * These logs are super useful for debugging. Monitor them as your code runs to see if your code crashed, and why.
 * Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running mriqc via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/mriqc.html), which helped Richard realize that the reason his earlier slurm scripts were not working was because of a binding issue. That guide gives nice code for resolving that issue.
 
@@ -55,15 +55,28 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
 
 # How to run FMRIPREP on Peloton
 
-* For testing, your local workstation needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1). You may want to increase the default memory settings. NB: This may already be installed on your workstation. Check.
-* Pull the latest version of fmriprep `docker pull poldracklab/fmriprep:latest`
-* Our cluster cannot directly run Docker. It uses Singularity. You will need to create a singularity image and upload it to scom-marr. Follow the directions for [Singularity < 2.5](https://fmriprep.readthedocs.io/en/latest/installation.html#singularity-container). Our cluster has a more modern Singularity install, but the directions for versions > 2.5 don't work. We'll solve this problem later.
-* Copy your singularity FMRIPREP image file to the Peloton server.
-* Copy your freesurfer [license file](https://surfer.nmr.mgh.harvard.edu/fswiki/License) to peloton server as `/group/rwhuskeygrp/license.txt` NB: you only need this license if you want to include FreeSurfer processing in your fmriprep pipeline (takes a long time to process, may not need it always).
-* Your dataset must be BIDS compliant. We use [heudiconv](https://github.com/nipy/heudiconv) for this.
-* Now, ssh into Peloton server. Be SURE to establish a tmux session. NB: For details on how to use the Peloton cluster, see [the documentation](https://wiki.cse.ucdavis.edu/support/systems/peloton).
-* Create a log output dir using something like (update file name for your project): `$ mkdir -p /group/rwhuskeygrp/slurm_logs/fmriprep` 
-* Create a .sh file that looks something like what you see below. Be sure to update the paths and preamble.
+* As with mriqc, your local system needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1). If you are on a lab workstation, this is already installed and configured. 
+* Get fmriprep locally by running: `$ docker run -it nipreps/fmriprep:latest --version`
+* Make a Singularity <2.5 image of fmriprep by running this syntax from your terminal:
+
+	```
+	docker run --privileged -t --rm \
+	-v /var/run/docker.sock:/var/run/docker.sock \
+	-v /absolute/path/to/output/folder:/output \
+	singularityware/docker2singularity \
+	nipreps/mriqc:latest
+
+	```
+
+	NB: Be sure to update the output path. Also, you'll get the latest mriqc version by running the local docker command.
+
+* Copy your singularity fmriprep image file to [lab directory](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#lab-group-and-directory-on-peloton) peloton server. Follow these [instructions for scp and/or rsync](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#rsync-data-tofrom-peloton)
+* Make sure your dataset is BIDS compliant
+* Now, ssh into Peloton. Be SURE to establish a tmux session.
+* Create a output log dir for slurm using something like (update file path for your project): `$ mkdir -p /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep` 
+    * These logs are super useful for debugging. Monitor them as your code runs to see if your code crashed, and why.
+* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running fmriprep via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/fmriprep.html), which helped Richard realize that the reason his earlier slurm scripts were not working was because of a binding issue. That guide gives nice code for resolving that issue.
+
 
 	```
   #!/bin/bash
