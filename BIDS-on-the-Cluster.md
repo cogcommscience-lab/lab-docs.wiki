@@ -107,6 +107,11 @@ srun singularity run --cleanenv \
 /data /out -w /work participant
 ```
 
+If you save the code above as sbatch_fmriprep.sh, you can then run a specified participant on the cluster with the command:
+
+```
+sbatch sbatch_fmriprep.sh <SUBJECT>
+```
 
 --------------Older, and possibly more complex variant------------------
 
