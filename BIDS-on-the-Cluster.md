@@ -110,7 +110,7 @@ srun singularity run --cleanenv \
 
 --------------Older, and possibly more complex variant------------------
 
-	```
+```
   #!/bin/bash
   #
   #SBATCH -J fmriprep
@@ -172,7 +172,7 @@ srun singularity run --cleanenv \
   echo Finished tasks ${SLURM_ARRAY_TASK_ID} with exit code $exitcode
   exit $exitcode
 
-	```
+```
 * submit your job with: `$ sbatch --array=1-$(( $( wc -l /group/rwhuskeygrp/bids_nii/participants.tsv | cut -f1 -d' ' ) - 1 )) fmriprep.sh` 
 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
