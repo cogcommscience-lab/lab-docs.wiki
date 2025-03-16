@@ -68,7 +68,7 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
 
 	```
 
-	NB: Be sure to update the output path. Also, you'll get the latest mriqc version by running the local docker command.
+	NB: Be sure to update the output path. Also, you'll get the latest fmriprep version by running the local docker command.
 
 * Copy your singularity fmriprep image file to [lab directory](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#lab-group-and-directory-on-peloton) peloton server. Follow these [instructions for scp and/or rsync](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#rsync-data-tofrom-peloton)
 * Make sure your dataset is BIDS compliant
