@@ -79,6 +79,36 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
     * These logs are super useful for debugging. Monitor them as your code runs to see if your code crashed, and why.
 * Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running fmriprep via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/fmriprep.html), which helped Richard realize that the reason his earlier slurm scripts were not working was because of a binding issue. That guide gives nice code for resolving that issue.
 
+```
+#!/bin/bash
+#
+#SBATCH --nodes=1								# OpenMP requires a single node
+#SBATCH --ntasks=1								# Run a single serial task
+#SBATCH --cpus-per-task=8							# Nodes have 48 cpus; 48 must be divisible by selected value 
+#SBATCH --mem=42gb								# Nodes have 256gb ram; 256 must be divisible by tasks tasks
+#SBATCH --time=48:00:00								# Time limit hh:mm:ss
+#SBATCH -e /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.err	# Standard error
+#SBATCH -o /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.out	# Standard output
+#SBATCH --job-name=fmriprep							# Descriptive job name
+#SBATCH -p high2 								# Queue names you can submit to				
+##### END OF JOB DEFINITION  #####
+
+SUBJECT=$1
+
+module load deprecated/singularity/3.5.2
+srun singularity run --cleanenv \ 
+--/group/rwhuskeygrp/{study_name}/bids_nii:/data \
+--bind /group/rwhuskeygrp/{study_name}/fmriprep/fmriprep_output:/out \
+--bind /group/rwhuskeygrp/bad_news_bias/fmriprep/fmriprep_work:/work \ 
+/group/rwhuskeygrp/bad_news_bias/singularity_images/nipreps_fmriprep_latest-2024-10-10-c1b24d34568d.simg \
+--participant_label $SUBJECT \
+--nthreads $SLURM_CPUS_PER_TASK --omp-nthreads $SLURM_CPUS_PER_TASK \
+--fs-license-file /group/rwhuskeygrp/bad_news_bias/license.txt \
+/data /out -w /work participant
+```
+
+
+--------------Older, and possibly more complex variant------------------
 
 	```
   #!/bin/bash
@@ -90,8 +120,8 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
   #SBATCH --mem=60G
   #SBATCH -p high2 # Queue names you can submit to
   # Outputs ----------------------------------
-  #SBATCH -o /group/rwhuskeygrp/slurm_logs/fmriprep/%x-%A-%a.out
-  #SBATCH -e /group/rwhuskeygrp/slurm_logs/fmriprep/%x-%A-%a.err
+  #SBATCH -o /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.out
+  #SBATCH -e /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.err
   # ------------------------------------------
  
   STUDY_DIR="/group/rwhuskeygrp"
