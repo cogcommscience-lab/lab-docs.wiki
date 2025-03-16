@@ -56,7 +56,7 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
 
 # How to run FMRIPREP on Peloton
 
-* IMPORTANT: This assumes you have already read [Esteban et al., 2019, Nature Methods](https://doi.org/10.1038/s41592-018-0235-4) and the[fMRIPrepp Documentation](https://fmriprep.org/en/stable/). If you haven't done that yet, read those materials first.
+* IMPORTANT: This assumes you have already read [Esteban et al., 2019, Nature Methods](https://doi.org/10.1038/s41592-018-0235-4) and the [fMRIPrepp Documentation](https://fmriprep.org/en/stable/). If you haven't done that yet, read those materials first.
 * As with mriqc, your local system needs [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1). If you are on a lab workstation, this is already installed and configured. 
 * Get fmriprep locally by running: `$ docker run -it nipreps/fmriprep:latest --version`
 * Make a Singularity <2.5 image of fmriprep by running this syntax from your terminal:
