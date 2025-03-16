@@ -77,7 +77,7 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
 * Now, ssh into Peloton. Be SURE to establish a tmux session.
 * Create a output log dir for slurm using something like (update file path for your project): `$ mkdir -p /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep` 
     * These logs are super useful for debugging. Monitor them as your code runs to see if your code crashed, and why.
-* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running fmriprep via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/fmriprep.html), which helped Richard realize that the reason his earlier slurm scripts were not working was because of a binding issue. That guide gives nice code for resolving that issue.
+* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running fmriprep via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/fmriprep.html), which helped Richard realize that the reason his earlier slurm scripts were not working was because of a binding issue. That guide gives nice code for resolving that issue. You might also want to include the optional `--bids-filter-file`.
 
 ```
 #!/bin/bash
@@ -93,7 +93,7 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
 #SBATCH -p high2 								# Queue names you can submit to				
 ##### END OF JOB DEFINITION  #####
 
-SUBJECT=$1
+SUBJECT=$001
 
 module load deprecated/singularity/3.5.2
 srun singularity run --cleanenv \ 
@@ -104,6 +104,9 @@ srun singularity run --cleanenv \
 --participant_label $SUBJECT \
 --nthreads $SLURM_CPUS_PER_TASK --omp-nthreads $SLURM_CPUS_PER_TASK \
 --fs-license-file /group/rwhuskeygrp/bad_news_bias/license.txt \
+--output-spaces MNI152NLin6Asym:res-2 MNI152NLin2009cAsym \
+--bold2anat-init auto \
+--resource-monitor \
 /data /out -w /work participant
 ```
 
