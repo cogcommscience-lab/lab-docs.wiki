@@ -27,6 +27,22 @@ You will receive an email once your account is provisioned.
 
 **IMPORTANT:** If you already have an account on Hippo, but for a different research group (e.g., `publicgrp`) you will need to [request access to another group on a cluster](https://docs.hpc.ucdavis.edu/general/account-requests/#how-to-request-a-new-account-on-a-cluster).
 
+**IMPORTANT:** All files you store in `rwhuskeygrp` will be available to anyone with access to `rwhuskeygrp`. You probably want to restrict access. To do that, see below:
+
+## How to Make a Restricted Access Group on Hive
+Lets say you don't want everyone in the department to have access to your data and/or code. Makes sense. You can create a restricted access group. **IMPORTANT**: Restricted access groups should be at the faculty member level. Graduate students should not have their own restricted access groups, but can be in the restricted access group of a faculty member.
+
+To make a restricted access group on Hive, please follow these steps:
+1. Identify that a new user group is required.
+2. Open a ticket with campus HPC [hpc-help@ucdavis.edu](mailto:hpc-help@ucdavis.edu) to request that group is created and shows up in HIPPO.
+3. New group is created.
+4. Request access on HIPO for the newly created group:
+    * New Users: Follow [How to Make an Account on Hive](https://github.com/cogcommscience-lab/lab-docs/wiki/Hive#how-to-make-an-account-on-hive) steps above. Noting that, at Step 3, select the newly created group.
+    * Users who already have an account on HIVE, follow these steps to [request access to another group on a cluster](https://docs.hpc.ucdavis.edu/general/account-requests/#how-to-request-a-new-account-on-a-cluster).
+5. Access is approved.
+6. New user gets access to new group directory, where data in that directory is restricted to that group, and the directory can store as much data purchased (currently 20tb). Please do not use all 20tb, this is shared across the entire department.
+
+
 ## How to Sign Into Hive
 There are two primary ways to access Hive:
 1. Command Line: Logging in via SSH to hive.hpc.ucdavis.edu, and log in with your UC Davis credentials.
