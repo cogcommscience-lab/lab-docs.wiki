@@ -77,111 +77,94 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
 * Now, ssh into Peloton. Be SURE to establish a tmux session.
 * Create a output log dir for slurm using something like (update file path for your project): `$ mkdir -p /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep` 
     * These logs are super useful for debugging. Monitor them as your code runs to see if your code crashed, and why.
-* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running fmriprep via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, many thanks to this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/fmriprep.html), which helped Richard realize that the reason his earlier slurm scripts were not working was because of a binding issue. That guide gives nice code for resolving that issue. You might also want to include the optional `--bids-filter-file`.
+* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running fmriprep via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, you may want to do fmriprep on just one subject at a time. The code do do that is less complex, and this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/fmriprep.html) might give you some clues for how to do that. You might also want to include the optional `--bids-filter-file`.
+
+This code is a bit of a mess and needs a cleanup. Richard is not currently happy with the way it stores working files, but also, it does work. 
+
+*IMPORTANT:* 
+* You will need to download [tpl-MNI152NLin6Asym_res-01_T1w.nii.gz](https://github.com/templateflow/tpl-MNI152NLin6Asym/blob/master/tpl-MNI152NLin6Asym_res-01_T1w.nii.gz) and save it to the `/group/rwhuskeygrp/bad_news_bias/bids_nii/derivatives/fmriprep/sourcedata/freesurfer` directory. fmriprep assumes that our HPC has access to the internet and can download this file. We cannot.
+* Be sure to include the `--skip_bids_validation` flag. fmriprep tries to use an online BIDS validator for our dataset, but that won't work because our HPC has access to the internet, which it does not. So long as you have previously validated your bids dataset, you'll be fine.
+* This code was for the bad news bias study. Be sure to update relevant paths accordingly.
 
 ```
 #!/bin/bash
 #
-#SBATCH --nodes=1								# OpenMP requires a single node
-#SBATCH --ntasks=1								# Run a single serial task
-#SBATCH --cpus-per-task=8							# Nodes have 48 cpus; 48 must be divisible by selected value 
-#SBATCH --mem=42gb								# Nodes have 256gb ram; 256 must be divisible by tasks tasks
-#SBATCH --time=48:00:00								# Time limit hh:mm:ss
-#SBATCH -e /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.err	# Standard error
-#SBATCH -o /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.out	# Standard output
-#SBATCH --job-name=fmriprep							# Descriptive job name
-#SBATCH -p high2 								# Queue names you can submit to				
-##### END OF JOB DEFINITION  #####
+#SBATCH -J fmriprep
+#SBATCH --time=48:00:00
+#SBATCH -n 1
+#SBATCH --cpus-per-task=12
+#SBATCH --mem-per-cpu=4G
+#SBATCH -p high2  # Queue names you can submit to
+# Outputs ----------------------------------
+#SBATCH -o /group/rwhuskeygrp/bad_news_bias/slurm_logs/fmriprep/%x-%A-%a.out
+#SBATCH -e /group/rwhuskeygrp/bad_news_bias/slurm_logs/fmriprep/%x-%A-%a.err
+# ------------------------------------------
 
-SUBJECT=$001
 
-module load deprecated/singularity/3.5.2
-srun singularity run --cleanenv \ 
---/group/rwhuskeygrp/{study_name}/bids_nii:/data \
---bind /group/rwhuskeygrp/{study_name}/fmriprep/fmriprep_output:/out \
---bind /group/rwhuskeygrp/bad_news_bias/fmriprep/fmriprep_work:/work \ 
-/group/rwhuskeygrp/bad_news_bias/singularity_images/nipreps_fmriprep_latest-2024-10-10-c1b24d34568d.simg \
---participant_label $SUBJECT \
---nthreads $SLURM_CPUS_PER_TASK --omp-nthreads $SLURM_CPUS_PER_TASK \
---fs-license-file /group/rwhuskeygrp/bad_news_bias/license.txt \
+# Specify where the data live
+# Note $Study gets defined when you call the shell script to submit your jobs to HPC
+# results will be saved in the bids_nii directory, under fmriprep
+BIDS_DIR="$STUDY/bids_nii"
+DERIVS_DIR="derivatives/fmriprep"
+
+# Prepare some writeable bind-mount points
+# These will be saved as hidden directories in your home directory
+TEMPLATEFLOW_HOST_HOME=$HOME/.cache/templateflow
+FMRIPREP_HOST_CACHE=$HOME/.cache/fmriprep
+mkdir -p ${TEMPLATEFLOW_HOST_HOME}
+mkdir -p ${FMRIPREP_HOST_CACHE}
+
+# Prepare derivatives folder
+mkdir -p ${BIDS_DIR}/${DERIVS_DIR}
+
+# Make sure FS_LICENSE is defined in the container
+export SINGULARITYENV_FS_LICENSE=$HOME/license.txt
+
+# Designate a templateflow bind-mount point
+export SINGULARITYENV_TEMPLATEFLOW_HOME="/templateflow"
+SINGULARITY_CMD="singularity run --cleanenv -B $BIDS_DIR:/data \
+-B ${TEMPLATEFLOW_HOST_HOME}:${SINGULARITYENV_TEMPLATEFLOW_HOME} \
+-B $L_SCRATCH:/work -B ${LOCAL_FREESURFER_DIR}:/fsdir \
+$STUDY/singularity_images/nipreps_fmriprep_latest-2024-10-10-c1b24d34568d.simg"
+
+# Parse the participants.tsv file and extract one subject ID from the line corresponding to this SLURM task
+subject=$( sed -n -E "$((${SLURM_ARRAY_TASK_ID} + 1))s/sub-(\S*)\>.*/\1/gp" ${BIDS_DIR}/participants.tsv )
+
+# Compose the command line
+cmd="${SINGULARITY_CMD} /data /data/${DERIVS_DIR} \
+participant --participant-label $subject \
+-w /work/ \
+-vv --omp-nthreads 8 --nthreads 12 --mem_mb 48000 \
 --output-spaces MNI152NLin6Asym:res-2 MNI152NLin2009cAsym \
 --bold2anat-init auto \
---resource-monitor \
-/data /out -w /work participant
-```
+--skip_bids_validation \
+--fs-license-file /data/license.txt"
 
-If you save the code above as sbatch_fmriprep.sh, you can then run a specified participant on the cluster with the command:
+# Setup done, run the command
+echo Running task ${SLURM_ARRAY_TASK_ID}
+echo Commandline: $cmd
+module load deprecated/singularity/3.5.2
+eval $cmd
+exitcode=$?
 
-```
-sbatch sbatch_fmriprep.sh <SUBJECT>
-```
-
---------------Older, and possibly more complex variant------------------
-
-```
-  #!/bin/bash
-  #
-  #SBATCH -J fmriprep
-  #SBATCH --time=120:00:00
-  #SBATCH -n 1
-  #SBATCH --cpus-per-task=16
-  #SBATCH --mem=60G
-  #SBATCH -p high2 # Queue names you can submit to
-  # Outputs ----------------------------------
-  #SBATCH -o /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.out
-  #SBATCH -e /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.err
-  # ------------------------------------------
- 
-  STUDY_DIR="/group/rwhuskeygrp"
-  DERIVS_DIR="bids_nii/derivatives/fmriprep-latest"
-
-  # Prepare some writeable bind-mount points.
-  TEMPLATEFLOW_HOST_HOME=$HOME/.cache/templateflow
-  FMRIPREP_HOST_CACHE=$HOME/.cache/fmriprep
-  mkdir -p ${TEMPLATEFLOW_HOST_HOME}
-  mkdir -p ${FMRIPREP_HOST_CACHE}
-
-  # Prepare derivatives folder
-  mkdir -p ${STUDY_DIR}/${DERIVS_DIR}
-  mkdir -p /group/rwhuskeygrp/fmriprepwork
-
-  # Make sure FS_LICENSE is defined in the container.
-  export SINGULARITYENV_FS_LICENSE=$HOME/license.txt
-
-  # Designate a templateflow bind-mount point
-  export SINGULARITYENV_TEMPLATEFLOW_HOME="/templateflow"
-
-  SINGULARITY_CMD="singularity run --cleanenv \
-  -B $STUDY_DIR:/data \
-  -B ${TEMPLATEFLOW_HOST_HOME}:${SINGULARITYENV_TEMPLATEFLOW_HOME} \
-  -B /group/rwhuskeygrp/fmriprepwork:/work \
-  /group/rwhuskeygrp/singularity_images/fmriprep-latest.simg"
-
-  # Parse the participants.tsv file and extract one subject ID from the line corresponding to this SLURM task.
-  subject=$( sed -n -E "$((${SLURM_ARRAY_TASK_ID} + 1))s/sub-(\S*)\>.*/\1/gp" 
-  ${STUDY_DIR}/bids_nii/participants.tsv )
-
-  # Compose the command line
-  cmd="${SINGULARITY_CMD} /data/bids_nii /data/${DERIVS_DIR} participant \
-  --participant-label $subject -w /work/ -vv --nthreads $SLURM_CPUS_PER_TASK \ 
-  --mem_mb 55000 --output-spaces MNI152NLin6Asym:res-2 MNI152NLin2009cAsym \
-  --use-aroma --fs-license-file /data/license.txt"
-
-  # Setup done, run the command
-  echo Running task ${SLURM_ARRAY_TASK_ID}
-  echo Commandline: $cmd
-  module load singularity
-  eval $cmd
-  exitcode=$?
-
-  # Output results to a table
-  echo "sub-$subject   ${SLURM_ARRAY_TASK_ID}    $exitcode" \
+# Output results to a table
+echo "sub-$subject   ${SLURM_ARRAY_TASK_ID}    $exitcode" \
       >> ${SLURM_JOB_NAME}.${SLURM_ARRAY_JOB_ID}.tsv
-  echo Finished tasks ${SLURM_ARRAY_TASK_ID} with exit code $exitcode
-  exit $exitcode
+echo Finished tasks ${SLURM_ARRAY_TASK_ID} with exit code $exitcode
+exit $exitcode
+``
+
+To get this code running, you'll need to execute two commands:
 
 ```
-* submit your job with: `$ sbatch --array=1-$(( $( wc -l /group/rwhuskeygrp/bids_nii/participants.tsv | cut -f1 -d' ' ) - 1 )) fmriprep.sh` 
+export STUDY=/group/rwhuskeygrp/bad_news_bias
+```
+
+And then:
+
+```
+sbatch --array=1-$(( $( wc -l $STUDY/bids_nii/participants.tsv | cut -f1 -d' ' ) - 1 )) fmriprep.slurm
+```
 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
 
@@ -435,6 +418,78 @@ This could be found from [here](https://github.com/PennBBL/xcpEngine/tree/master
 
 <!--
 ################################### OLD STUFF THAT USED TO WORK ################################### 
+
+
+
+######## Old code for getting fmriprep to run on HPC #########
+
+```
+  #!/bin/bash
+  #
+  #SBATCH -J fmriprep
+  #SBATCH --time=120:00:00
+  #SBATCH -n 1
+  #SBATCH --cpus-per-task=16
+  #SBATCH --mem=60G
+  #SBATCH -p high2 # Queue names you can submit to
+  # Outputs ----------------------------------
+  #SBATCH -o /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.out
+  #SBATCH -e /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep/%x-%A-%a.err
+  # ------------------------------------------
+ 
+  STUDY_DIR="/group/rwhuskeygrp"
+  DERIVS_DIR="bids_nii/derivatives/fmriprep-latest"
+
+  # Prepare some writeable bind-mount points.
+  TEMPLATEFLOW_HOST_HOME=$HOME/.cache/templateflow
+  FMRIPREP_HOST_CACHE=$HOME/.cache/fmriprep
+  mkdir -p ${TEMPLATEFLOW_HOST_HOME}
+  mkdir -p ${FMRIPREP_HOST_CACHE}
+
+  # Prepare derivatives folder
+  mkdir -p ${STUDY_DIR}/${DERIVS_DIR}
+  mkdir -p /group/rwhuskeygrp/fmriprepwork
+
+  # Make sure FS_LICENSE is defined in the container.
+  export SINGULARITYENV_FS_LICENSE=$HOME/license.txt
+
+  # Designate a templateflow bind-mount point
+  export SINGULARITYENV_TEMPLATEFLOW_HOME="/templateflow"
+
+  SINGULARITY_CMD="singularity run --cleanenv \
+  -B $STUDY_DIR:/data \
+  -B ${TEMPLATEFLOW_HOST_HOME}:${SINGULARITYENV_TEMPLATEFLOW_HOME} \
+  -B /group/rwhuskeygrp/fmriprepwork:/work \
+  /group/rwhuskeygrp/singularity_images/fmriprep-latest.simg"
+
+  # Parse the participants.tsv file and extract one subject ID from the line corresponding to this SLURM task.
+  subject=$( sed -n -E "$((${SLURM_ARRAY_TASK_ID} + 1))s/sub-(\S*)\>.*/\1/gp" 
+  ${STUDY_DIR}/bids_nii/participants.tsv )
+
+  # Compose the command line
+  cmd="${SINGULARITY_CMD} /data/bids_nii /data/${DERIVS_DIR} participant \
+  --participant-label $subject -w /work/ -vv --nthreads $SLURM_CPUS_PER_TASK \ 
+  --mem_mb 55000 --output-spaces MNI152NLin6Asym:res-2 MNI152NLin2009cAsym \
+  --use-aroma --fs-license-file /data/license.txt"
+
+  # Setup done, run the command
+  echo Running task ${SLURM_ARRAY_TASK_ID}
+  echo Commandline: $cmd
+  module load singularity
+  eval $cmd
+  exitcode=$?
+
+  # Output results to a table
+  echo "sub-$subject   ${SLURM_ARRAY_TASK_ID}    $exitcode" \
+      >> ${SLURM_JOB_NAME}.${SLURM_ARRAY_JOB_ID}.tsv
+  echo Finished tasks ${SLURM_ARRAY_TASK_ID} with exit code $exitcode
+  exit $exitcode
+
+```
+* submit your job with: `$ sbatch --array=1-$(( $( wc -l /group/rwhuskeygrp/bids_nii/participants.tsv | cut -f1 -d' ' ) - 1 )) fmriprep.sh` 
+
+
+
 
 ######## Guide that used to work for slurm, but now seems out of date #########
 
