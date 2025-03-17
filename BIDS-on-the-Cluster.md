@@ -53,6 +53,9 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
 
+* run `$ scancel -u <my_user_name>` to cancel all your slurm jobs
+* run `$ squeue --format="%.18i" --me -h | grep -w 26699.* | xargs scancel` to cancel slurm jobs by jobid. In this case, all jobs starting with jobid `26699` will be cancelled.
+
 
 # How to run FMRIPREP on Peloton
 
@@ -168,6 +171,8 @@ sbatch --array=1-$(( $( wc -l $STUDY/bids_nii/participants.tsv | cut -f1 -d' ' )
 ```
 
 * run `$ squeue -u $(whoami)` to check if your job is running appropriately
+* run `$ scancel -u <my_user_name>` to cancel all your slurm jobs
+* run `$ squeue --format="%.18i" --me -h | grep -w 26699.* | xargs scancel` to cancel slurm jobs by jobid. In this case, all jobs starting with jobid `26699` will be cancelled.
 
 How much RAM do you need? Short answer is, we don't know just yet. But this [helpful guide](https://neurostars.org/t/how-much-ram-cpus-is-reasonable-to-run-pipelines-like-fmriprep/1086) points out how we might test this.
 
