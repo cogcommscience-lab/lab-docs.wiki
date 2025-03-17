@@ -85,6 +85,7 @@ This code is a bit of a mess and needs a cleanup. Richard is not currently happy
 * You will need to download [tpl-MNI152NLin6Asym_res-01_T1w.nii.gz](https://github.com/templateflow/tpl-MNI152NLin6Asym/blob/master/tpl-MNI152NLin6Asym_res-01_T1w.nii.gz) and save it to the `/group/rwhuskeygrp/bad_news_bias/bids_nii/derivatives/fmriprep/sourcedata/freesurfer` directory. fmriprep assumes that our HPC has access to the internet and can download this file. We cannot.
 * Be sure to include the `--skip_bids_validation` flag. fmriprep tries to use an online BIDS validator for our dataset, but that won't work because our HPC has access to the internet, which it does not. So long as you have previously validated your bids dataset, you'll be fine.
 * This code was for the bad news bias study. Be sure to update relevant paths accordingly.
+* Name this file `fmriprep.slurm`
 
 ```
 #!/bin/bash
