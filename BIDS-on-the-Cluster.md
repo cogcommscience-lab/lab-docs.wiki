@@ -75,22 +75,24 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
 
 	NB: Be sure to update the output path. Also, you'll get the latest fmriprep version by running the local docker command.
 
-* Copy your singularity fmriprep image file to [lab directory](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#lab-group-and-directory-on-peloton) peloton server. Follow these [instructions for scp and/or rsync](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#rsync-data-tofrom-peloton)
 * Make sure your dataset is BIDS compliant
+* If you haven't already, copy your BIDS compliant dataset to the Peloton server. Also copy your singularity fmriprep image file to [lab directory](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#lab-group-and-directory-on-peloton) peloton server. Follow these [instructions for scp and/or rsync](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#rsync-data-tofrom-peloton)
 * Now, ssh into Peloton. Be SURE to establish a tmux session.
-* Create a output log dir for slurm using something like (update file path for your project): `$ mkdir -p /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep` 
+* Create a output log dir for slurm logs using something like (update file path for your project): `$ mkdir -p /group/rwhuskeygrp/{study_name}/slurm_logs/fmriprep` 
+* Create a output log dir for slurm scripts using something like (update file path for your project): `$ mkdir -p /group/rwhuskeygrp/{study_name}/slurm_scripts/fmriprep` 
     * These logs are super useful for debugging. Monitor them as your code runs to see if your code crashed, and why.
-* Create a .sh file that looks something like what you see below. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running fmriprep via singularity on HPC](https://www.nipreps.org/apps/singularity/). Note, you may want to do fmriprep on just one subject at a time. The code do do that is less complex, and this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/fmriprep.html) might give you some clues for how to do that. You might also want to include the optional `--bids-filter-file`.
+* Create a .sh file that looks something like what you see below and save it in the newly created `slurm_scripts/fmriprep` directory. Be sure to update the paths (particularly {study_name}) and preamble. You should read the [NiPreps docs for running fmriprep via singularity on HPC](https://www.nipreps.org/apps/singularity/). Although, the examples there make assumptions about the configuration of your HPC that are not terribly true for Peloton. Therefore, some pretty substantial rewrites to the slurm script are necessary relative to their examples. The script below worked with fmriprep v24.
+* You may want to do fmriprep on just one subject at a time. The code do do that is less complex, and this [helpful guide](https://bircibrain.github.io/computingguide/docs/fmri-preprocessing/fmriprep.html) might give you some clues for how to do that.
 
-This code is a bit of a mess and needs a cleanup. Richard is not currently happy with the way it stores working files, but also, it does work. 
 
 *IMPORTANT:* 
-* You will need to download [tpl-MNI152NLin6Asym_res-01_T1w.nii.gz](https://github.com/templateflow/tpl-MNI152NLin6Asym/blob/master/tpl-MNI152NLin6Asym_res-01_T1w.nii.gz) and save it to the `/group/rwhuskeygrp/bad_news_bias/bids_nii/derivatives/fmriprep/sourcedata/freesurfer` directory. fmriprep assumes that our HPC has access to the internet and can download this file. We cannot.
-* Be sure to include the `--skip_bids_validation` flag. fmriprep tries to use an online BIDS validator for our dataset, but that won't work because our HPC has access to the internet, which it does not. So long as you have previously validated your bids dataset, you'll be fine.
+* In fMRIprep v24.1.1, there is an issue where assets (template brains) need downloaded and saved to the templateflow directory specified in the script below. This is fine if you run fmriprep on a single subject. But, if you need to run it on multiple subjects, at the same time, there is a [known issue](https://github.com/nipreps/fmriprep/issues/2505) that elicits a race condition where the same files attempt to download simultaneously to the same directory for each participant and that causes a crash. The current workaround was to download the assets of the templateflow directory before starting fmriprep, *copy* them to the templateflow directory specified in the script below, and then start fmriprep. You can find those assets at: `/group/rwhuskeygrp/templateflow_fmriprep_v24.1.1_compliant`
+* Be sure to include the `--skip_bids_validation` flag. This causes a crash. So long as you have previously validated your bids dataset, you'll be fine.
 * This code was for the bad news bias study. Be sure to update relevant paths accordingly.
 * Name this file `fmriprep.slurm`
 
 ```
+ GNU nano 6.2                                                                                                                                                                  fmriprep.slurm                                                                                                                                                                            
 #!/bin/bash
 #
 #SBATCH -J fmriprep
@@ -110,6 +112,7 @@ This code is a bit of a mess and needs a cleanup. Richard is not currently happy
 # results will be saved in the bids_nii directory, under fmriprep
 BIDS_DIR="$STUDY/bids_nii"
 DERIVS_DIR="derivatives/fmriprep"
+#LOCAL_FREESURFER_DIR="$STUDY/bids_nii/derivatives/freesurfer"
 
 # Prepare some writeable bind-mount points
 # These will be saved as hidden directories in your home directory
@@ -120,19 +123,34 @@ mkdir -p ${FMRIPREP_HOST_CACHE}
 
 # Prepare derivatives folder
 mkdir -p ${BIDS_DIR}/${DERIVS_DIR}
+mkdir -p /group/rwhuskeygrp/bad_news_bias/fmriprep_work
+#mkdir -p ${LOCAL_FREESURFER_DIR}
+#mkdir -p ${LOCAL_FREESURFER_DIR}/sub-{001..030}
 
 # Make sure FS_LICENSE is defined in the container
 export SINGULARITYENV_FS_LICENSE=$HOME/license.txt
 
+# Make sure the right cert is in the container to allow downloading Templateflow
+# see https://fmriprep.org/en/20.2.0/singularity.html#internet-access-problems
+export SINGULARITYENV_REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
+
 # Designate a templateflow bind-mount point
 export SINGULARITYENV_TEMPLATEFLOW_HOME="/templateflow"
-SINGULARITY_CMD="singularity run --cleanenv -B $BIDS_DIR:/data \
+
+# Make the command
+SINGULARITY_CMD="singularity run --cleanenv \
+-B $BIDS_DIR:/data \
 -B ${TEMPLATEFLOW_HOST_HOME}:${SINGULARITYENV_TEMPLATEFLOW_HOME} \
--B $L_SCRATCH:/work -B ${LOCAL_FREESURFER_DIR}:/fsdir \
+-B /group/rwhuskeygrp/bad_news_bias/fmriprep_work:/work \
 $STUDY/singularity_images/nipreps_fmriprep_latest-2024-10-10-c1b24d34568d.simg"
+#-B ${LOCAL_FREESURFER_DIR}:/fsdir \
+
 
 # Parse the participants.tsv file and extract one subject ID from the line corresponding to this SLURM task
 subject=$( sed -n -E "$((${SLURM_ARRAY_TASK_ID} + 1))s/sub-(\S*)\>.*/\1/gp" ${BIDS_DIR}/participants.tsv )
+
+# Remove IsRunning files from FreeSurfer
+#find ${LOCAL_FREESURFER_DIR}/sub-$subject/ -name "*IsRunning*" -type f -delete
 
 # Compose the command line
 cmd="${SINGULARITY_CMD} /data /data/${DERIVS_DIR} \
@@ -140,9 +158,11 @@ participant --participant-label $subject \
 -w /work/ \
 -vv --omp-nthreads 8 --nthreads 12 --mem_mb 48000 \
 --output-spaces MNI152NLin6Asym:res-2 MNI152NLin2009cAsym \
---bold2anat-init auto \
 --skip_bids_validation \
+--use-syn-sdc \
 --fs-license-file /data/license.txt"
+#--fs-subjects-dir /fsdir
+
 
 # Setup done, run the command
 echo Running task ${SLURM_ARRAY_TASK_ID}
