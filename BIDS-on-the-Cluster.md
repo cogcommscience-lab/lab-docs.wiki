@@ -92,7 +92,7 @@ srun singularity run --cleanenv --bind /group/rwhuskeygrp/{study_name}/bids_nii:
 * Name this file `fmriprep.slurm`
 
 ```
- GNU nano 6.2                                                                                                                                                                  fmriprep.slurm                                                                                                                                                                            
+fmriprep.slurm                                                                                                                                                                            
 #!/bin/bash
 #
 #SBATCH -J fmriprep
@@ -124,8 +124,6 @@ mkdir -p ${FMRIPREP_HOST_CACHE}
 # Prepare derivatives folder
 mkdir -p ${BIDS_DIR}/${DERIVS_DIR}
 mkdir -p /group/rwhuskeygrp/bad_news_bias/fmriprep_work
-#mkdir -p ${LOCAL_FREESURFER_DIR}
-#mkdir -p ${LOCAL_FREESURFER_DIR}/sub-{001..030}
 
 # Make sure FS_LICENSE is defined in the container
 export SINGULARITYENV_FS_LICENSE=$HOME/license.txt
@@ -143,14 +141,9 @@ SINGULARITY_CMD="singularity run --cleanenv \
 -B ${TEMPLATEFLOW_HOST_HOME}:${SINGULARITYENV_TEMPLATEFLOW_HOME} \
 -B /group/rwhuskeygrp/bad_news_bias/fmriprep_work:/work \
 $STUDY/singularity_images/nipreps_fmriprep_latest-2024-10-10-c1b24d34568d.simg"
-#-B ${LOCAL_FREESURFER_DIR}:/fsdir \
-
 
 # Parse the participants.tsv file and extract one subject ID from the line corresponding to this SLURM task
 subject=$( sed -n -E "$((${SLURM_ARRAY_TASK_ID} + 1))s/sub-(\S*)\>.*/\1/gp" ${BIDS_DIR}/participants.tsv )
-
-# Remove IsRunning files from FreeSurfer
-#find ${LOCAL_FREESURFER_DIR}/sub-$subject/ -name "*IsRunning*" -type f -delete
 
 # Compose the command line
 cmd="${SINGULARITY_CMD} /data /data/${DERIVS_DIR} \
@@ -161,7 +154,6 @@ participant --participant-label $subject \
 --skip_bids_validation \
 --use-syn-sdc \
 --fs-license-file /data/license.txt"
-#--fs-subjects-dir /fsdir
 
 
 # Setup done, run the command
