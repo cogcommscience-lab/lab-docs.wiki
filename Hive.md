@@ -37,7 +37,7 @@ To make a restricted access group on Hive, please follow these steps:
     * Your name
     * Your email
     * A name you want to give your group. NB: your group name must end in `grp` e.g., `rwhuskeygrp` or `ccsl-grp`
-2. Richard will open a ticket with campus HPC [hpc-help@ucdavis.edu](mailto:hpc-help@ucdavis.edu) to request that your new group is created and shows up in HIPPO.
+2. Richard will open a ticket with campus HPC [hpc-help@ucdavis.edu](mailto:hpc-help@ucdavis.edu) to request that your new group is created and shows up in HIPPO. The request will include the following language: "Please make [this new PI] the only approver for this new group. Please allow this new group to access my Slurm resources."
 3. New group is created, with you as the approver who grants access to the group. That group will get a new directory on HIVE where data in that directory is restricted to that group, and the directory can store as much data as the Department has purchased (currently 20tb). Please do not use all 20tb, this is shared across the entire department.
 4. If you want to grant access to the group (e.g., for a graduate student advisee), the person who wants access to the group will need to submit a request on HIPO for the newly created group:
     * New Users: Follow [How to Make an Account on Hive](https://github.com/cogcommscience-lab/lab-docs/wiki/Hive#how-to-make-an-account-on-hive) steps above. Noting that, at Step 3, select the newly created group.
