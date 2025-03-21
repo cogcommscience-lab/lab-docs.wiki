@@ -68,7 +68,7 @@ In most cases, the best way to restrict access to your files is by making a [res
 **IMPORTANT:** `chmod` is a bash command that is executed in a unix shell. If you do not know the bash programming language, or the unix shell, then you will want to take this two-hour long [Unix Shell training](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/)from Software Carpentry. Richard has also compiled a [shell basics cheat-sheet](https://github.com/cogcommscience-lab/lab-docs/wiki/Shell-Basics) that you can reference. Finally, `chmod` changes file and directory permissions. If you don't know what those are, check out [Linux file permissions explained](https://www.redhat.com/en/blog/linux-file-permissions-explained). 
 
 ## Slurm and job scheduling
-Want to schedule jobs using Slurm and the command line? To do that, you will need to add `--account=rwhuskeygrp` to your srun/sbatch commands. Not sure how to use Slurm? Check out this [handy guide](https://hpc.ucdavis.edu/faq/slurm).
+Want to schedule jobs using Slurm and the command line? To do that, you will need to add your group, e.g., `--account=rwhuskeygrp` to your srun/sbatch commands. Not sure how to use Slurm? Check out this [handy guide](https://hpc.ucdavis.edu/faq/slurm).
 
 ## How many resources are available?
 
