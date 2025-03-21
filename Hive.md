@@ -36,7 +36,7 @@ To make a restricted access group on Hive, please follow these steps:
 1. Identify that a new user group is required. Contact Richard Huskey and provide him with the following details:
     * Your name
     * Your email
-    * A name you want to give your group. NB: your group name must end in `grp` e.g., rwhuskeygrp` or `ccsl-grp`
+    * A name you want to give your group. NB: your group name must end in `grp` e.g., `rwhuskeygrp` or `ccsl-grp`
 2. Richard will open a ticket with campus HPC [hpc-help@ucdavis.edu](mailto:hpc-help@ucdavis.edu) to request that your new group is created and shows up in HIPPO.
 3. New group is created, with you as the approver who grants access to the group. That group will get a new directory on HIVE where data in that directory is restricted to that group, and the directory can store as much data as the Department has purchased (currently 20tb). Please do not use all 20tb, this is shared across the entire department.
 4. If you want to grant access to the group (e.g., for a graduate student advisee), the person who wants access to the group will need to submit a request on HIPO for the newly created group:
@@ -59,10 +59,11 @@ There are two primary ways to access Hive:
 ## Where do your data live on Hive?
 Data live in two key areas on Hive:
     * All users get free 20G of storage in their home directory. This is located at `/home/username/`
-    * Our department has 20TB of storage, which can be accessed at `/quobyte/rwhuskeygrp/`
+    * Our department has 20TB of storage, which can be accessed at your group directory, e.g., `/quobyte/rwhuskeygrp/`
+    * Please do not use all 20tb, this is shared across the entire department.
 
 ## How to restrict access to your data on Hive
-All data for our department live in one shared partition. This means any user with access to `rwhuskeygrp` has access to your data and code unless the necessary steps are taken. To restrict access to new directories you create (and the data within those directories), you will need to `chmod 700` that directory. 
+In most cases, the best way to restrict access to your files is by making a [restricted access group](https://github.com/cogcommscience-lab/lab-docs/wiki/Hive#how-to-make-a-restricted-access-group-on-hive). But, in some cases, you may want to store files in `rwhuskeygrp. Notably, files in `rwhuskeygrp` are accessible to the entire department. This means any user with access to `rwhuskeygrp` has access to your data and code unless the necessary steps are taken. To restrict access to new directories you create within `rwhuskeygrp` (and the data within those directories), you will need to `chmod 700` that directory.
 
 **IMPORTANT:** `chmod` is a bash command that is executed in a unix shell. If you do not know the bash programming language, or the unix shell, then you will want to take this two-hour long [Unix Shell training](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/)from Software Carpentry. Richard has also compiled a [shell basics cheat-sheet](https://github.com/cogcommscience-lab/lab-docs/wiki/Shell-Basics) that you can reference. Finally, `chmod` changes file and directory permissions. If you don't know what those are, check out [Linux file permissions explained](https://www.redhat.com/en/blog/linux-file-permissions-explained). 
 
