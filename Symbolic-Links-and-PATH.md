@@ -6,7 +6,7 @@ A symbolic link, also termed a soft link, is a special kind of file that points 
 
 You can get it running by entering the following in a terminal:
 
-	```/usr/local/matlab/R2024A/bin/matlab```
+	/usr/local/matlab/R2024A/bin/matlab
 
 Alternatively, you can add Matlab to your PATH, which makes loading it much easier. To do that, follow the steps, below.
 
