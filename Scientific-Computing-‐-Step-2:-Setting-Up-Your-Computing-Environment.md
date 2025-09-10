@@ -60,9 +60,9 @@ Follow [these steps](https://github.com/cogcommscience-lab/lab-docs/wiki/Shell-B
 
 Follow [these steps](https://github.com/cogcommscience-lab/lab-docs/wiki/Shell-Basics#how-to-multiply-a-terminal-session)
 
-## Task 7: Learn How to ssh Into marr
+## Task 7: Learn How to Access HIVE
 
-Follow [these steps](https://github.com/cogcommscience-lab/lab-docs/wiki/Peloton#server-details)
+Follow [these steps](https://github.com/cogcommscience-lab/lab-docs/wiki/Hive)
 
 ## Task 8: Learn How to scp Something From Your Local Computer to Your Remote Workstation
 
