@@ -96,3 +96,4 @@ I commit these things to you.
 * Questions about data interpretation
 * Report writing
 * Issues of research ethics and integrity
+* Giving and receiving difficult feedback
