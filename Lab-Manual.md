@@ -19,6 +19,8 @@ Science is hard. Full stop. Doing good science is hard, slow, and sometimes pain
 
 * Support Lab Members: The people you are working with now will likely be your colleagues (and hopefully friends) for the rest of your (academic or non-academic careers). Show them respect, help them, and look for help from them.
 
+* Make Time For Each Other: Your lab mates will be your professional colleagues for the rest of your career. Making time to develop a connection will serve you in the short term (e.g., get your code working, help you think through an idea) and also in the long-term (e.g., you'll have someone to ask for advice throughout your career). Making time for each other happens by making time to work collaboratively from the lab. Everyone should prioritize working, at least part of their work week, from the lab. This includes Richard, who will host unofficial "lab office hours."
+
 * Do Work You Care About: If you don't care about what you are doing, then why are you doing it? The big perk of science is that we have a lot of control over what we do. Sometimes we have to work on things we don't like. That is true of any job. But if you don't like everything you are doing, then something needs to change.
 
 * Be Careful: Remember, science is hard! It is easy to make a mistake. Don't rush, double check your code. Do some hand calculations to make sure things are working the way they are supposed to. Don't assume something is working just because it "should" be or because your code returned a result. Ask for help if you are stuck, or need a sanity check on some code or data analysis. Data and analytical integrity are of the highest importance.
