@@ -126,7 +126,7 @@ NB: For all posters, you'll need a recharge account. Ask Richard.
 ### Crash Course on Different Methods
 * Luck, 2022: [Applied Event-Related Potential Data Analysis](https://socialsci.libretexts.org/Bookshelves/Psychology/Biological_Psychology/Applied_Event-Related_Potential_Data_Analysis_(Luck)) 
 * Luck: [Virtual ERP Boot Camp: Introduction to ERPs](https://courses.erpinfo.org/courses/Intro-to-ERPs)
-*Jordan, 1987: [An Introduction to Linear Algebra in Parallel Distributed Processing](https://www.cs.cmu.edu/afs/cs/academic/class/15883-f15/readings/jordan-1986-ch9.pdf)
+* Jordan, 1987: [An Introduction to Linear Algebra in Parallel Distributed Processing](https://www.cs.cmu.edu/afs/cs/academic/class/15883-f15/readings/jordan-1986-ch9.pdf)
 * Fried & Robinaugh, 2019: [Improving psychological science by formalizing psychological theories: The value of computational modeling](https://osf.io/wk4f9/)
 * Markiewicz, 2019: [Contemporary Python Packaging](https://gist.github.com/effigies/c9f4194034ee218bab1668bfd7851cfc)
 * Bajada & Lipp, 2019: [OHBM ONDEMAND HOW-TO: DIFFUSION MRI](https://www.ohbmbrainmappingblog.com/blog/ohbm-ondemand-how-to-diffusion-mri)
