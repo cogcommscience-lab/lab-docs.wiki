@@ -3,9 +3,9 @@
 Over the years, Richard has tried to create useful details about scientific computing. These quick links on the lab wiki will really help you. You'll poprobably return to them regularly. Consider bookmarking them in your web-browser
 
 * Scientific Computing Resources on the Wiki:
-    * The wiki: Lab servers: https://github.com/cogcommscience-lab/lab-docs/wiki
+    * The wiki: Lhttps://github.com/cogcommscience-lab/lab-docs/wiki
     * Bash Commands: https://github.com/cogcommscience-lab/lab-docs/wiki/Shell-Basics
-    * Lab Servers: Lab servers: https://github.com/cogcommscience-lab/lab-docs/wiki/Lab-Servers
+    * Lab Servers: https://github.com/cogcommscience-lab/lab-docs/wiki/Lab-Servers
 
 # Step 2: Make an Account on the a Lab Workstation (5 minutes)
 
