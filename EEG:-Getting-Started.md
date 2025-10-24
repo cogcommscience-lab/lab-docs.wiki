@@ -10,26 +10,26 @@ Completing these will take a fair amount of time. But, once you are done, you'll
 A slow but steady pace is copied below, although this can be done more rapidly, too:
 
 * Week 1
- * Bootcamp: Chapters 1 and 2
- * Book: Chapter 1
+    * Bootcamp: Chapters 1 and 2
+    * Book: Chapter 1
 * Week 2
- * Bootcamp: Chapter 2
- * Book: Chapters 2 and 3
+    * Bootcamp: Chapter 2
+    * Book: Chapters 2 and 3
 * Week 3
- * Bootcamp: Chapter 3
- * Book: Chapters 4 and 5
+    * Bootcamp: Chapter 3
+    * Book: Chapters 4 and 5
 * Week 4
- * Bootcamp: Chapter 4
- * Book: Chapters 6 and 7
+    * Bootcamp: Chapter 4
+    * Book: Chapters 6 and 7
 * Week 5
- * Bootcamp: Chapter 5
- * Book: Chapters 8 and 9
+    * Bootcamp: Chapter 5
+    * Book: Chapters 8 and 9
 * Week 6
- * Bootcamp: Chapter 6
- * Book: Chapter 10
+    * Bootcamp: Chapter 6
+    * Book: Chapter 10
 * Week 7
- * Bootcamp: Chapters 7 and 8
-* Book: Chapter 11
+    * Bootcamp: Chapters 7 and 8
+    * Book: Chapter 11
 
 
 ## Troubleshooting: ERPLab Install, Setting Path on Linux
