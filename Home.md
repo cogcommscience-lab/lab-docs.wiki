@@ -1,7 +1,7 @@
 # Welcome to the lab-docs wiki!
 
-## New RAs Start Here!
-* [[New-Undergrad-RAs]]: Everything you need to know to get started!
+## New Students Start Here!
+* [[New-Students-in-the-Lab!]]: Everything you need to know to get started!
 
 ## Computing
 * [[Peloton]]: A basic introduction (with relevant links) for how to run jobs on the Unity cluster.
