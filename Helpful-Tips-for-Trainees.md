@@ -59,7 +59,7 @@
 * Robb, 2018: [How to Get Fresh Perspective on a Project You’re Sick Of](https://www.thecut.com/2017/07/how-to-get-fresh-perspective-on-a-project-youre-sick-of.html)
 * Savage & Yeh, 2019: [Novelist Cormac McCarthy’s tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
 * Kallestinova, 2011: [How to Write Your First Research Paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3178846/)
-* Lab: [Creating Outlines](https://docs.google.com/document/d/1WwGABksX9r_drQNpNHtESDMh8jIwbE0O5c3vup0n6kk/edit?usp=sharing)
+* Lab: [Creating Outlines](https://docs.google.com/document/d/1L-I44oqKAvfV4Hg6GmMYWnRrktayy_YE/edit?usp=sharing&ouid=115475609814644568808&rtpof=true&sd=true)
 * Ecarnot et al, 2015: [Writing a scientific article: A step-by-step guide for beginners](https://doi.org/10.1016/j.eurger.2015.08.005)
 * Wagenmakers, 2009: [Teaching Graduate Students How to Write Clearly](https://www.psychologicalscience.org/observer/teaching-graduate-students-how-to-write-clearly)
 
