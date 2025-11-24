@@ -16,12 +16,16 @@ If you will be involved in recruiting or interacting with research participants,
 
 ## Study-Specific Training
 Depending on which study you'll be working on, you may need specialized training in neuroimaging techniques.
+
 **EEG Training**
+
 If you'll be working with EEG data, please complete:
 * [[EEG:-Getting-Started]]
 * [[EEG-Protocol]]
 * [[EEG-Setup,-Capping,-and-Impedance-Checking]]
+
 **fMRI Training**
+
 If you'll be working with fMRI data, please:
 * Talk to Richard about your role in the study, either the safety monitor or the operator
 * [Complete MRI safety training](https://health.ucdavis.edu/irc/content/start/safety.html)
