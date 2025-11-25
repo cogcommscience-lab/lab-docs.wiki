@@ -30,7 +30,7 @@ If you'll be working with fMRI data, please:
 * Talk to Richard about your role in the study, either the safety monitor or the operator
 * [Complete MRI safety training](https://health.ucdavis.edu/irc/content/start/safety.html)
 * [Complete BIDS training](https://github.com/cogcommscience-lab/lab-docs/wiki/BIDS-on-the-Cluster)
-* Familiarize yourself with [computing fMRI data](https://health.ucdavis.edu/irc/content/start/safety.html)
+* Familiarize yourself with [computing fMRI data](https://github.com/cogcommscience-lab/lab-docs/wiki/Scientific-Computing-%E2%80%93-Step-4:-Converting-DICOMs-to-NIfTI-using-HeuDiConv)
 
 ## Additional Helpful Resources
 As you get settled in, you may find these resources useful:
