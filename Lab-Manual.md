@@ -114,7 +114,7 @@ The lab’s GitHub (https://github.com/cogcommscience-lab) should be used to sha
 
 ## Open Science Framework (OSF)
 
-We are creating OSF pages for projects. This is where data, stimuli, and everything else necessary to reproduce a project belongs. Talk with me before posting data to OSF.
+We are creating OSF pages for projects. This is where data, stimuli, and everything else necessary to reproduce a project belongs. Talk with me before posting data to OSF. Here is a [hands-on guide](https://help.osf.io/article/330-welcome-to-registrations) to help you start with.
 
 # General Policies
 
