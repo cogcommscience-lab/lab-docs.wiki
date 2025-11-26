@@ -91,7 +91,7 @@
     * Rinse envirocide from cap, electrodes, toothbrushes, combs, and mascara brushes using the lab sink.
 * Air dry cap, electrodes, toothbrushes, combs, and mascara brushes on rack, using fan or a hairdryer on cold if necessary. Be sure to support eeg amplifier wires, do not allow strain on wires.
 * Do NOT use rubbing alcohol.
-* ONLY clean cap and electrodes with [white-listed cleaners](https://www.easycap.de/wp-content/uploads/2020/07/Easycap_Disinfection_SARS-CoV-2_whitelist_V2.pdf).
+* ONLY clean cap and electrodes with [white-listed cleaners](https://www.easycap.de/wp-content/uploads/2020/07/Easycap_Disinfection_SARS-CoV-2_whitelist_V2.pdf). Our lab typically uses [Envirocide](https://www.metrex.com/en-us/envirocide).
 * Offer to wash the participant's hair after the session.
 * Clean sink using water and Clorox wipes
 
