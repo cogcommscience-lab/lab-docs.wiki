@@ -74,3 +74,11 @@ Want to schedule jobs using Slurm and the command line? To do that, you will nee
 
 The Department of Communication purchased 48 compute cores and 768 gigs of RAM. As a department, that means we have priority access when requesting these resources. 
 
+## Using Agents on Hive: A Skill
+
+If you use agents on HIVE (i.e., Claude Code), then you need to use them responsibly. Allowing agents to run unattended over the file system and login nodes can result in resources being tied up and often rendered unavailable for use by others. Please remember that HPC is a shared resource, and you are responsible for what your agent does. Tying up resources and running jobs that negatively impact others on the HPC cluster is against the acceptable use policy. 
+ 
+The following skill is *mandatory* for AI agent users on Farm, Franklin, and Hive: https://github.com/ucdavis/ucdhpc-cluster-skill. This skill instructs agents on the best way to utilize HPC resources without having to locate them on their own. The Github page contains instructions on how to install the skill.
+ 
+Users who violate this policy may have their jobs terminated. Users who continue to abuse resources may have their accounts suspended or terminated depending on severity.
+
